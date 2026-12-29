@@ -1005,6 +1005,11 @@ button, input, textarea, select {
   gap: 14px;
 }
 
+/* The body scrolls, so a long list must not squash its buttons and filters */
+.drawer-body > * {
+  flex-shrink: 0;
+}
+
 .drawer-body::-webkit-scrollbar,
 .detail-scroll::-webkit-scrollbar,
 .search-dropdown::-webkit-scrollbar {

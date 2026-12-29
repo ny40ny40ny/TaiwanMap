@@ -104,7 +104,9 @@
     "hours": "約06:00–22:00，依官方公告",
     "images": [
       "/assets/images/taipei-longshan-temple_0.jpg",
-      "/assets/images/taipei-longshan-temple_1.jpg"
+      "/assets/images/taipei-longshan-temple_1.jpg",
+      "/assets/images/taipei-longshan-temple_2.jpg",
+      "/assets/images/taipei-longshan-temple_3.jpg"
     ],
     "lat": 25.037347,
     "lon": 121.499893
@@ -130,7 +132,9 @@
     "hours": "街道全天可逛，店家營業時間各異",
     "images": [
       "/assets/images/taipei-dihua-street_0.jpg",
-      "/assets/images/taipei-dihua-street_1.jpg"
+      "/assets/images/taipei-dihua-street_1.jpg",
+      "/assets/images/taipei-dihua-street_2.jpg",
+      "/assets/images/taipei-dihua-street_3.jpg"
     ],
     "lat": 25.054418,
     "lon": 121.510162
@@ -155,7 +159,10 @@
     "bestSeason": "秋冬，適合搭配泡湯",
     "hours": "09:00–17:00，週一休園",
     "images": [
-      "/assets/images/taipei-beitou-thermal-valley_0.jpg"
+      "/assets/images/taipei-beitou-thermal-valley_0.jpg",
+      "/assets/images/taipei-beitou-thermal-valley_1.jpg",
+      "/assets/images/taipei-beitou-thermal-valley_2.jpg",
+      "/assets/images/taipei-beitou-thermal-valley_3.jpg"
     ],
     "lat": 25.137861,
     "lon": 121.511889
@@ -180,7 +187,10 @@
     "bestSeason": "春、秋兩季，天氣晴朗時",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taipei-qingtiangang_0.jpg"
+      "/assets/images/taipei-qingtiangang_0.jpg",
+      "/assets/images/taipei-qingtiangang_1.jpg",
+      "/assets/images/taipei-qingtiangang_2.jpg",
+      "/assets/images/taipei-qingtiangang_3.jpg"
     ],
     "lat": 25.166443,
     "lon": 121.574262
@@ -205,7 +215,10 @@
     "bestSeason": "全年皆宜，晴朗傍晚最佳",
     "hours": "貓空纜車平日約09:00–21:00，假日至22:00；週一多為維修停駛日，依官方公告；茶莊時間各異",
     "images": [
-      "/assets/images/taipei-maokong_0.jpg"
+      "/assets/images/taipei-maokong_0.jpg",
+      "/assets/images/taipei-maokong_1.jpg",
+      "/assets/images/taipei-maokong_2.jpg",
+      "/assets/images/taipei-maokong_3.jpg"
     ],
     "lat": 24.968,
     "lon": 121.588
@@ -230,7 +243,10 @@
     "bestSeason": "春、秋兩季，氣候較舒適",
     "hours": "09:00–17:00，休園日與夜間開放依官方公告",
     "images": [
-      "/assets/images/taipei-zoo_0.jpg"
+      "/assets/images/taipei-zoo_0.jpg",
+      "/assets/images/taipei-zoo_1.jpg",
+      "/assets/images/taipei-zoo_2.jpg",
+      "/assets/images/taipei-zoo_3.jpg"
     ],
     "lat": 24.995,
     "lon": 121.584167
@@ -255,7 +271,10 @@
     "bestSeason": "全年皆宜，傍晚後前往",
     "hours": "約17:00–24:00（各攤位不同，依官方公告）",
     "images": [
-      "/assets/images/taipei-raohe-night-market_0.jpg"
+      "/assets/images/taipei-raohe-night-market_0.jpg",
+      "/assets/images/taipei-raohe-night-market_1.jpg",
+      "/assets/images/taipei-raohe-night-market_2.jpg",
+      "/assets/images/taipei-raohe-night-market_3.jpg"
     ],
     "lat": 25.050167,
     "lon": 121.572639
@@ -280,7 +299,10 @@
     "bestSeason": "全年皆宜",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taipei-grand-hotel_0.jpg"
+      "/assets/images/taipei-grand-hotel_0.jpg",
+      "/assets/images/taipei-grand-hotel_1.jpg",
+      "/assets/images/taipei-grand-hotel_2.jpg",
+      "/assets/images/taipei-grand-hotel_3.jpg"
     ],
     "lat": 25.078725,
     "lon": 121.526388
@@ -305,7 +327,10 @@
     "bestSeason": "春、秋兩季",
     "hours": "全天開放，個別設施依官方公告",
     "images": [
-      "/assets/images/taipei-daan-forest-park_0.jpg"
+      "/assets/images/taipei-daan-forest-park_0.jpg",
+      "/assets/images/taipei-daan-forest-park_1.jpg",
+      "/assets/images/taipei-daan-forest-park_2.jpg",
+      "/assets/images/taipei-daan-forest-park_3.jpg"
     ],
     "lat": 25.030178,
     "lon": 121.535692
@@ -330,7 +355,10 @@
     "bestSeason": "秋、冬晴朗的傍晚",
     "hours": "約05:00–21:30，依官方公告",
     "images": [
-      "/assets/images/taipei-bishanyan_0.jpg"
+      "/assets/images/taipei-bishanyan_0.jpg",
+      "/assets/images/taipei-bishanyan_1.jpg",
+      "/assets/images/taipei-bishanyan_2.jpg",
+      "/assets/images/taipei-bishanyan_3.jpg"
     ],
     "lat": 25.097078,
     "lon": 121.587578
@@ -355,7 +383,10 @@
     "bestSeason": "全年皆宜，依演出檔期安排",
     "hours": "文化館約週二至週日10:00–18:00，週一休館；展覽與演出依官方公告",
     "images": [
-      "/assets/images/taipei-music-center_0.jpg"
+      "/assets/images/taipei-music-center_0.jpg",
+      "/assets/images/taipei-music-center_1.jpg",
+      "/assets/images/taipei-music-center_2.jpg",
+      "/assets/images/taipei-music-center_3.jpg"
     ],
     "lat": 25.051944,
     "lon": 121.598056
@@ -380,7 +411,10 @@
     "bestSeason": "秋季至春季，傍晚燈籠點亮時",
     "hours": "老街全天開放，店家營業時間各異",
     "images": [
-      "/assets/images/new-taipei-jiufen_0.jpg"
+      "/assets/images/new-taipei-jiufen_0.jpg",
+      "/assets/images/new-taipei-jiufen_1.jpg",
+      "/assets/images/new-taipei-jiufen_2.jpg",
+      "/assets/images/new-taipei-jiufen_3.jpg"
     ],
     "lat": 25.107,
     "lon": 121.843
@@ -405,7 +439,10 @@
     "bestSeason": "秋季至春季",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
     "images": [
-      "/assets/images/new-taipei-gold-museum_0.jpg"
+      "/assets/images/new-taipei-gold-museum_0.jpg",
+      "/assets/images/new-taipei-gold-museum_1.jpg",
+      "/assets/images/new-taipei-gold-museum_2.jpg",
+      "/assets/images/new-taipei-gold-museum_3.jpg"
     ],
     "lat": 25.10835,
     "lon": 121.85625
@@ -430,7 +467,10 @@
     "bestSeason": "秋季至春季，午後至黃昏",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
     "images": [
-      "/assets/images/new-taipei-fort-san-domingo_0.jpg"
+      "/assets/images/new-taipei-fort-san-domingo_0.jpg",
+      "/assets/images/new-taipei-fort-san-domingo_1.jpg",
+      "/assets/images/new-taipei-fort-san-domingo_2.jpg",
+      "/assets/images/new-taipei-fort-san-domingo_3.jpg"
     ],
     "lat": 25.17543,
     "lon": 121.43294
@@ -455,7 +495,10 @@
     "bestSeason": "春季與秋季，避開強風大浪",
     "hours": "08:00–17:00，夏季延長至18:00，依官方公告",
     "images": [
-      "/assets/images/new-taipei-yehliu-geopark_0.jpg"
+      "/assets/images/new-taipei-yehliu-geopark_0.jpg",
+      "/assets/images/new-taipei-yehliu-geopark_1.jpg",
+      "/assets/images/new-taipei-yehliu-geopark_2.jpg",
+      "/assets/images/new-taipei-yehliu-geopark_3.jpg"
     ],
     "lat": 25.20556,
     "lon": 121.69044
@@ -480,7 +523,10 @@
     "bestSeason": "春季至秋季，雨後水量較豐",
     "hours": "09:00–17:00，5–9月延長至18:00；閉園前30分鐘停止入園",
     "images": [
-      "/assets/images/new-taipei-shifen-waterfall_0.jpg"
+      "/assets/images/new-taipei-shifen-waterfall_0.jpg",
+      "/assets/images/new-taipei-shifen-waterfall_1.jpg",
+      "/assets/images/new-taipei-shifen-waterfall_2.jpg",
+      "/assets/images/new-taipei-shifen-waterfall_3.jpg"
     ],
     "lat": 25.04939,
     "lon": 121.78774
@@ -505,7 +551,10 @@
     "bestSeason": "春季賞櫻，秋冬泡湯",
     "hours": "瀑布全天可賞；烏來台車09:00–17:00（7、8月至18:00），每月第一個星期二保養停駛",
     "images": [
-      "/assets/images/new-taipei-wulai-waterfall_0.jpg"
+      "/assets/images/new-taipei-wulai-waterfall_0.jpg",
+      "/assets/images/new-taipei-wulai-waterfall_1.jpg",
+      "/assets/images/new-taipei-wulai-waterfall_2.jpg",
+      "/assets/images/new-taipei-wulai-waterfall_3.jpg"
     ],
     "lat": 24.8475,
     "lon": 121.552
@@ -530,7 +579,10 @@
     "bestSeason": "全年皆宜",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
     "images": [
-      "/assets/images/new-taipei-yingge-ceramics-museum_0.jpg"
+      "/assets/images/new-taipei-yingge-ceramics-museum_0.jpg",
+      "/assets/images/new-taipei-yingge-ceramics-museum_1.jpg",
+      "/assets/images/new-taipei-yingge-ceramics-museum_2.jpg",
+      "/assets/images/new-taipei-yingge-ceramics-museum_3.jpg"
     ],
     "lat": 24.94959,
     "lon": 121.35241
@@ -555,7 +607,10 @@
     "bestSeason": "全年皆宜",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/new-taipei-sanxia-zushi-temple_0.jpg"
+      "/assets/images/new-taipei-sanxia-zushi-temple_0.jpg",
+      "/assets/images/new-taipei-sanxia-zushi-temple_1.jpg",
+      "/assets/images/new-taipei-sanxia-zushi-temple_2.jpg",
+      "/assets/images/new-taipei-sanxia-zushi-temple_3.jpg"
     ],
     "lat": 24.93392,
     "lon": 121.3704
@@ -580,7 +635,10 @@
     "bestSeason": "秋季至春季",
     "hours": "戶外聚落全天開放，店家與展館時間各異",
     "images": [
-      "/assets/images/new-taipei-houtong-cat-village_0.jpg"
+      "/assets/images/new-taipei-houtong-cat-village_0.jpg",
+      "/assets/images/new-taipei-houtong-cat-village_1.jpg",
+      "/assets/images/new-taipei-houtong-cat-village_2.jpg",
+      "/assets/images/new-taipei-houtong-cat-village_3.jpg"
     ],
     "lat": 25.08733,
     "lon": 121.82696
@@ -605,7 +663,10 @@
     "bestSeason": "全年皆宜，春秋舒適",
     "hours": "09:00–17:00，每月第一個星期一休園（遇國定假日順延）；修復區域依官方公告",
     "images": [
-      "/assets/images/new-taipei-lin-family-garden_0.jpg"
+      "/assets/images/new-taipei-lin-family-garden_0.jpg",
+      "/assets/images/new-taipei-lin-family-garden_1.jpg",
+      "/assets/images/new-taipei-lin-family-garden_2.jpg",
+      "/assets/images/new-taipei-lin-family-garden_3.jpg"
     ],
     "lat": 25.01054,
     "lon": 121.45488
@@ -630,7 +691,10 @@
     "bestSeason": "夏季",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/new-taipei-fulong-beach_0.jpg"
+      "/assets/images/new-taipei-fulong-beach_0.jpg",
+      "/assets/images/new-taipei-fulong-beach_1.jpg",
+      "/assets/images/new-taipei-fulong-beach_2.jpg",
+      "/assets/images/new-taipei-fulong-beach_3.jpg"
     ],
     "lat": 25.02083,
     "lon": 121.94528
@@ -655,7 +719,10 @@
     "bestSeason": "全年皆宜，晚間最熱鬧",
     "hours": "全天皆有店家營業，各攤位時間不同",
     "images": [
-      "/assets/images/keelung-miaokou-night-market_0.jpg"
+      "/assets/images/keelung-miaokou-night-market_0.jpg",
+      "/assets/images/keelung-miaokou-night-market_1.jpg",
+      "/assets/images/keelung-miaokou-night-market_2.jpg",
+      "/assets/images/keelung-miaokou-night-market_3.jpg"
     ],
     "lat": 25.128545,
     "lon": 121.742868
@@ -680,7 +747,10 @@
     "bestSeason": "夏季，避開颱風與大浪",
     "hours": "地質公園5–10月08:00–19:00，11–4月08:00–18:00；閉園前1小時停止售票",
     "images": [
-      "/assets/images/keelung-heping-island_0.jpg"
+      "/assets/images/keelung-heping-island_0.jpg",
+      "/assets/images/keelung-heping-island_1.jpg",
+      "/assets/images/keelung-heping-island_2.jpg",
+      "/assets/images/keelung-heping-island_3.jpg"
     ],
     "lat": 25.160833,
     "lon": 121.763889
@@ -705,7 +775,10 @@
     "bestSeason": "全年皆宜，晴天色彩最鮮明",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/keelung-zhengbin-fishing-port_0.jpg"
+      "/assets/images/keelung-zhengbin-fishing-port_0.jpg",
+      "/assets/images/keelung-zhengbin-fishing-port_1.jpg",
+      "/assets/images/keelung-zhengbin-fishing-port_2.jpg",
+      "/assets/images/keelung-zhengbin-fishing-port_3.jpg"
     ],
     "lat": 25.152039,
     "lon": 121.766352
@@ -730,7 +803,10 @@
     "bestSeason": "春、秋兩季的晴朗傍晚",
     "hours": "戶外遺構全天開放，遊客服務中心時間依官方公告",
     "images": [
-      "/assets/images/keelung-baimiweng-fort_0.jpg"
+      "/assets/images/keelung-baimiweng-fort_0.jpg",
+      "/assets/images/keelung-baimiweng-fort_1.jpg",
+      "/assets/images/keelung-baimiweng-fort_2.jpg",
+      "/assets/images/keelung-baimiweng-fort_3.jpg"
     ],
     "lat": 25.15535,
     "lon": 121.743
@@ -755,7 +831,10 @@
     "bestSeason": "全年皆宜，平日人潮較少",
     "hours": "街區全天開放；各店家營業時間不一",
     "images": [
-      "/assets/images/taoyuan-daxi-old-street_0.jpg"
+      "/assets/images/taoyuan-daxi-old-street_0.jpg",
+      "/assets/images/taoyuan-daxi-old-street_1.jpg",
+      "/assets/images/taoyuan-daxi-old-street_2.jpg",
+      "/assets/images/taoyuan-daxi-old-street_3.jpg"
     ],
     "lat": 24.884899,
     "lon": 121.288
@@ -780,7 +859,10 @@
     "bestSeason": "全年皆宜",
     "hours": "週二至週日，園區 09:00–18:00、中門內 09:00–17:00，週一休館（以官方公告為準）",
     "images": [
-      "/assets/images/taoyuan-shrine_0.jpg"
+      "/assets/images/taoyuan-shrine_0.jpg",
+      "/assets/images/taoyuan-shrine_1.jpg",
+      "/assets/images/taoyuan-shrine_2.jpg",
+      "/assets/images/taoyuan-shrine_3.jpg"
     ],
     "lat": 25.006375,
     "lon": 121.325344
@@ -805,7 +887,10 @@
     "bestSeason": "春、秋季氣候較舒適",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taoyuan-window-on-china_0.jpg"
+      "/assets/images/taoyuan-window-on-china_0.jpg",
+      "/assets/images/taoyuan-window-on-china_1.jpg",
+      "/assets/images/taoyuan-window-on-china_2.jpg",
+      "/assets/images/taoyuan-window-on-china_3.jpg"
     ],
     "lat": 24.832129,
     "lon": 121.187705
@@ -830,7 +915,10 @@
     "bestSeason": "全年皆宜，雨天亦適合",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taoyuan-xpark_0.jpg"
+      "/assets/images/taoyuan-xpark_0.jpg",
+      "/assets/images/taoyuan-xpark_1.jpg",
+      "/assets/images/taoyuan-xpark_2.jpg",
+      "/assets/images/taoyuan-xpark_3.jpg"
     ],
     "lat": 25.0172,
     "lon": 121.2141
@@ -855,7 +943,10 @@
     "bestSeason": "天氣晴朗的春、夏、秋季",
     "hours": "4–10 月 09:00–18:00、11–3 月 09:00–17:00；週一不開放，遇假日順延（以官方公告為準）",
     "images": [
-      "/assets/images/taoyuan-baishajia-lighthouse_0.jpg"
+      "/assets/images/taoyuan-baishajia-lighthouse_0.jpg",
+      "/assets/images/taoyuan-baishajia-lighthouse_1.jpg",
+      "/assets/images/taoyuan-baishajia-lighthouse_2.jpg",
+      "/assets/images/taoyuan-baishajia-lighthouse_3.jpg"
     ],
     "lat": 25.04133333,
     "lon": 121.07622222
@@ -880,7 +971,10 @@
     "bestSeason": "全年皆宜",
     "hours": "全日開放；小吃攤營業時間不一",
     "images": [
-      "/assets/images/hsinchu-city-god-temple_0.jpg"
+      "/assets/images/hsinchu-city-god-temple_0.jpg",
+      "/assets/images/hsinchu-city-god-temple_1.jpg",
+      "/assets/images/hsinchu-city-god-temple_2.jpg",
+      "/assets/images/hsinchu-city-god-temple_3.jpg"
     ],
     "lat": 24.804453,
     "lon": 120.966066
@@ -905,7 +999,10 @@
     "bestSeason": "全年皆宜",
     "hours": "戶外空間全天可觀賞；內部開放依官方公告",
     "images": [
-      "/assets/images/hsinchu-east-gate_0.jpg"
+      "/assets/images/hsinchu-east-gate_0.jpg",
+      "/assets/images/hsinchu-east-gate_1.jpg",
+      "/assets/images/hsinchu-east-gate_2.jpg",
+      "/assets/images/hsinchu-east-gate_3.jpg"
     ],
     "lat": 24.80416667,
     "lon": 120.97055556
@@ -930,7 +1027,10 @@
     "bestSeason": "春、秋季較舒適",
     "hours": "週二至週日 09:00–17:00（16:20 停止入園），週一與除夕休園（以官方公告為準）",
     "images": [
-      "/assets/images/hsinchu-zoo_0.jpg"
+      "/assets/images/hsinchu-zoo_0.jpg",
+      "/assets/images/hsinchu-zoo_1.jpg",
+      "/assets/images/hsinchu-zoo_2.jpg",
+      "/assets/images/hsinchu-zoo_3.jpg"
     ],
     "lat": 24.80019444,
     "lon": 120.9795
@@ -980,7 +1080,9 @@
     "bestSeason": "全年皆宜，平日較不擁擠",
     "hours": "街區全天開放；各店家營業時間不一",
     "images": [
-      "/assets/images/hsinchu-neiwan-old-street_0.jpg"
+      "/assets/images/hsinchu-neiwan-old-street_0.jpg",
+      "/assets/images/hsinchu-neiwan-old-street_1.jpg",
+      "/assets/images/hsinchu-neiwan-old-street_2.jpg"
     ],
     "lat": 24.7052,
     "lon": 121.183
@@ -1005,7 +1107,8 @@
     "bestSeason": "秋季可遇柿餅產季",
     "hours": "街區全天開放；天水堂仍有住家，不開放入內，其他古蹟與店家依官方公告",
     "images": [
-      "/assets/images/hsinchu-beipu-old-street_0.jpg"
+      "/assets/images/hsinchu-beipu-old-street_0.jpg",
+      "/assets/images/hsinchu-beipu-old-street_1.jpg"
     ],
     "lat": 24.70075,
     "lon": 121.05782
@@ -1105,7 +1208,10 @@
     "bestSeason": "全年皆宜",
     "hours": "09:00–18:00，除夕休園；延長時段依官方公告",
     "images": [
-      "/assets/images/yilan-national-center-for-traditional-arts_0.jpg"
+      "/assets/images/yilan-national-center-for-traditional-arts_0.jpg",
+      "/assets/images/yilan-national-center-for-traditional-arts_1.jpg",
+      "/assets/images/yilan-national-center-for-traditional-arts_2.jpg",
+      "/assets/images/yilan-national-center-for-traditional-arts_3.jpg"
     ],
     "lat": 24.696,
     "lon": 121.824
@@ -1130,7 +1236,10 @@
     "bestSeason": "全年皆宜",
     "hours": "09:00–17:00，每週三休館（遇國定假日照常開放）",
     "images": [
-      "/assets/images/yilan-lanyang-museum_0.jpg"
+      "/assets/images/yilan-lanyang-museum_0.jpg",
+      "/assets/images/yilan-lanyang-museum_1.jpg",
+      "/assets/images/yilan-lanyang-museum_2.jpg",
+      "/assets/images/yilan-lanyang-museum_3.jpg"
     ],
     "lat": 24.86861,
     "lon": 121.8325
@@ -1155,7 +1264,10 @@
     "bestSeason": "春末至夏季",
     "hours": "每年3月1日至11月30日09:00–17:00開放登島，冬季封島；星期三不開放一般遊客，依官方公告",
     "images": [
-      "/assets/images/yilan-guishan-island_0.jpg"
+      "/assets/images/yilan-guishan-island_0.jpg",
+      "/assets/images/yilan-guishan-island_1.jpg",
+      "/assets/images/yilan-guishan-island_2.jpg",
+      "/assets/images/yilan-guishan-island_3.jpg"
     ],
     "lat": 24.84194,
     "lon": 121.95167
@@ -1180,7 +1292,10 @@
     "bestSeason": "秋季賞黃葉，冬季觀霧淞",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/yilan-taipingshan_0.jpg"
+      "/assets/images/yilan-taipingshan_0.jpg",
+      "/assets/images/yilan-taipingshan_1.jpg",
+      "/assets/images/yilan-taipingshan_2.jpg",
+      "/assets/images/yilan-taipingshan_3.jpg"
     ],
     "lat": 24.49772,
     "lon": 121.53503
@@ -1205,7 +1320,10 @@
     "bestSeason": "秋季至春季",
     "hours": "各旅館與浴場時間不同",
     "images": [
-      "/assets/images/yilan-jiaoxi-hot-springs_0.jpg"
+      "/assets/images/yilan-jiaoxi-hot-springs_0.jpg",
+      "/assets/images/yilan-jiaoxi-hot-springs_1.jpg",
+      "/assets/images/yilan-jiaoxi-hot-springs_2.jpg",
+      "/assets/images/yilan-jiaoxi-hot-springs_3.jpg"
     ],
     "lat": 24.82967,
     "lon": 121.7732
@@ -1230,7 +1348,10 @@
     "bestSeason": "全年皆宜",
     "hours": "約15:00–24:00，傍晚後攤位較齊；各攤時間不同",
     "images": [
-      "/assets/images/yilan-luodong-night-market_0.jpg"
+      "/assets/images/yilan-luodong-night-market_0.jpg",
+      "/assets/images/yilan-luodong-night-market_1.jpg",
+      "/assets/images/yilan-luodong-night-market_2.jpg",
+      "/assets/images/yilan-luodong-night-market_3.jpg"
     ],
     "lat": 24.67685,
     "lon": 121.76964
@@ -1967,7 +2088,9 @@
     "access": "由水里搭乘台灣好行東埔線（6732、6734），或自駕經台 21 線",
     "bestSeason": "10–3 月泡湯最舒適（避開颱風豪雨）",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-dongpu-hot-spring_0.jpg"
+    ],
     "lat": 23.5633329,
     "lon": 120.9305556
   },
@@ -3042,7 +3165,9 @@
     "access": "自花蓮市區沿台9線、台8線前往；台8線震後施工，太魯閣口往天祥方向分時段放行、夜間封閉，請先查詢公路局路況",
     "bestSeason": "秋冬較少颱風豪雨；雨後與地震後應避免入山",
     "hours": "部分區域開放。台8線天祥至太魯閣口白天分5次放行，18:30至翌日06:30封閉（2026年12月措施，每月調整）；步道開放依太魯閣國家公園管理處公告",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-taroko_0.jpg"
+    ],
     "lat": 24.15771,
     "lon": 121.62235
   },
@@ -3365,7 +3490,9 @@
     "access": "自臺東搭小飛機約25分鐘，或自富岡漁港搭船約2至3小時至開元漁港；屏東後壁湖船班約10月至3月停駛。班次受天候影響大",
     "bestSeason": "4月至9月海況較佳；約2月至6月為飛魚季，請遵守部落規範",
     "hours": "島嶼全天開放；部落與店家依當地規範",
-    "images": [],
+    "images": [
+      "/assets/images/lanyu-orchid-island_0.jpg"
+    ],
     "lat": 22.05674,
     "lon": 121.53247
   },
@@ -3438,7 +3565,9 @@
     "access": "白沙鄉赤崁碼頭（北海遊客中心）搭船約20分鐘",
     "bestSeason": "4月至9月；冬季東北季風強勁",
     "hours": "船班與水上活動依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/penghu-jibei-island_0.jpg"
+    ],
     "lat": 23.743569,
     "lon": 119.60917
   },
