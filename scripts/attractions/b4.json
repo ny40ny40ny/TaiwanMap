@@ -1,0 +1,4666 @@
+[
+ {
+  "id": "yunlin-gukeng-green-tunnel",
+  "prefCode": "12",
+  "municipalityName": "古坑鄉",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Gukeng Green Tunnel",
+  "commonsQuery": "Gukeng Green Tunnel",
+  "lat": 23.65656,
+  "lon": 120.5428,
+  "name": "古坑綠色隧道公園",
+  "nameEn": "Gukeng Green Tunnel",
+  "nameJa": "古坑緑のトンネル",
+  "zh": {
+   "tagline": "芒果樹下喝古坑咖啡",
+   "description": "省道旁的老芒果樹枝葉相連，形成一段綠色隧道，樹下整理成公園，假日常有市集。\n\n古坑是臺灣咖啡的代表產地，可以買杯在地咖啡慢慢走，再往劍湖山或華山方向玩。",
+   "highlights": [
+    "老芒果樹隧道",
+    "古坑咖啡",
+    "假日市集"
+   ],
+   "access": "高鐵雲林站或臺鐵斗六站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Gukeng Township",
+   "tagline": "Gukeng coffee under old mango trees",
+   "description": "Old mango trees arch over the road here, with a park beneath them and markets at weekends.\n\nGukeng is one of Taiwan's best-known coffee areas, so pick up a local cup before heading for Janfusun or the Huashan hills.",
+   "highlights": [
+    "Mango-tree tunnel",
+    "Gukeng coffee",
+    "Weekend markets"
+   ],
+   "access": "Bus from HSR Yunlin or TRA Douliu Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "古坑鄉",
+   "tagline": "マンゴー並木の下で古坑コーヒー",
+   "description": "道路沿いの古いマンゴーの木が枝を伸ばし、緑のトンネルを作っています。木の下は公園で、休日は市が立つこともあります。\n\n古坑は台湾コーヒーの代表的な産地です。地元の一杯を片手に歩き、剣湖山や華山へ足を延ばしましょう。",
+   "highlights": [
+    "マンゴー並木",
+    "古坑コーヒー",
+    "休日の市"
+   ],
+   "access": "高鉄雲林駅または台鉄斗六駅からバス",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "yunlin-caoling",
+  "prefCode": "12",
+  "municipalityName": "古坑鄉",
+  "category": "自然風景",
+  "wikiTitle": "草嶺",
+  "wikidata": "Q5034379",
+  "commonsCategory": "",
+  "commonsQuery": "Caoling",
+  "lat": 23.5915,
+  "lon": 120.685,
+  "name": "草嶺",
+  "nameEn": "Caoling",
+  "nameJa": "草嶺",
+  "zh": {
+   "tagline": "地震與溪流刻出的山谷",
+   "description": "草嶺位在古坑鄉東南部山區，九二一地震時山體大崩塌，曾形成堰塞湖，地貌十分特別。\n\n現在可以看峭壁雄風、蓬萊瀑布與萬年峽谷，山路較長，出發前請先查路況。",
+   "highlights": [
+    "峭壁雄風",
+    "萬年峽谷",
+    "地震地貌"
+   ],
+   "access": "建議開車，自斗六或古坑上山",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Gukeng Township",
+   "tagline": "A valley shaped by quakes and rivers",
+   "description": "In the mountains of southeastern Gukeng, Caoling's slopes collapsed in the 1999 earthquake, damming the river into a lake for a time.\n\nSee the great cliff, Penglai Waterfall and Wannian Canyon. The road is long, so check conditions first.",
+   "highlights": [
+    "The great cliff",
+    "Wannian Canyon",
+    "Quake-made landscape"
+   ],
+   "access": "By car from Douliu or Gukeng",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "古坑鄉",
+   "tagline": "地震と川が刻んだ谷",
+   "description": "古坑郷南東部の山あいにあり、1999年の大地震で大規模な山崩れが起き、一時は堰止め湖もできました。\n\n切り立った大岩壁や蓬萊瀑布、万年峡谷が見どころです。山道が長いので、事前に道路状況を確認してください。",
+   "highlights": [
+    "大岩壁",
+    "万年峡谷",
+    "地震の地形"
+   ],
+   "access": "斗六・古坑から車",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "yunlin-douliu-taiping-old-street",
+  "prefCode": "12",
+  "municipalityName": "斗六市",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Taiping Old Street",
+  "commonsQuery": "Douliu Taiping Old Street",
+  "lat": 23.70827,
+  "lon": 120.54167,
+  "name": "斗六太平老街",
+  "nameEn": "Douliu Taiping Old Street",
+  "nameJa": "斗六太平老街",
+  "zh": {
+   "tagline": "整排巴洛克立面的老街",
+   "description": "太平老街從斗六圓環延伸，兩側多是1920年代的街屋，立面裝飾融合巴洛克風格，保存得很完整。\n\n離火車站不遠，可以邊看山牆花紋邊找小吃，附近還有雲中街文創聚落的日式宿舍。",
+   "highlights": [
+    "1920年代街屋",
+    "巴洛克立面",
+    "車站步行可達"
+   ],
+   "access": "臺鐵斗六站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Douliu City",
+   "tagline": "A long row of ornate façades",
+   "description": "Stretching from Douliu's roundabout, the street is lined with 1920s shophouses whose ornate façades survive remarkably well.\n\nIt is close to the station. Study the gables, hunt for snacks, then see the Japanese dormitories of Yunzhong Street nearby.",
+   "highlights": [
+    "1920s shophouses",
+    "Ornate façades",
+    "Near the station"
+   ],
+   "access": "Walk from TRA Douliu Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "斗六市",
+   "tagline": "装飾豊かな町家が並ぶ通り",
+   "description": "斗六のロータリーから延びる通りで、1920年代の町家が並び、バロック風の装飾がよく残っています。\n\n駅からも近く、破風の模様を眺めながら食べ歩きができます。日本家屋が残る雲中街もすぐそばです。",
+   "highlights": [
+    "1920年代の町家",
+    "バロック風の装飾",
+    "駅から徒歩"
+   ],
+   "access": "台鉄斗六駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "yunlin-huwei-sugar-factory",
+  "prefCode": "12",
+  "municipalityName": "虎尾鎮",
+  "category": "歷史文化",
+  "wikiTitle": "台糖虎尾總廠",
+  "wikidata": "Q10915808",
+  "commonsCategory": "Huwei Sugar Factory",
+  "commonsQuery": "Huwei Sugar Factory",
+  "lat": 23.70363,
+  "lon": 120.43677,
+  "name": "虎尾糖廠",
+  "nameEn": "Huwei Sugar Factory",
+  "nameJa": "虎尾製糖工場",
+  "zh": {
+   "tagline": "還聞得到糖香的老糖廠",
+   "description": "虎尾糖廠建於1907年，至今仍在製糖，是臺灣少數還有原料甘蔗小火車運行的地方。\n\n冬天製糖期間，五分車拖著甘蔗穿過鎮上；旁邊的虎尾鐵橋和同心公園適合散步拍照。",
+   "highlights": [
+    "1907年創建",
+    "甘蔗小火車",
+    "虎尾鐵橋"
+   ],
+   "access": "高鐵雲林站轉乘公車或計程車",
+   "bestSeason": "12月至3月製糖期",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Huwei Township",
+   "tagline": "An old mill that still smells of sugar",
+   "description": "Built in 1907 and still making sugar, this is one of the last places in Taiwan where cane trains run.\n\nIn the winter season narrow-gauge trains haul cane through town. The old Huwei iron bridge and park beside it make a good walk.",
+   "highlights": [
+    "Built 1907",
+    "Cane trains",
+    "Huwei iron bridge"
+   ],
+   "access": "Bus or taxi from HSR Yunlin Station",
+   "bestSeason": "December to March, milling season",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "虎尾鎮",
+   "tagline": "今も砂糖の香る製糖工場",
+   "description": "1907年に建てられ、今も製糖を続ける工場で、サトウキビを運ぶ列車が残る台湾でも数少ない場所です。\n\n冬の製糖期には小さな列車が町を横切ります。隣の虎尾鉄橋と公園は散歩や撮影に向いています。",
+   "highlights": [
+    "1907年創建",
+    "サトウキビ列車",
+    "虎尾鉄橋"
+   ],
+   "access": "高鉄雲林駅からバスまたはタクシー",
+   "bestSeason": "12月〜3月の製糖期",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-art-museum",
+  "prefCode": "13",
+  "municipalityName": "西區",
+  "category": "歷史文化",
+  "wikiTitle": "嘉義市立美術館",
+  "wikidata": "Q103823910",
+  "commonsCategory": "Chiayi Art Museum",
+  "commonsQuery": "Chiayi Art Museum",
+  "lat": 23.47713889,
+  "lon": 120.44055556,
+  "name": "嘉義市立美術館",
+  "nameEn": "Chiayi Art Museum",
+  "nameJa": "嘉義市立美術館",
+  "zh": {
+   "tagline": "菸酒公賣局老屋裡的美術館",
+   "description": "由菸酒公賣局嘉義分局的老建築改建，2020年正式開館，新舊建材結合得很漂亮。\n\n嘉義素有畫都之稱，館內常以在地藝術家為主題辦展，就在車站到文化路之間，順路就能進來。",
+   "highlights": [
+    "歷史建築改造",
+    "在地畫家展覽",
+    "車站步行可達"
+   ],
+   "access": "臺鐵嘉義站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West District",
+   "tagline": "Art in the old monopoly bureau",
+   "description": "Converted from the old Chiayi branch of the tobacco and wine monopoly, it opened in 2020 with a handsome mix of old and new.\n\nChiayi is known as a city of painters, and local artists often feature. It sits between the station and Wenhua Road.",
+   "highlights": [
+    "Converted historic building",
+    "Local painters",
+    "Near the station"
+   ],
+   "access": "Walk from TRA Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "西区",
+   "tagline": "旧専売局の建物の美術館",
+   "description": "旧専売局嘉義分局の建物を改修し、2020年に正式開館しました。新旧の建材の組み合わせが見事です。\n\n「画都」と呼ばれる嘉義らしく、地元の画家を取り上げる展示も多くあります。駅と文化路の間にあり立ち寄りやすい場所です。",
+   "highlights": [
+    "歴史建築の再生",
+    "地元画家の展示",
+    "駅から徒歩"
+   ],
+   "access": "台鉄嘉義駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-lantan-reservoir",
+  "prefCode": "13",
+  "municipalityName": "東區",
+  "category": "自然風景",
+  "wikiTitle": "蘭潭水庫",
+  "wikidata": "Q15910017",
+  "commonsCategory": "Lantan Reservoir",
+  "commonsQuery": "Lantan Reservoir",
+  "lat": 23.46972222,
+  "lon": 120.47861111,
+  "name": "蘭潭",
+  "nameEn": "Lantan Reservoir",
+  "nameJa": "蘭潭",
+  "zh": {
+   "tagline": "嘉義人的月光湖",
+   "description": "蘭潭舊名紅毛埤，相傳是荷蘭人操練水軍的地方，「蘭潭泛月」名列嘉義八景。\n\n環湖有步道與自行車道，傍晚很多市民來運動，嘉義大學就在附近。",
+   "highlights": [
+    "嘉義八景之一",
+    "環湖步道",
+    "黃昏與月色"
+   ],
+   "access": "臺鐵嘉義站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "East District",
+   "tagline": "Chiayi's moonlit lake",
+   "description": "Once called Hongmao Pond, it is said to be where the Dutch trained their boats, and \"moon over Lantan\" is one of Chiayi's eight views.\n\nWalking and cycling paths follow the shore, busy with locals at dusk.",
+   "highlights": [
+    "One of Chiayi's eight views",
+    "Lakeside path",
+    "Dusk and moonlight"
+   ],
+   "access": "Bus from TRA Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "東区",
+   "tagline": "月の名所の湖",
+   "description": "旧名は紅毛埤。オランダ人が水軍を訓練した場所と伝わり、「蘭潭泛月」は嘉義八景の一つです。\n\n湖畔には遊歩道と自転車道があり、夕方は市民でにぎわいます。嘉義大学も近くです。",
+   "highlights": [
+    "嘉義八景の一つ",
+    "湖畔の道",
+    "夕暮れと月"
+   ],
+   "access": "台鉄嘉義駅からバス",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "chiayi-beimen-station",
+  "prefCode": "13",
+  "municipalityName": "東區",
+  "category": "歷史文化",
+  "wikiTitle": "北門車站 (嘉義市)",
+  "wikidata": "Q10904058",
+  "commonsCategory": "Beimen Station (Chiayi)",
+  "commonsQuery": "Beimen Station and Alishan Railway Garage Park",
+  "lat": 23.48777778,
+  "lon": 120.45444444,
+  "name": "北門車站與阿里山林鐵車庫園區",
+  "nameEn": "Beimen Station and Alishan Railway Garage Park",
+  "nameJa": "北門駅と阿里山林業鉄道車庫園区",
+  "zh": {
+   "tagline": "阿里山林鐵的起點老站",
+   "description": "北門驛在1912年啟用，是阿里山林業鐵路的老車站與市定古蹟；木造站房近年整修，參觀前請看官方公告。\n\n新站與舊站相鄰，附近的車庫園區停放退役蒸汽火車，走路就到檜意森活村。",
+   "highlights": [
+    "1912年老站",
+    "退役蒸汽火車",
+    "步行到檜意森活村"
+   ],
+   "access": "臺鐵嘉義站轉乘公車或步行",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "East District",
+   "tagline": "The old gateway to the Alishan railway",
+   "description": "Opened in 1912, the wooden Beimen Station is a city monument on the Alishan Forest Railway. It has been under restoration, so check access first.\n\nThe working station is next to it, retired steam engines rest in the nearby garage park, and Hinoki Village is a short walk away.",
+   "highlights": [
+    "1912 station",
+    "Retired steam engines",
+    "Walk to Hinoki Village"
+   ],
+   "access": "Bus or walk from TRA Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "東区",
+   "tagline": "阿里山鉄道の玄関口",
+   "description": "1912年開業の木造駅舎は阿里山林業鉄道の歴史ある駅で、市の古跡です。近年は修復が行われているため、見学前に公式案内をご確認ください。\n\n現在の駅は隣にあり、近くの車庫園区には引退した蒸気機関車が並びます。檜意森活村へも歩いて行けます。",
+   "highlights": [
+    "1912年の駅",
+    "引退した蒸気機関車",
+    "檜意森活村へ徒歩"
+   ],
+   "access": "台鉄嘉義駅からバスまたは徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-east-market",
+  "prefCode": "13",
+  "municipalityName": "東區",
+  "category": "美食街區",
+  "wikiTitle": "嘉義東市場",
+  "wikidata": "Q85877801",
+  "commonsCategory": "Chiayi East Market",
+  "commonsQuery": "Chiayi East Market",
+  "lat": 23.478977,
+  "lon": 120.454158,
+  "name": "嘉義東市場",
+  "nameEn": "Chiayi East Market",
+  "nameJa": "嘉義東市場",
+  "zh": {
+   "tagline": "1900年開市的美食市場",
+   "description": "東市場從1900年營業到現在，市場內有208個攤位，是嘉義人買菜、吃早餐的地方。\n\n牛雜湯、筒仔米糕、春捲都很出名，很多店賣完就收，早上來最好。",
+   "highlights": [
+    "百年傳統市場",
+    "牛雜湯",
+    "筒仔米糕"
+   ],
+   "access": "臺鐵嘉義站轉乘公車或計程車",
+   "bestSeason": "全年皆宜，建議早上前往",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "East District",
+   "tagline": "A food market since 1900",
+   "description": "Trading since 1900 with 208 stalls, this is where Chiayi shops and breakfasts.\n\nBeef offal soup, tube rice cake and fresh spring rolls are the favourites. Many stalls close once sold out, so come in the morning.",
+   "highlights": [
+    "Century-old market",
+    "Beef offal soup",
+    "Tube rice cake"
+   ],
+   "access": "Bus or taxi from TRA Chiayi Station",
+   "bestSeason": "All year, best in the morning",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "東区",
+   "tagline": "1900年開設の食の市場",
+   "description": "1900年から続き、208の店が入る市場で、嘉義の人々が買い物と朝食に通う場所です。\n\n牛モツのスープ、筒仔米糕、春巻きが有名です。売り切れ次第閉まる店も多いので、午前中に訪れましょう。",
+   "highlights": [
+    "百年の市場",
+    "牛モツスープ",
+    "筒仔米糕"
+   ],
+   "access": "台鉄嘉義駅からバスまたはタクシー",
+   "bestSeason": "通年、午前中がおすすめ",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-dongshi-fishermans-wharf",
+  "prefCode": "14",
+  "municipalityName": "東石鄉",
+  "category": "自然風景",
+  "wikiTitle": "東石漁人碼頭",
+  "wikidata": "Q19852822",
+  "commonsCategory": "Dongshi Fisherman's Wharf",
+  "commonsQuery": "Dongshi Fisherman's Wharf",
+  "lat": 23.44888889,
+  "lon": 120.13591667,
+  "name": "東石漁人碼頭",
+  "nameEn": "Dongshi Fisherman's Wharf",
+  "nameJa": "東石漁人碼頭",
+  "zh": {
+   "tagline": "吃蚵仔、玩水、看外傘頂洲",
+   "description": "東石以養蚵聞名，漁人碼頭有親子戲水區、人工沙灘與海產街，夏天特別熱鬧。\n\n這裡也是搭船前往外傘頂洲的出發地之一，傍晚坐在海堤上看夕陽很放鬆。",
+   "highlights": [
+    "東石鮮蚵",
+    "親子戲水",
+    "外傘頂洲遊船"
+   ],
+   "access": "高鐵嘉義站轉乘台灣好行或開車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Dongshi Township",
+   "tagline": "Oysters, water play and a sandbar offshore",
+   "description": "Dongshi is oyster country. Its wharf has a children's water area, an artificial beach and seafood stalls, busiest in summer.\n\nBoats leave from here for the Waisanding sandbar, and the seawall is a relaxing place for sunset.",
+   "highlights": [
+    "Dongshi oysters",
+    "Water play",
+    "Boats to Waisanding"
+   ],
+   "access": "Tourist shuttle from HSR Chiayi, or by car",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "東石郷",
+   "tagline": "牡蠣と水遊び、沖の砂州",
+   "description": "牡蠣養殖で知られる東石の港に、親子向けの水遊び場、人工の砂浜、海鮮街があり、夏は特ににぎわいます。\n\n沖の砂州「外傘頂洲」への船もここから出ます。夕方は堤防で夕日を眺めましょう。",
+   "highlights": [
+    "東石の牡蠣",
+    "水遊び",
+    "外傘頂洲の船"
+   ],
+   "access": "高鉄嘉義駅から観光バスまたは車",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-budai-harbor",
+  "prefCode": "14",
+  "municipalityName": "布袋鎮",
+  "category": "美食街區",
+  "wikiTitle": "布袋港",
+  "wikidata": "Q11059735",
+  "commonsCategory": "Budai Port Passenger Terminal",
+  "commonsQuery": "Budai Harbor and Fish Market",
+  "lat": 23.37983,
+  "lon": 120.15568,
+  "name": "布袋港與觀光漁市",
+  "nameEn": "Budai Harbor and Fish Market",
+  "nameJa": "布袋港と観光魚市場",
+  "zh": {
+   "tagline": "買海鮮，搭船去澎湖",
+   "description": "布袋港有開往澎湖馬公的客船，也是嘉義沿海的海鮮集散地，觀光漁市裡蚵仔、蝦蟹、魚乾一字排開。\n\n買好海鮮可以請店家代客料理，附近還有高跟鞋教堂與鹽田風景。",
+   "highlights": [
+    "觀光漁市",
+    "澎湖航線",
+    "代客料理"
+   ],
+   "access": "高鐵嘉義站轉乘公車至布袋",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Budai Township",
+   "tagline": "Seafood, and the boat to Penghu",
+   "description": "Passenger ferries leave Budai for Magong in Penghu, and the fish market is piled with oysters, prawns, crab and dried fish.\n\nBuy your seafood and have a stall cook it. The High-Heel Church and old salt fields are nearby.",
+   "highlights": [
+    "Fish market",
+    "Ferry to Penghu",
+    "Cooked to order"
+   ],
+   "access": "Bus to Budai from HSR Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "布袋鎮",
+   "tagline": "海鮮を買い、船で澎湖へ",
+   "description": "澎湖・馬公行きの客船が発着し、観光魚市場には牡蠣、海老、蟹、干物がずらりと並びます。\n\n買った海鮮はその場で調理してもらえます。ハイヒール教会や塩田の風景も近くです。",
+   "highlights": [
+    "観光魚市場",
+    "澎湖航路",
+    "その場で調理"
+   ],
+   "access": "高鉄嘉義駅からバスで布袋へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-xingang-fengtian-temple",
+  "prefCode": "14",
+  "municipalityName": "新港鄉",
+  "category": "歷史文化",
+  "wikiTitle": "新港奉天宮",
+  "wikidata": "Q11083241",
+  "commonsCategory": "Fongtien Temple, Singang Township",
+  "commonsQuery": "Xingang Fengtian Temple",
+  "lat": 23.5567,
+  "lon": 120.3479,
+  "name": "新港奉天宮",
+  "nameEn": "Xingang Fengtian Temple",
+  "nameJa": "新港奉天宮",
+  "zh": {
+   "tagline": "大甲媽祖遶境的終點大廟",
+   "description": "新港奉天宮主祀天上聖母，是嘉義縣定古蹟，也是每年大甲媽祖遶境的重要駐駕地。\n\n廟前街上可以買新港飴、吃鴨肉羹，舊新港車站附近還有鐵道公園。",
+   "highlights": [
+    "大甲媽祖遶境重鎮",
+    "縣定古蹟",
+    "新港飴"
+   ],
+   "access": "臺鐵嘉義站或民雄站轉乘公車",
+   "bestSeason": "全年皆宜；農曆3月大甲媽遶境期最熱鬧",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xingang Township",
+   "tagline": "Turning point of the great Mazu pilgrimage",
+   "description": "Dedicated to Mazu and listed as a county monument, this temple is the key stop where the Dajia Mazu pilgrimage turns back each year.\n\nBuy Xingang candy and eat duck soup on the street outside, then see the old sugar-railway station park.",
+   "highlights": [
+    "Key pilgrimage stop",
+    "County monument",
+    "Xingang candy"
+   ],
+   "access": "Bus from TRA Chiayi or Minxiong Station",
+   "bestSeason": "All year; busiest during the third-month pilgrimage",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "新港郷",
+   "tagline": "媽祖巡礼の折り返しの名刹",
+   "description": "媽祖を祀る嘉義県定古跡で、毎年の大甲媽祖巡礼で神輿が滞在する重要な廟です。\n\n門前では名物の新港飴や鴨肉のとろみスープを味わえます。旧新港駅の鉄道公園も近くです。",
+   "highlights": [
+    "媽祖巡礼の要所",
+    "県定古跡",
+    "新港飴"
+   ],
+   "access": "台鉄嘉義駅または民雄駅からバス",
+   "bestSeason": "通年、旧暦3月の巡礼が最もにぎやか",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-suantou-sugar-factory",
+  "prefCode": "14",
+  "municipalityName": "六腳鄉",
+  "category": "歷史文化",
+  "wikiTitle": "蒜頭糖廠",
+  "wikidata": "Q15956669",
+  "commonsCategory": "Suantou Sugar Factory",
+  "commonsQuery": "Suantou Sugar Factory",
+  "lat": 23.479446,
+  "lon": 120.299717,
+  "name": "蒜頭糖廠",
+  "nameEn": "Suantou Sugar Factory",
+  "nameJa": "蒜頭製糖工場",
+  "zh": {
+   "tagline": "坐五分車逛糖廠",
+   "description": "建於1906年，日治時期曾是全臺第三大糖廠，2001年因颱風淹水停止製糖，隔年轉型開放參觀。\n\n可以搭五分車看田園，也能參觀老廠房與宿舍，離故宮南院不遠。",
+   "highlights": [
+    "五分車體驗",
+    "1906年糖廠",
+    "鄰近故宮南院"
+   ],
+   "access": "高鐵嘉義站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Liujiao Township",
+   "tagline": "Ride the little sugar train",
+   "description": "Built in 1906 and once Taiwan's third-largest mill, it stopped making sugar after typhoon floods in 2001 and reopened to visitors the next year.\n\nRide the narrow-gauge train through the fields and see the old plant. The Southern Branch of the Palace Museum is close.",
+   "highlights": [
+    "Sugar train rides",
+    "Built 1906",
+    "Near the Southern Branch"
+   ],
+   "access": "Bus or taxi from HSR Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "六脚郷",
+   "tagline": "小さな製糖列車でめぐる",
+   "description": "1906年創建で、日本統治時代は台湾第3の規模を誇りました。2001年の台風による浸水で製糖をやめ、翌年から見学施設となりました。\n\n小さな列車で田園を走り、古い工場を見学できます。故宮南院からも近い場所です。",
+   "highlights": [
+    "製糖列車",
+    "1906年の工場",
+    "故宮南院の近く"
+   ],
+   "access": "高鉄嘉義駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-taiping-suspension-bridge",
+  "prefCode": "14",
+  "municipalityName": "梅山鄉",
+  "category": "自然風景",
+  "wikiTitle": "太平雲梯",
+  "wikidata": "Q38251826",
+  "commonsCategory": "Taiping Sky Bridge",
+  "commonsQuery": "Taiping Suspension Bridge",
+  "lat": 23.5599,
+  "lon": 120.5978,
+  "name": "太平雲梯",
+  "nameEn": "Taiping Suspension Bridge",
+  "nameJa": "太平雲梯",
+  "zh": {
+   "tagline": "站在雲海上的懸索橋",
+   "description": "太平雲梯在梅山鄉太平村，海拔約一千公尺，曾是全臺最長的懸索橋。\n\n天氣好時能遠望嘉南平原，起霧時像走在雲裡。旁邊的太平老街可以喝高山茶、吃愛玉。需購票並留意休園日。",
+   "highlights": [
+    "雲海與平原景觀",
+    "曾為全臺最長",
+    "太平老街"
+   ],
+   "access": "嘉義市搭台灣好行或公車經梅山上山",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Meishan Township",
+   "tagline": "A bridge above the clouds",
+   "description": "In Taiping, Meishan, at about 1,000 m, this was once Taiwan's longest suspension footbridge.\n\nClear days open onto the Chianan plain; on misty ones you walk through cloud. Taste mountain tea in the old street beside it. Tickets are required and closing days apply.",
+   "highlights": [
+    "Cloud and plain views",
+    "Once the longest",
+    "Taiping Old Street"
+   ],
+   "access": "Tourist shuttle or bus via Meishan",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "梅山郷",
+   "tagline": "雲海の上の吊り橋",
+   "description": "梅山郷太平村の標高約1,000メートルにあり、かつては台湾最長の吊り橋でした。\n\n晴れた日は嘉南平野を見渡し、霧の日は雲の中を歩くようです。隣の太平老街では高山茶や愛玉を楽しめます。入場券が必要で、休園日にご注意ください。",
+   "highlights": [
+    "雲海と平野の眺め",
+    "かつて台湾最長",
+    "太平老街"
+   ],
+   "access": "嘉義から観光バス、梅山経由",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "chiayi-tropic-of-cancer",
+  "prefCode": "14",
+  "municipalityName": "水上鄉",
+  "category": "城市地標",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Monument of Tropic of Cancer, Chiayi",
+  "commonsQuery": "Tropic of Cancer Monument and Solar Exploration Center",
+  "lat": 23.45338,
+  "lon": 120.41646,
+  "name": "北回歸線標誌與太陽館",
+  "nameEn": "Tropic of Cancer Monument and Solar Exploration Center",
+  "nameJa": "北回帰線標識と太陽館",
+  "zh": {
+   "tagline": "一步跨越熱帶與亞熱帶",
+   "description": "北回歸線從嘉義水上通過，1908年就在這裡立碑，現場可以看到歷代不同樣式的標誌。\n\n夏至正午太陽幾乎直射頭頂，影子會消失；旁邊像飛碟的太陽館適合帶孩子認識天文。",
+   "highlights": [
+    "1908年起立碑",
+    "夏至無影",
+    "太陽館天文展示"
+   ],
+   "access": "臺鐵嘉義站轉乘公車至水上",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Shuishang Township",
+   "tagline": "Step between tropics and subtropics",
+   "description": "The Tropic of Cancer crosses Shuishang, where a marker was first raised in 1908. Successive versions stand on the site.\n\nAt noon on the summer solstice your shadow all but vanishes. The saucer-shaped centre next door introduces astronomy to children.",
+   "highlights": [
+    "Markers since 1908",
+    "Shadowless solstice",
+    "Astronomy displays"
+   ],
+   "access": "Bus to Shuishang from TRA Chiayi Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "水上郷",
+   "tagline": "熱帯と亜熱帯をまたぐ",
+   "description": "嘉義県水上を北回帰線が通り、1908年に最初の標識が建てられました。歴代の標識の姿を見ることができます。\n\n夏至の正午には太陽がほぼ真上に来て、影が消えます。円盤のような太陽館では天文を学べます。",
+   "highlights": [
+    "1908年からの標識",
+    "夏至に影が消える",
+    "天文展示"
+   ],
+   "access": "台鉄嘉義駅からバスで水上へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-garden-night-market",
+  "prefCode": "15",
+  "municipalityName": "北區",
+  "category": "美食街區",
+  "wikiTitle": "花園夜市",
+  "wikidata": "Q5360584",
+  "commonsCategory": "Tainan Flower Night Market",
+  "commonsQuery": "Tainan Garden Night Market",
+  "lat": 23.010668,
+  "lon": 120.199668,
+  "name": "花園夜市",
+  "nameEn": "Tainan Garden Night Market",
+  "nameJa": "花園夜市",
+  "zh": {
+   "tagline": "南臺灣規模最大的夜市",
+   "description": "花園夜市在臺南北區，近400個攤位，是南部規模最大的流動夜市，旗海招牌是它的標誌。\n\n主要在週四、六、日營業，週五請先查詢。蚵仔煎、牛排、炸物之外也有大片遊戲區。",
+   "highlights": [
+    "近400攤",
+    "週四六日營業",
+    "旗海招牌"
+   ],
+   "access": "臺鐵臺南站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "週四、六、日傍晚至深夜，週五依公告"
+  },
+  "en": {
+   "municipalityName": "North District",
+   "tagline": "South Taiwan's largest night market",
+   "description": "In Tainan's North District, this open-air market has close to 400 stalls under a sea of tall banners, the largest in the south.\n\nIt opens mainly on Thursdays, Saturdays and Sundays; check first for Fridays. Besides the food there is a big games area.",
+   "highlights": [
+    "Nearly 400 stalls",
+    "Mainly Thu, Sat, Sun",
+    "Sea of banners"
+   ],
+   "access": "Bus or taxi from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Evenings on Thu, Sat and Sun; check Fri"
+  },
+  "ja": {
+   "municipalityName": "北区",
+   "tagline": "南台湾最大の夜市",
+   "description": "台南市北区にある約400店の夜市で、南部最大の規模です。高く掲げられたのぼり旗が目印です。\n\n営業は主に木・土・日曜なので、曜日を確認しましょう。食べ物のほかゲームの屋台も充実しています。",
+   "highlights": [
+    "約400店",
+    "木・土・日の営業",
+    "のぼり旗の海"
+   ],
+   "access": "台鉄台南駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "木・土・日曜の夕方〜深夜（金曜は要確認）"
+  }
+ },
+ {
+  "id": "tainan-shennong-street",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Shennong Street",
+  "commonsQuery": "Shennong Street",
+  "lat": 22.9978,
+  "lon": 120.19601,
+  "name": "神農街",
+  "nameEn": "Shennong Street",
+  "nameJa": "神農街",
+  "zh": {
+   "tagline": "五條港的老屋與夜燈",
+   "description": "神農街舊稱北勢街，清代是五條港的貨運要道，兩旁兩層樓木造街屋保留至今。\n\n白天看老門窗，晚上燈籠亮起、酒吧與咖啡館開門，是臺南最有味道的夜間散步路線。",
+   "highlights": [
+    "五條港老街屋",
+    "夜間燈籠",
+    "咖啡館與酒吧"
+   ],
+   "access": "臺鐵臺南站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "Old houses and lanterns by the lost canals",
+   "description": "Formerly Beishi Street, it served the Five Canals trade in the Qing era, and its two-storey timber shophouses survive.\n\nAdmire the old doors by day; after dark lanterns glow and bars and cafés open, making this Tainan's most atmospheric evening walk.",
+   "highlights": [
+    "Canal-era shophouses",
+    "Lanterns at night",
+    "Cafés and bars"
+   ],
+   "access": "Bus or taxi from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "五条港に残る古い町並み",
+   "description": "旧名は北勢街。清代は五条港の荷を運ぶ要路で、二階建ての木造町家が今も残ります。\n\n昼は古い扉や窓を眺め、夜は提灯が灯ってバーやカフェが開きます。台南で最も趣のある夜の散歩道です。",
+   "highlights": [
+    "五条港の町家",
+    "夜の提灯",
+    "カフェとバー"
+   ],
+   "access": "台鉄台南駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "tainan-hayashi-department-store",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "歷史文化",
+  "wikiTitle": "林百貨",
+  "wikidata": "Q3846861",
+  "commonsCategory": "Hayashi Department Store",
+  "commonsQuery": "Hayashi Department Store",
+  "lat": 22.9918154,
+  "lon": 120.2025435,
+  "name": "林百貨",
+  "nameEn": "Hayashi Department Store",
+  "nameJa": "林百貨（ハヤシ百貨店）",
+  "zh": {
+   "tagline": "屋頂有神社的1932年百貨",
+   "description": "1932年12月開幕，是南臺灣第一間百貨公司，當時就有電梯，臺南人叫它「五層樓仔」。\n\n整修後在2014年重新營業，賣臺灣設計商品與伴手禮，屋頂保留神社遺跡與戰時彈痕。",
+   "highlights": [
+    "南臺灣首間百貨",
+    "屋頂神社遺跡",
+    "臺灣設計伴手禮"
+   ],
+   "access": "臺鐵臺南站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "A 1932 store with a shrine on its roof",
+   "description": "Opened in December 1932 as south Taiwan's first department store, complete with a lift, it was known locally as the \"five-storey house\".\n\nRestored and reopened in 2014, it sells Taiwanese design goods and gifts. The roof keeps its shrine and wartime scars.",
+   "highlights": [
+    "South Taiwan's first department store",
+    "Rooftop shrine",
+    "Local design gifts"
+   ],
+   "access": "Bus or taxi from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "屋上に神社がある1932年の百貨店",
+   "description": "1932年12月に南台湾初の百貨店として開業し、当時からエレベーターを備え、「五層楼仔」と親しまれました。\n\n修復を経て2014年に再開し、台湾デザインの雑貨や土産を扱います。屋上には神社跡と戦時の弾痕が残ります。",
+   "highlights": [
+    "南台湾初の百貨店",
+    "屋上の神社跡",
+    "台湾デザイン雑貨"
+   ],
+   "access": "台鉄台南駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-blueprint-park",
+  "prefCode": "15",
+  "municipalityName": "南區",
+  "category": "城市地標",
+  "wikiTitle": "藍晒圖文創園區",
+  "wikidata": "Q48727563",
+  "commonsCategory": "Blueprint Culture and Creative Park",
+  "commonsQuery": "Blueprint Cultural & Creative Park",
+  "lat": 22.98711111,
+  "lon": 120.19733333,
+  "name": "藍晒圖文創園區",
+  "nameEn": "Blueprint Cultural & Creative Park",
+  "nameJa": "藍晒図文創園区",
+  "zh": {
+   "tagline": "藍色牆面的立體設計圖",
+   "description": "園區由舊司法宿舍改造，2015年開放，藍底白線的牆面讓整棟房子看起來像攤開的設計圖。\n\n晚上點燈最好拍，裡面有文創小店與餐飲，對面就是大型百貨。",
+   "highlights": [
+    "立體藍晒圖牆",
+    "夜間點燈",
+    "文創小店"
+   ],
+   "access": "臺鐵臺南站轉乘公車至新光三越新天地",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "South District",
+   "tagline": "A house drawn like a blueprint",
+   "description": "Converted from old judicial dormitories and opened in 2015, it is known for a blue wall with white lines that makes the house look like an unfolded blueprint.\n\nPhotograph it lit up at night, browse the small shops, and cross the road for a large department store.",
+   "highlights": [
+    "3D blueprint wall",
+    "Night lighting",
+    "Creative shops"
+   ],
+   "access": "Bus from TRA Tainan Station to Shin Kong Mitsukoshi",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "南区",
+   "tagline": "青い壁に描かれた設計図の家",
+   "description": "旧司法宿舎を改修して2015年に開園しました。青地に白い線の壁で、家全体が設計図のように見えます。\n\n灯りがともる夜が撮影に最適です。園内には雑貨店や飲食店があり、向かいは大型百貨店です。",
+   "highlights": [
+    "立体的な青い壁",
+    "夜の点灯",
+    "雑貨店"
+   ],
+   "access": "台鉄台南駅からバスで新光三越新天地へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-anping-old-street",
+  "prefCode": "15",
+  "municipalityName": "安平區",
+  "category": "美食街區",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Anping Old Street",
+  "commonsQuery": "Anping Old Street",
+  "lat": 23.00062,
+  "lon": 120.16292,
+  "name": "安平老街",
+  "nameEn": "Anping Old Street",
+  "nameJa": "安平老街",
+  "zh": {
+   "tagline": "蝦餅、蜜餞與劍獅",
+   "description": "老街以延平街為主，常被稱為「臺灣第一街」，從荷蘭時期就有街道發展，巷子裡還看得到劍獅門飾。\n\n蝦餅、蜜餞、蚵仔煎、豆花都在附近，和安平古堡、安平樹屋走路就能串起來。",
+   "highlights": [
+    "臺灣第一街",
+    "劍獅門飾",
+    "蝦餅與蜜餞"
+   ],
+   "access": "臺鐵臺南站轉乘公車至安平古堡",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Anping District",
+   "tagline": "Prawn crackers, candied fruit and sword lions",
+   "description": "Centred on Yanping Street, often called Taiwan's first street, it traces back to the Dutch era, and sword-lion charms still guard doors in the lanes.\n\nPrawn crackers, candied fruit, oyster omelettes and tofu pudding are all here, within a walk of the old fort and tree house.",
+   "highlights": [
+    "\"Taiwan's first street\"",
+    "Sword-lion charms",
+    "Prawn crackers and candied fruit"
+   ],
+   "access": "Bus from TRA Tainan Station to Anping Old Fort",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "安平区",
+   "tagline": "海老せんべいと蜜餞、剣獅",
+   "description": "延平街を中心とし、「台湾第一街」とも呼ばれます。オランダ時代に始まる街で、路地には魔除けの剣獅が残ります。\n\n海老せんべい、蜜餞、牡蠣オムレツ、豆花がそろい、安平古堡や安平樹屋へも歩いて回れます。",
+   "highlights": [
+    "台湾第一街",
+    "剣獅の飾り",
+    "海老せんべいと蜜餞"
+   ],
+   "access": "台鉄台南駅からバスで安平古堡へ",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "tainan-anping-tree-house",
+  "prefCode": "15",
+  "municipalityName": "安平區",
+  "category": "歷史文化",
+  "wikiTitle": "安平樹屋",
+  "wikidata": "Q10946670",
+  "commonsCategory": "Anping Tree House",
+  "commonsQuery": "Anping Tree House and Tait & Co.",
+  "lat": 23.00332,
+  "lon": 120.159751,
+  "name": "安平樹屋與德記洋行",
+  "nameEn": "Anping Tree House and Tait & Co.",
+  "nameJa": "安平樹屋と徳記洋行",
+  "zh": {
+   "tagline": "被榕樹包住的老倉庫",
+   "description": "原是德記洋行的倉庫，約建於19世紀末，荒廢後榕樹氣根爬滿牆面、取代屋頂，形成人樹共生的奇景。\n\n園內有高架步道可以從樹冠看下去，旁邊的德記洋行介紹安平的貿易歷史。",
+   "highlights": [
+    "榕樹與老屋共生",
+    "高架步道",
+    "德記洋行"
+   ],
+   "access": "臺鐵臺南站轉乘公車至安平",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Anping District",
+   "tagline": "A warehouse swallowed by banyans",
+   "description": "A late 19th-century warehouse of Tait & Co., it was abandoned until banyan roots covered its walls and replaced the roof.\n\nRaised walkways lead through the canopy, and the merchant house next door tells the story of Anping's trade.",
+   "highlights": [
+    "Banyans entwined with ruins",
+    "Raised walkways",
+    "Old merchant house"
+   ],
+   "access": "Bus to Anping from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "安平区",
+   "tagline": "ガジュマルに包まれた倉庫",
+   "description": "19世紀末ごろに建てられた徳記洋行の倉庫です。放置されるうちにガジュマルの根が壁を覆い、枝葉が屋根代わりになりました。\n\n園内の高架歩道から樹冠を見下ろせます。隣の徳記洋行では安平の貿易の歴史を紹介しています。",
+   "highlights": [
+    "ガジュマルと建物の共生",
+    "高架歩道",
+    "徳記洋行"
+   ],
+   "access": "台鉄台南駅からバスで安平へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-eternal-golden-castle",
+  "prefCode": "15",
+  "municipalityName": "安平區",
+  "category": "歷史文化",
+  "wikiTitle": "二鯤鯓砲臺",
+  "wikidata": "Q697518",
+  "commonsCategory": "Eternal Golden Castle",
+  "commonsQuery": "Eternal Golden Castle",
+  "lat": 22.988531,
+  "lon": 120.160207,
+  "name": "億載金城（二鯤鯓砲臺）",
+  "nameEn": "Eternal Golden Castle",
+  "nameJa": "億載金城（二鯤鯓砲台）",
+  "zh": {
+   "tagline": "有護城河的清代西式砲臺",
+   "description": "沈葆楨為加強海防而建，1876年完工，是清代臺灣第一座現代化西式砲臺，現為國定古蹟。\n\n護城河環繞四角稜堡，城門上的「億載金城」題字很有氣勢，假日可留意操砲表演時間。",
+   "highlights": [
+    "1876年完工",
+    "國定古蹟",
+    "護城河與稜堡"
+   ],
+   "access": "臺鐵臺南站轉乘公車至億載金城",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Anping District",
+   "tagline": "A moated Qing-era fort",
+   "description": "Built by Shen Baozhen to strengthen coastal defence and finished in 1876, this was Taiwan's first modern Western-style fort and is a national monument.\n\nA moat rings the bastions, and the gate carries the inscription that gives the fort its name.",
+   "highlights": [
+    "Finished 1876",
+    "National monument",
+    "Moat and bastions"
+   ],
+   "access": "Bus from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "安平区",
+   "tagline": "堀に囲まれた清代の西洋式砲台",
+   "description": "沈葆楨が海防強化のために築き、1876年に完成した台湾初の近代的な西洋式砲台で、国定古跡です。\n\n堀が四隅の稜堡を囲み、城門には「億載金城」の文字が掲げられています。",
+   "highlights": [
+    "1876年完成",
+    "国定古跡",
+    "堀と稜堡"
+   ],
+   "access": "台鉄台南駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-confucius-temple",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "歷史文化",
+  "wikiTitle": "臺南孔子廟",
+  "wikidata": "Q697776",
+  "commonsCategory": "Tainan Confucius Temple",
+  "commonsQuery": "Tainan Confucius Temple",
+  "lat": 22.990523,
+  "lon": 120.204267,
+  "name": "臺南孔子廟",
+  "nameEn": "Tainan Confucius Temple",
+  "nameJa": "台南孔子廟",
+  "zh": {
+   "tagline": "全臺首學，1665年建立",
+   "description": "建於1665年，是臺灣最早的孔廟，清初曾是全臺唯一官學，門口「全臺首學」匾額就是這個由來。\n\n紅牆、老樹與大成殿十分安靜，對面府中街有小店與小吃，逛起來很順。",
+   "highlights": [
+    "臺灣最早孔廟",
+    "全臺首學匾額",
+    "府中街散步"
+   ],
+   "access": "臺鐵臺南站步行或轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "Taiwan's first Confucian school, 1665",
+   "description": "Founded in 1665, this is Taiwan's oldest Confucius temple. It was once the island's only official school, hence the \"first academy\" plaque at the gate.\n\nRed walls and old trees frame a quiet courtyard, and Fuzhong Street opposite is full of small shops and snacks.",
+   "highlights": [
+    "Oldest in Taiwan",
+    "\"First academy\" plaque",
+    "Fuzhong Street"
+   ],
+   "access": "Walk or bus from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "1665年創建の「全台首学」",
+   "description": "1665年創建の台湾最古の孔子廟です。清代初期は台湾唯一の官学で、門の「全台首学」の額はそのことに由来します。\n\n赤い壁と古木に囲まれた静かな境内です。向かいの府中街には小さな店や軽食が並びます。",
+   "highlights": [
+    "台湾最古の孔子廟",
+    "「全台首学」の額",
+    "府中街の散歩"
+   ],
+   "access": "台鉄台南駅から徒歩またはバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-national-museum-of-taiwan-literature",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "歷史文化",
+  "wikiTitle": "國立臺灣文學館",
+  "wikidata": "Q2422289",
+  "commonsCategory": "National Museum of Taiwan Literature",
+  "commonsQuery": "National Museum of Taiwan Literature",
+  "lat": 22.991993,
+  "lon": 120.204712,
+  "name": "國立臺灣文學館",
+  "nameEn": "National Museum of Taiwan Literature",
+  "nameJa": "国立台湾文学館",
+  "zh": {
+   "tagline": "舊臺南州廳裡的文學館",
+   "description": "臺灣第一座國家級文學博物館，2003年開館，館舍是1916年落成的舊臺南州廳，紅白相間的外牆很醒目。\n\n展覽談臺灣各族群與各語言的文學，和孔廟、美術館、林百貨都在步行範圍。",
+   "highlights": [
+    "舊臺南州廳建築",
+    "臺灣文學展覽",
+    "市中心步行圈"
+   ],
+   "access": "臺鐵臺南站步行或轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "Literature in the old prefectural hall",
+   "description": "Taiwan's first national museum of literature opened in 2003 in the former Tainan prefectural hall of 1916, a striking red-and-white building.\n\nExhibitions cover writing in Taiwan's many languages. The Confucius Temple, art museum and Hayashi are all within a walk.",
+   "highlights": [
+    "Old prefectural hall",
+    "Literature exhibitions",
+    "Walkable centre"
+   ],
+   "access": "Walk or bus from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "旧台南州庁の文学館",
+   "description": "2003年に開館した台湾初の国立文学博物館です。建物は1916年完成の旧台南州庁で、赤と白の外壁が目を引きます。\n\n台湾の多様な言語の文学を紹介しています。孔子廟、美術館、林百貨も徒歩圏内です。",
+   "highlights": [
+    "旧台南州庁",
+    "台湾文学の展示",
+    "中心部の徒歩圏"
+   ],
+   "access": "台鉄台南駅から徒歩またはバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-ten-drum-rende",
+  "prefCode": "15",
+  "municipalityName": "仁德區",
+  "category": "歷史文化",
+  "wikiTitle": "仁德糖廠",
+  "wikidata": "Q10883808",
+  "commonsCategory": "Rende Sugar Factory",
+  "commonsQuery": "Ten Drum Rende Creative Park",
+  "lat": 22.940332,
+  "lon": 120.230402,
+  "name": "十鼓仁糖文創園區",
+  "nameEn": "Ten Drum Rende Creative Park",
+  "nameJa": "十鼓仁糖文創園区",
+  "zh": {
+   "tagline": "百年糖廠裡聽鼓、玩滑梯",
+   "description": "前身是1909年設立的車路墘製糖所，後來由十鼓擊樂團進駐，把倉庫、糖槽改造成劇場與展演空間。\n\n可以看擊鼓表演，走糖廠高空步道、玩大型溜滑梯，附近就是木造的保安車站與奇美博物館。",
+   "highlights": [
+    "十鼓擊樂表演",
+    "糖廠工業遺產",
+    "鄰近保安車站"
+   ],
+   "access": "臺鐵保安站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Rende District",
+   "tagline": "Drumming and slides in an old sugar mill",
+   "description": "Founded in 1909 as the Cheluqian sugar mill, the site was taken over by the Ten Drum percussion group, which turned its warehouses and tanks into stages.\n\nWatch a drum show, walk the high catwalks and ride the giant slides. Wooden Bao'an Station and Chimei Museum are close.",
+   "highlights": [
+    "Ten Drum shows",
+    "Industrial heritage",
+    "Near Bao'an Station"
+   ],
+   "access": "Walk from TRA Bao'an Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "仁徳区",
+   "tagline": "製糖工場で太鼓と遊具",
+   "description": "1909年創立の車路墘製糖所が前身です。打楽器集団「十鼓」が入り、倉庫や糖蜜タンクを劇場や展示空間に変えました。\n\n太鼓の公演を鑑賞し、高所の歩道や大型滑り台も楽しめます。木造の保安駅や奇美博物館も近くです。",
+   "highlights": [
+    "十鼓の太鼓公演",
+    "製糖工場の遺産",
+    "保安駅の近く"
+   ],
+   "access": "台鉄保安駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-jingzijiao-salt-fields",
+  "prefCode": "15",
+  "municipalityName": "北門區",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Jingzaijiao Tile-paved Salt Fields",
+  "commonsQuery": "Jingzaijiao Tile-paved Salt Fields",
+  "lat": 23.25931,
+  "lon": 120.10826,
+  "name": "井仔腳瓦盤鹽田",
+  "nameEn": "Jingzaijiao Tile-paved Salt Fields",
+  "nameJa": "井仔脚瓦盤塩田",
+  "zh": {
+   "tagline": "夕陽下的白色鹽堆",
+   "description": "北門區的井仔腳是臺灣現存最古老的瓦盤鹽田，地面鋪碎瓦片，已有約兩百年歷史。\n\n一座座小鹽堆映在水面，日落時最美，也能體驗收鹽、挑鹽。請沿田埂行走，不要踩進結晶池。",
+   "highlights": [
+    "最古老瓦盤鹽田",
+    "夕陽倒影",
+    "收鹽體驗"
+   ],
+   "access": "建議開車，或自臺鐵新營站轉乘公車至北門",
+   "bestSeason": "10月至5月",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Beimen District",
+   "tagline": "White salt mounds at sunset",
+   "description": "In Beimen, these are Taiwan's oldest surviving tile-paved salt fields, their beds lined with broken pottery for some two centuries.\n\nSmall white mounds reflect in the water, loveliest at sunset, and you can try raking salt. Keep to the paths, not the pans.",
+   "highlights": [
+    "Oldest tile salt fields",
+    "Sunset reflections",
+    "Salt raking"
+   ],
+   "access": "By car, or bus from Xinying to Beimen",
+   "bestSeason": "October to May",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "北門区",
+   "tagline": "夕日に映える白い塩の山",
+   "description": "北門区にある台湾最古の瓦盤塩田で、割れた瓦を敷き詰めた塩田は約200年の歴史があります。\n\n小さな塩の山が水面に映り、日没時が最も美しい時間です。塩集めの体験もできます。結晶池には入らず、あぜ道を歩きましょう。",
+   "highlights": [
+    "最古の瓦盤塩田",
+    "夕日の映り込み",
+    "塩集め体験"
+   ],
+   "access": "車、または新営からバスで北門へ",
+   "bestSeason": "10月〜5月",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "tainan-art-museum",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "城市地標",
+  "wikiTitle": "臺南市美術館",
+  "wikidata": "Q15915271",
+  "commonsCategory": "Tainan Art Museum",
+  "commonsQuery": "Tainan Art Museum",
+  "lat": 22.991031,
+  "lon": 120.205196,
+  "name": "臺南市美術館",
+  "nameEn": "Tainan Art Museum",
+  "nameJa": "台南市美術館",
+  "zh": {
+   "tagline": "坂茂設計的白色五角屋頂",
+   "description": "南美館2019年開館，分為兩館：1館是日治時期的臺南警察署，2館由坂茂與石昭永建築師事務所設計。\n\n2館的五角形遮陽屋頂靈感來自鳳凰花，白色方盒層層堆疊，樓上平臺可以看市區。",
+   "highlights": [
+    "坂茂設計2館",
+    "舊警察署1館",
+    "鳳凰花意象屋頂"
+   ],
+   "access": "臺鐵臺南站步行或轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "A white pentagon by Shigeru Ban",
+   "description": "Opened in 2019 in two buildings: one the former Tainan police headquarters, the other new, designed by Shigeru Ban with Joe Shih Architects.\n\nThe new building's pentagonal shade, inspired by the flame tree blossom, covers a stack of white boxes with terraces over the city.",
+   "highlights": [
+    "Shigeru Ban building",
+    "Old police station",
+    "Flame-tree roof"
+   ],
+   "access": "Walk or bus from TRA Tainan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "坂茂が手がけた白い五角形",
+   "description": "2019年開館。1館は日本統治時代の台南警察署、2館は坂茂と石昭永の事務所による新築です。\n\n2館の五角形の日よけ屋根は鳳凰木の花に着想を得たもので、白い箱が積み重なり、テラスからは市街を眺められます。",
+   "highlights": [
+    "坂茂設計の2館",
+    "旧警察署の1館",
+    "鳳凰木の屋根"
+   ],
+   "access": "台鉄台南駅から徒歩またはバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "tainan-guohua-street",
+  "prefCode": "15",
+  "municipalityName": "中西區",
+  "category": "美食街區",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Guohua Street",
+  "lat": 22.9963,
+  "lon": 120.19849,
+  "name": "國華街",
+  "nameEn": "Guohua Street",
+  "nameJa": "国華街",
+  "zh": {
+   "tagline": "臺南小吃密度最高的一條街",
+   "description": "國華街三段靠近永樂市場，碗粿、割包、春捲、肉燥飯、浮水魚羹一家接一家。\n\n多數店從早上賣到下午，中午前後排隊最長。建議幾個人分著吃，再到旁邊的西市場與神農街散步。",
+   "highlights": [
+    "永樂市場小吃",
+    "碗粿與春捲",
+    "白天營業為主"
+   ],
+   "access": "臺鐵臺南站轉乘公車或計程車",
+   "bestSeason": "全年皆宜，建議早上到下午",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "West Central District",
+   "tagline": "Tainan's densest street of snacks",
+   "description": "Section 3, by Yongle Market, is one shop after another: savoury rice pudding, pork buns, spring rolls, minced pork rice and fish soup.\n\nMost serve from morning to afternoon, with the longest queues around noon. Share dishes, then stroll to the West Market and Shennong Street.",
+   "highlights": [
+    "Yongle Market snacks",
+    "Rice pudding and spring rolls",
+    "Mostly daytime"
+   ],
+   "access": "Bus or taxi from TRA Tainan Station",
+   "bestSeason": "All year, morning to afternoon",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中西区",
+   "tagline": "台南グルメが集まる通り",
+   "description": "永楽市場に近い三段には、碗粿、割包、春巻き、肉そぼろご飯、魚のとろみスープの店が次々と並びます。\n\n多くは朝から午後までの営業で、昼前後が最も混みます。何人かで分け合い、西市場や神農街へ散歩しましょう。",
+   "highlights": [
+    "永楽市場の軽食",
+    "碗粿と春巻き",
+    "昼の営業が中心"
+   ],
+   "access": "台鉄台南駅からバスまたはタクシー",
+   "bestSeason": "通年、朝から午後",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-dream-mall",
+  "prefCode": "16",
+  "municipalityName": "前鎮區",
+  "category": "城市地標",
+  "wikiTitle": "統一夢時代購物中心",
+  "wikidata": "Q5306407",
+  "commonsCategory": "Dream Mall",
+  "commonsQuery": "Dream Mall",
+  "lat": 22.59480556,
+  "lon": 120.30723889,
+  "name": "夢時代購物中心",
+  "nameEn": "Dream Mall",
+  "nameJa": "夢時代ショッピングモール",
+  "zh": {
+   "tagline": "樓頂有摩天輪的超大商場",
+   "description": "2007年開幕，總樓板面積約78,000坪，是全臺規模數一數二的購物中心。\n\n頂樓的高雄之眼摩天輪可以看港口與市區，商場裡有影城、餐廳與各種品牌，也常舉辦大型活動。",
+   "highlights": [
+    "高雄之眼摩天輪",
+    "全臺最大級商場",
+    "輕軌直達"
+   ],
+   "access": "高雄輕軌夢時代站",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Qianzhen District",
+   "tagline": "A giant mall crowned with a Ferris wheel",
+   "description": "Opened in 2007 with about 258,000 square metres of floor space, this is among Taiwan's very largest malls.\n\nThe Kaohsiung Eye on the roof looks over harbour and city, with a cinema, restaurants and big events below.",
+   "highlights": [
+    "Kaohsiung Eye wheel",
+    "Among Taiwan's largest",
+    "Direct by LRT"
+   ],
+   "access": "Kaohsiung LRT Dream Mall Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "前鎮区",
+   "tagline": "観覧車を載せた巨大モール",
+   "description": "2007年に開業した、延床面積約25万8,000平方メートルの台湾最大級のショッピングモールです。\n\n屋上の観覧車「高雄アイ」から港と街を見渡せます。映画館やレストランも充実し、大型イベントも開かれます。",
+   "highlights": [
+    "観覧車「高雄アイ」",
+    "台湾最大級",
+    "ライトレール直結"
+   ],
+   "access": "高雄ライトレール夢時代駅",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-liuhe-night-market",
+  "prefCode": "16",
+  "municipalityName": "新興區",
+  "category": "美食街區",
+  "wikiTitle": "六合夜市",
+  "wikidata": "Q701113",
+  "commonsCategory": "Liouho Night Market",
+  "commonsQuery": "Liuhe Night Market",
+  "lat": 22.633,
+  "lon": 120.30219444,
+  "name": "六合國際觀光夜市",
+  "nameEn": "Liuhe Night Market",
+  "nameJa": "六合夜市",
+  "zh": {
+   "tagline": "高雄最老牌的觀光夜市",
+   "description": "前身是大港埔夜市，戰後逐漸發展，如今每天傍晚封街成行人徒步區，是外地旅客最熟悉的高雄夜市。\n\n木瓜牛奶、海鮮粥、鹽蒸蝦和烤烏魚子都很有名，出捷運站就到，順便看光之穹頂。",
+   "highlights": [
+    "木瓜牛奶",
+    "海鮮小吃",
+    "美麗島站出口"
+   ],
+   "access": "高雄捷運美麗島站11號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Sinsing District",
+   "tagline": "Kaohsiung's classic night market",
+   "description": "Grown from the post-war Dagangpu market, the street closes to traffic each evening and is the Kaohsiung market visitors know best.\n\nPapaya milk, seafood congee, steamed prawns and grilled mullet roe are the names to look for, right outside the station with the Dome of Light.",
+   "highlights": [
+    "Papaya milk",
+    "Seafood snacks",
+    "By Formosa Boulevard Station"
+   ],
+   "access": "KMRT Formosa Boulevard Station, Exit 11",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "新興区",
+   "tagline": "高雄の老舗観光夜市",
+   "description": "戦後の大港埔夜市が前身で、毎日夕方から歩行者天国になります。旅行者に最もなじみのある高雄の夜市です。\n\nパパイヤミルク、海鮮粥、蒸し海老、焼きカラスミが有名です。光のドームがある美麗島駅を出てすぐです。",
+   "highlights": [
+    "パパイヤミルク",
+    "海鮮",
+    "美麗島駅の出口"
+   ],
+   "access": "高雄MRT美麗島駅11番出口",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "kaohsiung-ruifeng-night-market",
+  "prefCode": "16",
+  "municipalityName": "左營區",
+  "category": "美食街區",
+  "wikiTitle": "瑞豐夜市",
+  "wikidata": "Q7378744",
+  "commonsCategory": "Ruifeng Night Market",
+  "commonsQuery": "Ruifeng Night Market",
+  "lat": 22.665947,
+  "lon": 120.29982,
+  "name": "瑞豐夜市",
+  "nameEn": "Ruifeng Night Market",
+  "nameJa": "瑞豊夜市",
+  "zh": {
+   "tagline": "在地年輕人愛逛的夜市",
+   "description": "位在左營裕誠路與南屏路口，攤位密集排成一條條走道，小吃、遊戲、服飾都有。\n\n週一、週三公休，其他晚上人潮很多，和漢神巨蛋百貨一起逛剛好。",
+   "highlights": [
+    "週一週三公休",
+    "小吃與遊戲區",
+    "捷運巨蛋站旁"
+   ],
+   "access": "高雄捷運巨蛋站1號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，週一、週三公休"
+  },
+  "en": {
+   "municipalityName": "Zuoying District",
+   "tagline": "Where young locals go",
+   "description": "At Yucheng and Nanping roads in Zuoying, stalls are packed into narrow aisles of food, games and clothing.\n\nIt closes on Mondays and Wednesdays and is crowded on other nights. Hanshin Arena mall is around the corner.",
+   "highlights": [
+    "Closed Mon and Wed",
+    "Food and games",
+    "By Arena Station"
+   ],
+   "access": "KMRT Kaohsiung Arena Station, Exit 1",
+   "bestSeason": "All year",
+   "hours": "Evening to late night; closed Mon and Wed"
+  },
+  "ja": {
+   "municipalityName": "左営区",
+   "tagline": "地元の若者に人気の夜市",
+   "description": "左営の裕誠路と南屏路の角にあり、軽食、ゲーム、服の屋台が細い通路にぎっしり並びます。\n\n月・水曜は休みで、ほかの夜は大にぎわいです。漢神アリーナ百貨と一緒にどうぞ。",
+   "highlights": [
+    "月・水休み",
+    "軽食とゲーム",
+    "巨蛋駅そば"
+   ],
+   "access": "高雄MRT巨蛋駅1番出口",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜、月・水曜休み"
+  }
+ },
+ {
+  "id": "kaohsiung-sizihwan",
+  "prefCode": "16",
+  "municipalityName": "鼓山區",
+  "category": "自然風景",
+  "wikiTitle": "西子灣",
+  "wikidata": "Q697968",
+  "commonsCategory": "Sizihwan Scenic Area",
+  "commonsQuery": "Sizihwan Bay",
+  "lat": 22.628285,
+  "lon": 120.264473,
+  "name": "西子灣",
+  "nameEn": "Sizihwan Bay",
+  "nameJa": "西子湾",
+  "zh": {
+   "tagline": "高雄看夕陽的第一選擇",
+   "description": "西子灣在柴山山腳，隔著港口與旗津相望，傍晚坐在海堤上，可以看大船進港、夕陽入海。\n\n中山大學就在灣旁，附近還有打狗英國領事館和哈瑪星老街，下午開始走最剛好。",
+   "highlights": [
+    "海堤夕陽",
+    "大船進港",
+    "鄰近英國領事館"
+   ],
+   "access": "高雄捷運哈瑪星站轉乘公車或步行",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Gushan District",
+   "tagline": "Kaohsiung's favourite sunset",
+   "description": "Below Chaishan and across the channel from Cijin, this bay is where Kaohsiung sits on the seawall to watch ships and sunsets.\n\nNational Sun Yat-sen University is beside it, with the former British Consulate and Hamasen nearby. Start in the afternoon.",
+   "highlights": [
+    "Seawall sunsets",
+    "Ships entering port",
+    "Near the old consulate"
+   ],
+   "access": "Bus or walk from KMRT Hamasen Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "鼓山区",
+   "tagline": "高雄で夕日といえばここ",
+   "description": "柴山のふもとにあり、港を挟んで旗津と向かい合います。夕方は堤防に座り、入港する船と海に沈む夕日を眺めます。\n\n中山大学が隣にあり、旧英国領事館や哈瑪星の街も近くです。午後から歩くのがおすすめです。",
+   "highlights": [
+    "堤防の夕日",
+    "入港する船",
+    "旧英国領事館の近く"
+   ],
+   "access": "高雄MRT哈瑪星駅からバスまたは徒歩",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "kaohsiung-love-river",
+  "prefCode": "16",
+  "municipalityName": "前金區",
+  "category": "城市地標",
+  "wikiTitle": "愛河",
+  "wikidata": "Q697957",
+  "commonsCategory": "Love River",
+  "commonsQuery": "Love River",
+  "lat": 22.623611111111,
+  "lon": 120.28972222222,
+  "name": "愛河",
+  "nameEn": "Love River",
+  "nameJa": "愛河",
+  "zh": {
+   "tagline": "高雄人的城市河岸",
+   "description": "愛河全長約12公里，流經高雄市區後匯入高雄港，兩岸整治後成為散步、騎車的好地方。\n\n晚上可以搭船看夜景，河口附近就是高雄流行音樂中心和駁二，元宵與節慶活動也常在這裡。",
+   "highlights": [
+    "愛河遊船",
+    "河岸夜景",
+    "連接高流與駁二"
+   ],
+   "access": "高雄捷運鹽埕埔站或高雄輕軌真愛碼頭站",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Qianjin District",
+   "tagline": "The river at the heart of Kaohsiung",
+   "description": "About 12 km long, the river runs through the city to the harbour, its restored banks popular for walks and cycling.\n\nTake a boat at night past the lights to the Music Center and Pier-2. Lantern events are often held here.",
+   "highlights": [
+    "Boat rides",
+    "Night views",
+    "Links to Music Center and Pier-2"
+   ],
+   "access": "KMRT Yanchengpu or LRT Love Pier Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "前金区",
+   "tagline": "高雄の街を流れる川",
+   "description": "全長約12キロ。高雄の市街を流れて港に注ぎ、整備された両岸は散歩やサイクリングに人気です。\n\n夜は遊覧船で夜景を楽しめます。河口近くには高雄流行音楽センターや駁二があり、祭りの会場にもなります。",
+   "highlights": [
+    "遊覧船",
+    "川辺の夜景",
+    "駁二へ続く道"
+   ],
+   "access": "高雄MRT塩埕埔駅またはライトレール真愛碼頭駅",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "kaohsiung-music-center",
+  "prefCode": "16",
+  "municipalityName": "鹽埕區",
+  "category": "城市地標",
+  "wikiTitle": "高雄流行音樂中心",
+  "wikidata": "Q11150975",
+  "commonsCategory": "Kaohsiung Music Center",
+  "commonsQuery": "Kaohsiung Music Center",
+  "lat": 22.61777778,
+  "lon": 120.28888889,
+  "name": "高雄流行音樂中心",
+  "nameEn": "Kaohsiung Music Center",
+  "nameJa": "高雄流行音楽センター",
+  "zh": {
+   "tagline": "愛河口的六角珊瑚建築",
+   "description": "2021年啟用，位在愛河出海口，音浪塔與海音館外觀由六角形組成，夜晚燈光投影很有氣勢。\n\n沒有演唱會時也能散步，鯨魚堤岸、海豚步道一路接到大港橋與駁二藝術特區。",
+   "highlights": [
+    "六角形建築",
+    "夜間燈光",
+    "港邊散步"
+   ],
+   "access": "高雄輕軌真愛碼頭站或光榮碼頭站",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Yancheng District",
+   "tagline": "Hexagons like coral at the river mouth",
+   "description": "Opened in 2021 where the Love River meets the harbour, its towers and concert hall are built of hexagons and glow with light shows.\n\nEven without a gig it is a fine walk, with waterfront paths leading to Great Harbour Bridge and Pier-2.",
+   "highlights": [
+    "Hexagonal design",
+    "Night lights",
+    "Harbour walk"
+   ],
+   "access": "LRT Love Pier or Glory Pier Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "塩埕区",
+   "tagline": "珊瑚のような六角形の建築",
+   "description": "2021年に愛河の河口で開業しました。六角形を組み合わせたタワーとホールは、夜の照明が圧巻です。\n\n公演がない日も散歩に最適で、水辺の道が大港橋や駁二芸術特区へ続きます。",
+   "highlights": [
+    "六角形の建築",
+    "夜の照明",
+    "港の散歩"
+   ],
+   "access": "ライトレール真愛碼頭駅・光栄碼頭駅",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-great-harbor-bridge",
+  "prefCode": "16",
+  "municipalityName": "鼓山區",
+  "category": "城市地標",
+  "wikiTitle": "大港橋",
+  "wikidata": "Q86727465",
+  "commonsCategory": "Dagang Bridge",
+  "commonsQuery": "Great Harbour Bridge",
+  "lat": 22.617755,
+  "lon": 120.283827,
+  "name": "大港橋",
+  "nameEn": "Great Harbour Bridge",
+  "nameJa": "大港橋",
+  "zh": {
+   "tagline": "會轉動的跨港人行橋",
+   "description": "大港橋跨越高雄港第三船渠，連接駁二藝術特區與棧庫群，是臺灣第一座可旋轉的行人跨港橋。\n\n橋身像海豚與貝殼的曲線，定時會旋轉讓船通過，出發前可先查當天的旋轉時間。",
+   "highlights": [
+    "臺灣首座旋轉人行橋",
+    "定時旋轉",
+    "連接駁二與棧貳庫"
+   ],
+   "access": "高雄輕軌駁二大義站",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Gushan District",
+   "tagline": "A footbridge that swings open",
+   "description": "Spanning the Third Channel between Pier-2 and the old warehouses, this is Taiwan's first rotating pedestrian harbour bridge.\n\nIts curves suggest dolphins and shells, and it swings at set times to let boats pass. Check the day's schedule before you go.",
+   "highlights": [
+    "First rotating footbridge",
+    "Scheduled turns",
+    "Links Pier-2 and warehouses"
+   ],
+   "access": "LRT Dayi Pier-2 Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鼓山区",
+   "tagline": "回転する港の歩道橋",
+   "description": "高雄港の第三船渠をまたぎ、駁二芸術特区と倉庫群を結ぶ、台湾初の回転式歩道橋です。\n\nイルカや貝を思わせる曲線が美しく、決まった時間に回転して船を通します。当日の回転時刻を調べて出かけましょう。",
+   "highlights": [
+    "台湾初の回転歩道橋",
+    "定時の回転",
+    "駁二と倉庫群を結ぶ"
+   ],
+   "access": "ライトレール駁二大義駅",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-shoushan-zoo",
+  "prefCode": "16",
+  "municipalityName": "鼓山區",
+  "category": "主題樂園",
+  "wikiTitle": "高雄市壽山動物園",
+  "wikidata": "Q9097841",
+  "commonsCategory": "Shoushan Zoo",
+  "commonsQuery": "Shou Shan Zoo",
+  "lat": 22.6353,
+  "lon": 120.2756,
+  "name": "高雄市壽山動物園",
+  "nameEn": "Shou Shan Zoo",
+  "nameJa": "寿山動物園",
+  "zh": {
+   "tagline": "有空中步道的山上動物園",
+   "description": "創立於1978年，1986年搬到現址，2021年起大幅整修後重新開放，動線與展場都變得更清楚。\n\n天空步道可以從高處看動物和港市風景，園區在壽山上，也請留意野生獼猴，不要餵食。",
+   "highlights": [
+    "天空步道",
+    "2021年起整修",
+    "港市景觀"
+   ],
+   "access": "高雄捷運鹽埕埔站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Gushan District",
+   "tagline": "A hillside zoo with a skywalk",
+   "description": "Founded in 1978 and moved here in 1986, the zoo was thoroughly renovated from 2021.\n\nA skywalk looks down on animals and out to the port. Wild macaques live on the hill, so please don't feed them.",
+   "highlights": [
+    "Skywalk",
+    "Renovated from 2021",
+    "Port views"
+   ],
+   "access": "Bus from KMRT Yanchengpu Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鼓山区",
+   "tagline": "空中歩道のある山の動物園",
+   "description": "1978年に開園し、1986年に現在地へ移りました。2021年からの大規模改修で見やすく生まれ変わりました。\n\n空中歩道から動物や港の景色を見下ろせます。山には野生のサルがいるので、餌を与えないでください。",
+   "highlights": [
+    "空中歩道",
+    "2021年からの改修",
+    "港の眺め"
+   ],
+   "access": "高雄MRT塩埕埔駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-meinong",
+  "prefCode": "16",
+  "municipalityName": "美濃區",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Meinong District, Kaohsiung",
+  "commonsQuery": "Meinong",
+  "lat": 22.9,
+  "lon": 120.54,
+  "name": "美濃",
+  "nameEn": "Meinong",
+  "nameJa": "美濃",
+  "zh": {
+   "tagline": "油紙傘與粄條的客家小鎮",
+   "description": "美濃是高雄的客家聚落，以油紙傘、藍衫與菸樓聞名，也是客家粄條的代表產地。\n\n可以騎單車繞中正湖、逛美濃民俗村，冬天田裡還有花海與白玉蘿蔔。",
+   "highlights": [
+    "手工油紙傘",
+    "客家粄條",
+    "中正湖單車"
+   ],
+   "access": "高鐵左營站或高雄車站搭客運至美濃",
+   "bestSeason": "11月至2月，花海與涼爽天氣",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Meinong District",
+   "tagline": "A Hakka town of paper umbrellas and noodles",
+   "description": "Kaohsiung's Hakka town is known for oil-paper umbrellas, blue shirts, tobacco barns and flat rice noodles.\n\nCycle around Zhongzheng Lake and browse the craft village. In winter the fields fill with flowers and white radish.",
+   "highlights": [
+    "Oil-paper umbrellas",
+    "Hakka noodles",
+    "Lake cycling"
+   ],
+   "access": "Bus from HSR Zuoying or Kaohsiung Station",
+   "bestSeason": "November to February",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "美濃区",
+   "tagline": "油紙傘と粄条の客家の町",
+   "description": "高雄にある客家の町で、油紙傘、藍染めの服、たばこ乾燥小屋、そして平たい米麺「粄条」で知られます。\n\n中正湖を自転車で巡り、民俗村で工芸に触れましょう。冬の田には花畑と白玉大根が広がります。",
+   "highlights": [
+    "油紙傘",
+    "客家の粄条",
+    "中正湖の自転車"
+   ],
+   "access": "高鉄左営駅または高雄駅からバス",
+   "bestSeason": "11月〜2月",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "kaohsiung-tianliao-moon-world",
+  "prefCode": "16",
+  "municipalityName": "田寮區",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "Q11091845",
+  "commonsCategory": "Tianliao Moon World",
+  "commonsQuery": "Tianliao Moon World",
+  "lat": 22.88506,
+  "lon": 120.39014,
+  "name": "田寮月世界",
+  "nameEn": "Tianliao Moon World",
+  "nameJa": "田寮月世界",
+  "zh": {
+   "tagline": "寸草難生的泥岩惡地",
+   "description": "泥岩被雨水沖刷出一道道蝕溝，灰白山脊幾乎寸草不生，月光下更像外星地表，因此叫月世界。\n\n步道平緩，晚上有燈光，逛完可以吃田寮有名的土雞料理。",
+   "highlights": [
+    "泥岩惡地景觀",
+    "夜間燈光",
+    "田寮土雞"
+   ],
+   "access": "高鐵左營站或高雄捷運岡山站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Tianliao District",
+   "tagline": "Bare mudstone badlands",
+   "description": "Rain has carved deep gullies into grey mudstone where little grows, and under moonlight it looks like another planet.\n\nThe paths are easy and lit at night, and Tianliao is known for its free-range chicken.",
+   "highlights": [
+    "Mudstone badlands",
+    "Night lighting",
+    "Free-range chicken"
+   ],
+   "access": "Bus from HSR Zuoying or the Gangshan area",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "田寮区",
+   "tagline": "草木の育たない泥岩の荒地",
+   "description": "雨が泥岩を削り、灰白色の尾根には草木がほとんど生えません。月光の下ではまるで別の星のようです。\n\n歩道は歩きやすく、夜はライトアップされます。田寮名物の地鶏料理もどうぞ。",
+   "highlights": [
+    "泥岩の荒地",
+    "夜の照明",
+    "地鶏料理"
+   ],
+   "access": "高鉄左営駅または岡山からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-hanshin-arena",
+  "prefCode": "16",
+  "municipalityName": "左營區",
+  "category": "城市地標",
+  "wikiTitle": "漢神巨蛋購物廣場",
+  "wikidata": "Q15940036",
+  "commonsCategory": "Hanshin Arena Shopping Plaza",
+  "commonsQuery": "Hanshin Arena Shopping Plaza",
+  "lat": 22.669810383983343,
+  "lon": 120.30229672635124,
+  "name": "漢神巨蛋購物廣場",
+  "nameEn": "Hanshin Arena Shopping Plaza",
+  "nameJa": "漢神アリーナ・ショッピングプラザ",
+  "zh": {
+   "tagline": "北高雄最熱鬧的百貨",
+   "description": "2008年開幕，緊鄰高雄巨蛋體育館，營業額長年在南臺灣百貨名列前茅。\n\n精品、美食街與超市都齊全，看完演唱會或球賽可以直接來吃飯，瑞豐夜市也在附近。",
+   "highlights": [
+    "緊鄰高雄巨蛋",
+    "精品與美食街",
+    "近瑞豐夜市"
+   ],
+   "access": "高雄捷運巨蛋站5號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zuoying District",
+   "tagline": "North Kaohsiung's busiest department store",
+   "description": "Opened in 2008 beside the Kaohsiung Arena, it has long been among the top-selling stores in the south.\n\nIt covers luxury brands, a food court and a supermarket: convenient after a concert or game, with Ruifeng Night Market close by.",
+   "highlights": [
+    "Beside Kaohsiung Arena",
+    "Brands and food court",
+    "Near Ruifeng market"
+   ],
+   "access": "KMRT Kaohsiung Arena Station, Exit 5",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "左営区",
+   "tagline": "高雄北部で最もにぎわう百貨店",
+   "description": "2008年に高雄アリーナの隣に開業し、売上は長年、南台湾の百貨店で上位を占めます。\n\n高級ブランド、フードコート、スーパーがそろい、コンサートや試合の後の食事にも便利です。瑞豊夜市も近くです。",
+   "highlights": [
+    "高雄アリーナの隣",
+    "ブランドとフードコート",
+    "瑞豊夜市の近く"
+   ],
+   "access": "高雄MRT巨蛋駅5番出口",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-chengcing-lake",
+  "prefCode": "16",
+  "municipalityName": "鳥松區",
+  "category": "自然風景",
+  "wikiTitle": "澄清湖",
+  "wikidata": "Q57333",
+  "commonsCategory": "Chengcing Lake",
+  "commonsQuery": "Chengcing Lake",
+  "lat": 22.66666667,
+  "lon": 120.36666667,
+  "name": "澄清湖",
+  "nameEn": "Chengcing Lake",
+  "nameJa": "澄清湖",
+  "zh": {
+   "tagline": "高雄最大的湖與九曲橋",
+   "description": "澄清湖舊稱大貝湖，是高雄第一大湖，也是重要的自來水源，湖邊規劃成風景區。\n\n九曲橋、中興塔和環湖林道是代表景點，適合散步、騎車，旁邊還有澄清湖棒球場。",
+   "highlights": [
+    "九曲橋",
+    "中興塔",
+    "環湖散步與單車"
+   ],
+   "access": "高雄車站或高雄捷運衛武營站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Niaosong District",
+   "tagline": "Kaohsiung's largest lake",
+   "description": "Formerly Dabei Lake, this is Kaohsiung's largest lake and an important water source, with a scenic park along its shores.\n\nThe nine-turn bridge, Zhongxing Pagoda and shady ring road suit walking and cycling. A baseball stadium stands beside it.",
+   "highlights": [
+    "Nine-turn bridge",
+    "Zhongxing Pagoda",
+    "Lakeside walks and cycling"
+   ],
+   "access": "Bus from Kaohsiung or Weiwuying Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鳥松区",
+   "tagline": "高雄最大の湖",
+   "description": "旧名は大貝湖。高雄最大の湖で重要な水源でもあり、湖畔は景勝地として整備されています。\n\n九曲橋、中興塔、木陰の湖畔道路が見どころで、散歩やサイクリングに向いています。隣には野球場もあります。",
+   "highlights": [
+    "九曲橋",
+    "中興塔",
+    "湖畔の散歩と自転車"
+   ],
+   "access": "高雄駅またはMRT衛武営駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-qiaotou-sugar-refinery",
+  "prefCode": "16",
+  "municipalityName": "橋頭區",
+  "category": "歷史文化",
+  "wikiTitle": "橋頭糖廠",
+  "wikidata": "Q11121917",
+  "commonsCategory": "Ciaotou Sugar Factory",
+  "commonsQuery": "Qiaotou Sugar Refinery",
+  "lat": 22.75777778,
+  "lon": 120.31416667,
+  "name": "橋頭糖廠（臺灣糖業博物館）",
+  "nameEn": "Qiaotou Sugar Refinery",
+  "nameJa": "橋頭製糖工場（台湾糖業博物館）",
+  "zh": {
+   "tagline": "臺灣第一座現代化糖廠",
+   "description": "橋頭糖廠成立於1902年，是臺灣第一座新式製糖廠，現在是市定古蹟與文化景觀。\n\n園區保留廠房機具、紅磚水塔與日式宿舍，樹蔭很多，可以騎車、吃糖廠冰，捷運站就在旁邊。",
+   "highlights": [
+    "1902年設立",
+    "紅磚水塔",
+    "捷運站旁"
+   ],
+   "access": "高雄捷運橋頭糖廠站2號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Qiaotou District",
+   "tagline": "Taiwan's first modern sugar mill",
+   "description": "Founded in 1902, this was Taiwan's first modern sugar mill and is now a city monument and cultural landscape.\n\nMachinery, a brick water tower and Japanese dormitories stand among old trees. Cycle around and try the ice cream; the metro is next door.",
+   "highlights": [
+    "Founded 1902",
+    "Brick water tower",
+    "Beside the metro"
+   ],
+   "access": "KMRT Qiaotou Sugar Refinery Station, Exit 2",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "橋頭区",
+   "tagline": "台湾初の近代製糖工場",
+   "description": "1902年に設立された台湾初の近代的な製糖工場で、現在は市の古跡と文化景観に指定されています。\n\n工場の機械、れんがの給水塔、日本式宿舎が木陰に残ります。自転車で巡り、製糖工場のアイスを味わいましょう。MRT駅のすぐ隣です。",
+   "highlights": [
+    "1902年設立",
+    "れんがの給水塔",
+    "MRT駅そば"
+   ],
+   "access": "高雄MRT橋頭糖廠駅2番出口",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-shinkuchan",
+  "prefCode": "16",
+  "municipalityName": "新興區",
+  "category": "美食街區",
+  "wikiTitle": "新堀江",
+  "wikidata": "Q11082053",
+  "commonsCategory": "Shinkuchan Shopping Street",
+  "commonsQuery": "Shinkuchan Shopping District",
+  "lat": 22.6232767,
+  "lon": 120.3018978,
+  "name": "新堀江商圈",
+  "nameEn": "Shinkuchan Shopping District",
+  "nameJa": "新堀江商圏",
+  "zh": {
+   "tagline": "高雄年輕人的潮流街區",
+   "description": "位在新興區五福二路與中山一路口附近，名稱來自鹽埕販售舶來品的堀江商場。\n\n巷子裡是服飾、飾品、小吃與飲料店，下午之後最熱鬧，出站先經過中央公園，走路就到。",
+   "highlights": [
+    "潮流服飾",
+    "小吃飲料",
+    "近中央公園站"
+   ],
+   "access": "高雄捷運中央公園站2號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Sinsing District",
+   "tagline": "Kaohsiung's youth fashion quarter",
+   "description": "Near Wufu 2nd and Zhongshan 1st roads, its name refers to the older Horie market in Yancheng, which sold imported goods.\n\nClothing, accessories, snacks and drinks fill the lanes, busiest from the afternoon. It is a short walk from Central Park Station.",
+   "highlights": [
+    "Street fashion",
+    "Snacks and drinks",
+    "Near Central Park"
+   ],
+   "access": "KMRT Central Park Station, Exit 2",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "新興区",
+   "tagline": "高雄の若者ファッション街",
+   "description": "新興区の五福二路と中山一路の角付近にあり、名前は舶来品を扱った塩埕の堀江商場に由来します。\n\n路地には服、アクセサリー、軽食、ドリンクの店が並び、午後からにぎわいます。中央公園駅から歩いてすぐです。",
+   "highlights": [
+    "流行の服",
+    "軽食とドリンク",
+    "中央公園駅の近く"
+   ],
+   "access": "高雄MRT中央公園駅2番出口",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "kaohsiung-skm-park",
+  "prefCode": "16",
+  "municipalityName": "前鎮區",
+  "category": "城市地標",
+  "wikiTitle": "SKM Park Outlets 高雄草衙",
+  "wikidata": "Q10938609",
+  "commonsCategory": "Taroko Park",
+  "commonsQuery": "SKM Park Outlets Kaohsiung",
+  "lat": 22.5835,
+  "lon": 120.32966666667,
+  "name": "SKM Park Outlets 高雄草衙",
+  "nameEn": "SKM Park Outlets Kaohsiung",
+  "nameJa": "SKMパーク・アウトレット高雄草衙",
+  "zh": {
+   "tagline": "有賽車場的露天Outlet",
+   "description": "前身是2016年開幕的大魯閣草衙道，2022年由新光三越接手改為Outlet。\n\n最有名的是縮小版鈴鹿賽道卡丁車，還有遊樂設施、影城與餐廳，離小港機場只有一站。",
+   "highlights": [
+    "鈴鹿賽道卡丁車",
+    "Outlet購物",
+    "小港機場一站"
+   ],
+   "access": "高雄捷運草衙站2號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Qianzhen District",
+   "tagline": "Outlets with a go-kart circuit",
+   "description": "Opened in 2016 as Taroko Park, it became Shin Kong Mitsukoshi's outlet mall in 2022.\n\nIts best-known feature is a miniature Suzuka circuit for go-karts, joined by rides, a cinema and restaurants, one stop from the airport.",
+   "highlights": [
+    "Suzuka go-kart track",
+    "Outlet shopping",
+    "One stop from airport"
+   ],
+   "access": "KMRT Caoya Station, Exit 2",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "前鎮区",
+   "tagline": "カート場のあるアウトレット",
+   "description": "2016年に大魯閣草衙道として開業し、2022年に新光三越のアウトレットになりました。\n\n鈴鹿サーキットを縮小したカート場が有名で、遊具や映画館、飲食店もあります。高雄空港からは一駅です。",
+   "highlights": [
+    "鈴鹿のカート",
+    "アウトレット",
+    "空港から一駅"
+   ],
+   "access": "高雄MRT草衙駅2番出口",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-hamasen-railway-museum",
+  "prefCode": "16",
+  "municipalityName": "鼓山區",
+  "category": "歷史文化",
+  "wikiTitle": "哈瑪星台灣鐵道館",
+  "wikidata": "Q28682583",
+  "commonsCategory": "Hamasen Museum of Taiwan Railway",
+  "commonsQuery": "Hamasen Museum of Taiwan Railway",
+  "lat": 22.6207525,
+  "lon": 120.27838,
+  "name": "哈瑪星台灣鐵道館",
+  "nameEn": "Hamasen Museum of Taiwan Railway",
+  "nameJa": "哈瑪星台湾鉄道館",
+  "zh": {
+   "tagline": "亞洲最大HO鐵道模型",
+   "description": "位在駁二藝術特區蓬萊倉庫，用一整座HO軌模型重現臺灣鐵道風景，是亞洲最大的立體模型。\n\n戶外可以搭迷你小火車，旁邊的鐵道園區保留舊打狗驛與大片綠地，很適合帶孩子來。",
+   "highlights": [
+    "HO軌大型模型",
+    "迷你小火車",
+    "舊打狗驛"
+   ],
+   "access": "高雄捷運哈瑪星站或高雄輕軌哈瑪星站",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Gushan District",
+   "tagline": "Asia's largest HO railway layout",
+   "description": "In the Penglai warehouses of Pier-2, a vast HO-scale layout, the largest of its kind in Asia, recreates Taiwan's railway scenery.\n\nA miniature train runs outside, beside the old Takao Station and its railway park: ideal with children.",
+   "highlights": [
+    "Giant HO layout",
+    "Miniature train",
+    "Old Takao Station"
+   ],
+   "access": "KMRT or LRT Hamasen Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鼓山区",
+   "tagline": "アジア最大級のHO鉄道模型",
+   "description": "駁二芸術特区の蓬莱倉庫にあり、台湾の鉄道風景をHOゲージで再現した立体模型はアジア最大です。\n\n屋外ではミニ列車に乗れます。隣の鉄道園区には旧打狗駅と広い芝生があり、子ども連れにおすすめです。",
+   "highlights": [
+    "巨大HO模型",
+    "ミニ列車",
+    "旧打狗駅"
+   ],
+   "access": "高雄MRT・ライトレール哈瑪星駅",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "pingtung-donggang-huaqiao-market",
+  "prefCode": "17",
+  "municipalityName": "東港鎮",
+  "category": "美食街區",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Donggang Huaqiao Seafood Market",
+  "lat": 22.46691,
+  "lon": 120.44394,
+  "name": "東港華僑市場",
+  "nameEn": "Donggang Huaqiao Seafood Market",
+  "nameJa": "東港華僑市場",
+  "zh": {
+   "tagline": "黑鮪魚、櫻花蝦、油魚子",
+   "description": "東港三寶是黑鮪魚、櫻花蝦與油魚子，華僑市場裡生魚片攤、熟食攤集中，現切現吃。\n\n每年初夏有黑鮪魚文化觀光季，吃飽後可以從碼頭搭船去小琉球。",
+   "highlights": [
+    "黑鮪魚生魚片",
+    "東港三寶",
+    "鄰近小琉球碼頭"
+   ],
+   "access": "高鐵左營站或屏東搭客運至東港",
+   "bestSeason": "4月至6月黑鮪魚季；全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Donggang Township",
+   "tagline": "Bluefin tuna, sakura shrimp and oilfish roe",
+   "description": "Donggang's three treasures are bluefin tuna, sakura shrimp and oilfish roe, and this market gathers sashimi and cooked-food stalls in one place.\n\nBluefin season is celebrated in early summer. The pier for Xiaoliuqiu is close.",
+   "highlights": [
+    "Bluefin sashimi",
+    "Three treasures",
+    "Near Xiaoliuqiu ferry"
+   ],
+   "access": "Bus to Donggang from HSR Zuoying or Pingtung",
+   "bestSeason": "April to June for bluefin; fine all year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "東港鎮",
+   "tagline": "クロマグロ、桜えび、油魚の卵",
+   "description": "東港の三宝はクロマグロ、桜えび、油魚の卵です。市場には刺身や惣菜の店が集まり、その場で味わえます。\n\n初夏にはクロマグロの観光祭が開かれます。小琉球行きの港も近くです。",
+   "highlights": [
+    "クロマグロの刺身",
+    "東港の三宝",
+    "小琉球の港の近く"
+   ],
+   "access": "高鉄左営駅・屏東からバスで東港へ",
+   "bestSeason": "4〜6月はクロマグロ、通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "pingtung-kenting-street",
+  "prefCode": "17",
+  "municipalityName": "恆春鎮",
+  "category": "美食街區",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Kenting Night Market",
+  "commonsQuery": "Kenting Street",
+  "lat": 21.94509,
+  "lon": 120.79897,
+  "name": "墾丁大街",
+  "nameEn": "Kenting Street",
+  "nameJa": "墾丁大街",
+  "zh": {
+   "tagline": "白天玩水，晚上逛大街",
+   "description": "墾丁大街是台26線經過墾丁的一段，旅館、餐廳集中，傍晚後路邊擺滿小吃與飲料攤。\n\n南灣、大灣沙灘就在附近，玩完水來吃晚餐最方便；人多車多，走路請注意安全。",
+   "highlights": [
+    "夜間小吃攤",
+    "餐廳與酒吧",
+    "鄰近沙灘"
+   ],
+   "access": "高鐵左營站搭墾丁快線",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Hengchun Township",
+   "tagline": "Beach by day, street market by night",
+   "description": "This stretch of Highway 26 through Kenting is lined with hotels and restaurants, and after dusk with food and drink stalls.\n\nBeaches are minutes away, making it the natural place for dinner. Mind the traffic when it is crowded.",
+   "highlights": [
+    "Night food stalls",
+    "Restaurants and bars",
+    "Near the beaches"
+   ],
+   "access": "Kenting Express bus from HSR Zuoying Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "恒春鎮",
+   "tagline": "昼は海、夜は屋台街",
+   "description": "台26線が墾丁の町を通る区間で、ホテルや飲食店が集まり、夕方からは道端に屋台が並びます。\n\nビーチもすぐ近くで、海で遊んだ後の夕食に最適です。人も車も多いので気をつけて歩きましょう。",
+   "highlights": [
+    "夜の屋台",
+    "飲食店とバー",
+    "ビーチの近く"
+   ],
+   "access": "高鉄左営駅から墾丁快線",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "pingtung-night-market",
+  "prefCode": "17",
+  "municipalityName": "屏東市",
+  "category": "美食街區",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Pingtung Night Market",
+  "lat": 22.6696,
+  "lon": 120.49067,
+  "name": "屏東觀光夜市",
+  "nameEn": "Pingtung Night Market",
+  "nameJa": "屏東観光夜市",
+  "zh": {
+   "tagline": "民族路上的老味道",
+   "description": "屏東夜市在民族路上，離火車站步行就到，不少攤位白天就營業，是老牌小吃聚集地。\n\n可以找雞肉飯、愛玉冰、肉圓與海鮮粥，吃完再走去勝利星村散步。",
+   "highlights": [
+    "老牌小吃",
+    "車站步行可達",
+    "白天也有店家"
+   ],
+   "access": "臺鐵屏東站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Pingtung City",
+   "tagline": "Old flavours on Minzu Road",
+   "description": "On Minzu Road, walkable from the station, many of its long-running stalls serve through the day as well.\n\nLook for chicken rice, aiyu jelly, meatballs and seafood congee, then stroll to Victory Star Village.",
+   "highlights": [
+    "Long-running stalls",
+    "Walk from station",
+    "Some open by day"
+   ],
+   "access": "Walk from TRA Pingtung Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "屏東市",
+   "tagline": "民族路に残る昔の味",
+   "description": "駅から歩ける民族路にあり、昼から営業する老舗も多い夜市です。\n\n鶏肉飯、愛玉、肉円、海鮮粥を味わったら、勝利星村へ散歩に出かけましょう。",
+   "highlights": [
+    "老舗の軽食",
+    "駅から徒歩",
+    "昼も営業する店"
+   ],
+   "access": "台鉄屏東駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "pingtung-victory-star-village",
+  "prefCode": "17",
+  "municipalityName": "屏東市",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Shengli New Village",
+  "commonsQuery": "V.I.P Zone (Victory Star Village)",
+  "lat": 22.67864,
+  "lon": 120.48492,
+  "name": "勝利星村",
+  "nameEn": "V.I.P Zone (Victory Star Village)",
+  "nameJa": "勝利星村",
+  "zh": {
+   "tagline": "日式老屋變身小店街",
+   "description": "由勝利新村與崇仁新村組成，原是日治時期的軍官宿舍，戰後成為眷村，如今保存成創意生活園區。\n\n庭院老樹下有書店、咖啡館、甜點店，街區免費逛，各店營業時間不同。",
+   "highlights": [
+    "日式軍官宿舍群",
+    "咖啡館與書店",
+    "免費散步"
+   ],
+   "access": "臺鐵屏東站步行或轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Pingtung City",
+   "tagline": "Japanese-era houses turned shops",
+   "description": "Shengli and Chongren villages were built as officers' housing in the Japanese era, later housed military families, and are now a creative quarter.\n\nBookshops, cafés and dessert shops sit among gardens and old trees. The streets are free to wander; shop hours vary.",
+   "highlights": [
+    "Officers' houses",
+    "Cafés and bookshops",
+    "Free to wander"
+   ],
+   "access": "Walk or bus from TRA Pingtung Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "屏東市",
+   "tagline": "日本家屋の小さな店めぐり",
+   "description": "勝利新村と崇仁新村からなり、日本統治時代の将校宿舎が戦後は眷村となり、今は創作の街として保存されています。\n\n庭木の下に書店、カフェ、甘味の店が並びます。街歩きは無料で、営業時間は店によって異なります。",
+   "highlights": [
+    "旧将校宿舎群",
+    "カフェと書店",
+    "散策無料"
+   ],
+   "access": "台鉄屏東駅から徒歩またはバス",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "pingtung-indigenous-culture-park",
+  "prefCode": "17",
+  "municipalityName": "瑪家鄉",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Taiwan Indigenous Peoples Cultural Park",
+  "commonsQuery": "Taiwan Indigenous Culture Park",
+  "lat": 22.70863,
+  "lon": 120.65907,
+  "name": "臺灣原住民族文化園區",
+  "nameEn": "Taiwan Indigenous Culture Park",
+  "nameJa": "台湾原住民族文化園区",
+  "zh": {
+   "tagline": "傳統家屋與樂舞的山中園區",
+   "description": "位在瑪家鄉北葉，山坡上重建各族傳統家屋，並有樂舞表演與文物展示，是認識原住民族文化的好地方。\n\n園區很大，可搭遊園車；旁邊的山川琉璃吊橋能通往三地門，適合排成一日遊。",
+   "highlights": [
+    "各族傳統家屋",
+    "樂舞表演",
+    "可接琉璃吊橋"
+   ],
+   "access": "臺鐵屏東站轉乘公車至水門",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Majia Township",
+   "tagline": "Traditional houses, song and dance",
+   "description": "In Beiye, Majia, traditional houses of Taiwan's Indigenous peoples have been rebuilt across the hillside, with performances and exhibits.\n\nThe grounds are large, with a shuttle bus. The Shanchuan Glass Bridge beside it leads to Sandimen for a full day out.",
+   "highlights": [
+    "Traditional houses",
+    "Song and dance",
+    "Beside the glass bridge"
+   ],
+   "access": "Bus to Shuimen from TRA Pingtung Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "瑪家郷",
+   "tagline": "伝統家屋と歌舞の園区",
+   "description": "瑪家郷北葉の山腹に各民族の伝統家屋を再現し、歌舞の公演や文化財の展示を行っています。\n\n園内は広く、園内バスも走ります。隣の山川琉璃吊橋から三地門へ渡れ、一日かけて楽しめます。",
+   "highlights": [
+    "伝統家屋",
+    "歌舞の公演",
+    "琉璃吊橋の隣"
+   ],
+   "access": "台鉄屏東駅からバスで水門へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "pingtung-wanjin-basilica",
+  "prefCode": "17",
+  "municipalityName": "萬巒鄉",
+  "category": "歷史文化",
+  "wikiTitle": "萬金聖母聖殿",
+  "wikidata": "Q3846849",
+  "commonsCategory": "Catholic Church of Wanchin",
+  "commonsQuery": "Wanjin Basilica",
+  "lat": 22.595081,
+  "lon": 120.611233,
+  "name": "萬金聖母聖殿",
+  "nameEn": "Wanjin Basilica",
+  "nameJa": "万金聖母聖殿",
+  "zh": {
+   "tagline": "臺灣最古老的教堂建築",
+   "description": "堂區歷史可追溯到1861年，現在的教堂1870年啟用，是臺灣現存最古老的教堂，也是縣定古蹟。\n\n西班牙風格的白色外牆樸素好看，12月有聖母遊行，聖誕節前後萬金村會點燈。",
+   "highlights": [
+    "1870年啟用",
+    "西班牙風格",
+    "12月聖母遊行"
+   ],
+   "access": "臺鐵潮州站轉乘公車或計程車",
+   "bestSeason": "全年皆宜；12月聖母遊行與聖誕點燈",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Wanluan Township",
+   "tagline": "Taiwan's oldest church building",
+   "description": "The parish dates from 1861 and the present church from 1870, making it the oldest surviving in Taiwan and a county monument.\n\nIts plain white Spanish-style front is charming. December brings a procession of Our Lady and Christmas lights in the village.",
+   "highlights": [
+    "In use since 1870",
+    "Spanish style",
+    "December procession"
+   ],
+   "access": "Bus or taxi from TRA Chaozhou Station",
+   "bestSeason": "All year; December for the procession and Christmas lights",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "万巒郷",
+   "tagline": "台湾最古の教会建築",
+   "description": "教区の歴史は1861年にさかのぼり、現在の聖堂は1870年の完成です。台湾に現存する最古の教会で、県定古跡です。\n\nスペイン風の白い外観が美しく、12月には聖母の行列があり、村はクリスマスの灯りに包まれます。",
+   "highlights": [
+    "1870年から使用",
+    "スペイン風",
+    "12月の行列"
+   ],
+   "access": "台鉄潮州駅からバスまたはタクシー",
+   "bestSeason": "通年、12月は行列とクリスマス",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "pingtung-jialeshui",
+  "prefCode": "17",
+  "municipalityName": "滿州鄉",
+  "category": "自然風景",
+  "wikiTitle": "佳樂水",
+  "wikidata": "Q10887005",
+  "commonsCategory": "Jialeshui",
+  "commonsQuery": "Jialeshui",
+  "lat": 22.0028186,
+  "lon": 120.873576,
+  "name": "佳樂水",
+  "nameEn": "Jialeshui",
+  "nameJa": "佳楽水",
+  "zh": {
+   "tagline": "海浪刻成的怪石海岸",
+   "description": "位在滿州鄉太平洋岸，砂岩長年受風浪侵蝕，形成蜂窩岩與各種像動物的奇石。\n\n港口溪口一帶也是墾丁有名的衝浪點。風景區的開放方式可能調整，出發前請看官方公告。",
+   "highlights": [
+    "奇岩海岸",
+    "蜂窩岩地形",
+    "衝浪勝地"
+   ],
+   "access": "恆春或墾丁轉乘台灣好行東部線",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Manzhou Township",
+   "tagline": "A coast of sculpted rocks",
+   "description": "On the Pacific coast of Manzhou, wind and waves have carved the sandstone into honeycombs and animal-like shapes.\n\nThe nearby river mouth is one of Kenting's best-known surf spots. Access to the scenic area may change, so check before you go.",
+   "highlights": [
+    "Sculpted rocks",
+    "Honeycomb stone",
+    "Surf spot"
+   ],
+   "access": "Tourist shuttle from Hengchun or Kenting",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "満州郷",
+   "tagline": "波が刻んだ奇岩の海岸",
+   "description": "満州郷の太平洋岸にあり、風と波に削られた砂岩が蜂の巣状の岩や動物のような奇岩になっています。\n\n近くの河口は墾丁で有名なサーフポイントです。景勝地の公開方法は変わることがあるため、事前にご確認ください。",
+   "highlights": [
+    "奇岩の海岸",
+    "蜂の巣状の岩",
+    "サーフィン"
+   ],
+   "access": "恆春・墾丁から観光バス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "pingtung-longpan-park",
+  "prefCode": "17",
+  "municipalityName": "恆春鎮",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Longpan Park",
+  "commonsQuery": "Longpan Park",
+  "lat": 21.9278,
+  "lon": 120.84697,
+  "name": "龍磐公園",
+  "nameEn": "Longpan Park",
+  "nameJa": "龍磐公園",
+  "zh": {
+   "tagline": "太平洋崖邊的大草原",
+   "description": "龍磐在鵝鑾鼻北側，隆起珊瑚礁形成的草原直到崖邊，下面就是太平洋。\n\n這裡視野開闊、光害少，適合看日出和星空；崖邊沒有圍欄，風很大，請不要靠近。",
+   "highlights": [
+    "崖邊草原",
+    "日出海景",
+    "星空"
+   ],
+   "access": "恆春或墾丁騎車、開車前往，近鵝鑾鼻",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Hengchun Township",
+   "tagline": "Grassland on the Pacific cliffs",
+   "description": "North of Eluanbi, uplifted coral reef forms a meadow that ends in cliffs above the Pacific.\n\nWide skies and little light make it a favourite for sunrise and stars. The edge is unfenced and the wind strong, so keep well back.",
+   "highlights": [
+    "Clifftop meadow",
+    "Sunrise",
+    "Starry skies"
+   ],
+   "access": "By scooter or car from Kenting, near Eluanbi",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "恒春鎮",
+   "tagline": "太平洋の断崖に広がる草原",
+   "description": "鵝鑾鼻の北側にあり、隆起したサンゴ礁の草原が断崖まで続き、その下は太平洋です。\n\n空が広く街明かりも少ないので、日の出や星空の名所です。崖に柵はなく風も強いので、縁に近づかないでください。",
+   "highlights": [
+    "断崖の草原",
+    "日の出",
+    "星空"
+   ],
+   "access": "墾丁からバイクまたは車、鵝鑾鼻の近く",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "pingtung-shanchuan-glass-bridge",
+  "prefCode": "17",
+  "municipalityName": "瑪家鄉",
+  "category": "城市地標",
+  "wikiTitle": "山川琉璃吊橋",
+  "wikidata": "Q60989334",
+  "commonsCategory": "Shanchuan Glass Suspension Bridge",
+  "commonsQuery": "Shanchuan Glass Suspension Bridge",
+  "lat": 22.70916667,
+  "lon": 120.65347222,
+  "name": "山川琉璃吊橋",
+  "nameEn": "Shanchuan Glass Suspension Bridge",
+  "nameJa": "山川琉璃吊橋",
+  "zh": {
+   "tagline": "掛滿琉璃珠的部落吊橋",
+   "description": "橋長262公尺，跨越隘寮溪連接三地門與瑪家，橋距河床平均高度約45公尺。\n\n護欄上裝飾排灣族與魯凱族的琉璃珠圖案，走過去就能逛三地門的琉璃珠工坊。固定有休園日，請先查詢。",
+   "highlights": [
+    "262公尺吊橋",
+    "琉璃珠圖騰",
+    "三地門工坊"
+   ],
+   "access": "臺鐵屏東站轉乘公車至水門",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Majia Township",
+   "tagline": "A bridge decorated with glass beads",
+   "description": "The 262 m bridge crosses the Ailiao River between Sandimen and Majia, about 45 m above the riverbed.\n\nIts rails carry glass-bead motifs of the Paiwan and Rukai peoples, and bead workshops await in Sandimen. It has regular closing days, so check first.",
+   "highlights": [
+    "262 m span",
+    "Glass-bead motifs",
+    "Sandimen workshops"
+   ],
+   "access": "Bus to Shuimen from TRA Pingtung Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "瑪家郷",
+   "tagline": "琉璃玉で飾られた吊り橋",
+   "description": "長さ262メートル。隘寮渓をまたいで三地門と瑪家を結び、川床からの高さは平均約45メートルです。\n\n欄干にはパイワン族とルカイ族のとんぼ玉の意匠が飾られ、渡った先の三地門には工房があります。定休日があるので事前にご確認ください。",
+   "highlights": [
+    "262メートルの吊り橋",
+    "とんぼ玉の意匠",
+    "三地門の工房"
+   ],
+   "access": "台鉄屏東駅からバスで水門へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-dongdamen-night-market",
+  "prefCode": "18",
+  "municipalityName": "花蓮市",
+  "category": "美食街區",
+  "wikiTitle": "花蓮東大門國際觀光夜市",
+  "wikidata": "Q50410482",
+  "commonsCategory": "Dongdamen Night Market",
+  "commonsQuery": "Dongdamen Night Market",
+  "lat": 23.98333333,
+  "lon": 121.6,
+  "name": "東大門夜市",
+  "nameEn": "Dongdamen Night Market",
+  "nameJa": "東大門夜市",
+  "zh": {
+   "tagline": "東臺灣最大的夜市",
+   "description": "2015年由市區幾個夜市整併而成，占地約9公頃、約400個攤位，分成福町、自強、原住民一條街等區。\n\n烤玉米、棺材板、原住民風味烤肉都有，場地寬敞，離海邊也近。",
+   "highlights": [
+    "約400攤",
+    "原住民一條街",
+    "寬敞好逛"
+   ],
+   "access": "臺鐵花蓮站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Hualien City",
+   "tagline": "Eastern Taiwan's largest night market",
+   "description": "Formed in 2015 from several city markets, it covers about 9 hectares with some 400 stalls in zones including an Indigenous street.\n\nGrilled corn, \"coffin bread\" and Indigenous barbecue are the draws. It is spacious and close to the sea.",
+   "highlights": [
+    "About 400 stalls",
+    "Indigenous food street",
+    "Spacious layout"
+   ],
+   "access": "Bus or taxi from TRA Hualien Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "花蓮市",
+   "tagline": "東台湾最大の夜市",
+   "description": "2015年に市内の夜市をまとめて開業しました。約9ヘクタールに約400店が並び、原住民の一条街などのエリアに分かれています。\n\n焼きとうもろこし、棺材板、原住民風の焼き肉が人気です。広々としていて海にも近い場所です。",
+   "highlights": [
+    "約400店",
+    "原住民の一条街",
+    "広くて歩きやすい"
+   ],
+   "access": "台鉄花蓮駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "hualien-cultural-creative-park",
+  "prefCode": "18",
+  "municipalityName": "花蓮市",
+  "category": "歷史文化",
+  "wikiTitle": "花蓮文化創意產業園區",
+  "wikidata": "Q22569311",
+  "commonsCategory": "Hualien Cultural and Creative Industries Park",
+  "commonsQuery": "Hualien Cultural and Creative Industries Park",
+  "lat": 23.97611111,
+  "lon": 121.60452778,
+  "name": "花蓮文化創意產業園區",
+  "nameEn": "Hualien Cultural and Creative Industries Park",
+  "nameJa": "花蓮文化創意産業園区",
+  "zh": {
+   "tagline": "舊酒廠裡的展覽與咖啡",
+   "description": "前身是日治時期的花蓮酒廠，停產後轉型，現在是文化部管理的文創園區之一。\n\n老廠房與日式宿舍圍著綠地，展覽、市集和咖啡館都在裡面，位在市中心，雨天也有地方去。",
+   "highlights": [
+    "舊酒廠建築",
+    "展覽與市集",
+    "市中心位置"
+   ],
+   "access": "臺鐵花蓮站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Hualien City",
+   "tagline": "Exhibitions and coffee in an old winery",
+   "description": "A winery from the Japanese era, it closed and became one of the creative parks run by the Ministry of Culture.\n\nOld halls and dormitories surround lawns, with exhibitions, markets and cafés in the city centre.",
+   "highlights": [
+    "Old winery",
+    "Exhibitions and markets",
+    "City-centre location"
+   ],
+   "access": "Bus or taxi from TRA Hualien Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "花蓮市",
+   "tagline": "旧酒工場の展示とカフェ",
+   "description": "日本統治時代からの花蓮酒工場が前身で、現在は文化部が管轄する文化創意園区の一つです。\n\n古い工場や宿舎が芝生を囲み、展示、市、カフェが楽しめます。市の中心にあり、雨の日にも便利です。",
+   "highlights": [
+    "旧酒工場",
+    "展示と市",
+    "市の中心"
+   ],
+   "access": "台鉄花蓮駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-ruisui-ranch",
+  "prefCode": "18",
+  "municipalityName": "瑞穗鄉",
+  "category": "主題樂園",
+  "wikiTitle": "瑞穗牧場",
+  "wikidata": "Q10421697",
+  "commonsCategory": "Rareseed Ranch",
+  "commonsQuery": "Ruisui Ranch",
+  "lat": 23.48047222,
+  "lon": 121.34511111,
+  "name": "瑞穗牧場",
+  "nameEn": "Ruisui Ranch",
+  "nameJa": "瑞穂牧場",
+  "zh": {
+   "tagline": "在縱谷喝一杯鮮奶",
+   "description": "位在瑞穗鄉舞鶴，以放養乳牛與乳製品出名，旁邊就是舞鶴臺地的茶園與咖啡園。\n\n可以看牛、喝鮮奶、吃鮮奶饅頭與冰淇淋，是花東縱谷自駕的休息站。",
+   "highlights": [
+    "瑞穗鮮奶",
+    "鮮奶饅頭與冰淇淋",
+    "舞鶴臺地"
+   ],
+   "access": "臺鐵瑞穗站轉乘計程車或租車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Ruisui Township",
+   "tagline": "Fresh milk in the Rift Valley",
+   "description": "In Wuhe, Ruisui, this ranch is known for its dairy herd and products, beside the tea and coffee fields of the Wuhe terrace.\n\nSee the cows, then try milk, steamed milk buns and ice cream: a classic stop on a Rift Valley drive.",
+   "highlights": [
+    "Ruisui milk",
+    "Milk buns and ice cream",
+    "Wuhe terrace"
+   ],
+   "access": "Taxi or rental from TRA Ruisui Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "瑞穂郷",
+   "tagline": "縦谷で飲む搾りたて牛乳",
+   "description": "瑞穂郷舞鶴にあり、乳牛の放牧と乳製品で知られます。隣の舞鶴台地には茶畑とコーヒー園が広がります。\n\n牛を眺め、牛乳やミルク饅頭、アイスを味わえます。花東縦谷ドライブの休憩に最適です。",
+   "highlights": [
+    "瑞穂の牛乳",
+    "ミルク饅頭とアイス",
+    "舞鶴台地"
+   ],
+   "access": "台鉄瑞穂駅からタクシーまたはレンタカー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-qingxiu-temple",
+  "prefCode": "18",
+  "municipalityName": "吉安鄉",
+  "category": "歷史文化",
+  "wikiTitle": "慶修院",
+  "wikidata": "Q11074185",
+  "commonsCategory": "Ji'an Keishuin",
+  "commonsQuery": "Ji'an Qingxiu Temple",
+  "lat": 23.97378,
+  "lon": 121.56495,
+  "name": "吉安慶修院",
+  "nameEn": "Ji'an Qingxiu Temple",
+  "nameJa": "吉安慶修院",
+  "zh": {
+   "tagline": "花蓮的日式真言宗寺院",
+   "description": "原是日治時期吉野移民村的真言宗布教所，1997年指定為古蹟，修復後開放參觀。\n\n院內有八十八尊石佛，象徵四國遍路，木造本堂與庭園很安靜，是花蓮少見的日式寺院。",
+   "highlights": [
+    "八十八尊石佛",
+    "日式木造本堂",
+    "吉野移民村歷史"
+   ],
+   "access": "臺鐵吉安站或花蓮站轉乘公車、計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Ji'an Township",
+   "tagline": "A Shingon temple in Hualien",
+   "description": "Once the Shingon mission of the Japanese settler village of Yoshino, it was listed as a monument in 1997 and restored.\n\nEighty-eight stone Buddhas stand for the Shikoku pilgrimage, around a quiet wooden hall and garden.",
+   "highlights": [
+    "88 stone Buddhas",
+    "Wooden main hall",
+    "Yoshino settler history"
+   ],
+   "access": "Bus or taxi from TRA Ji'an or Hualien Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "吉安郷",
+   "tagline": "花蓮に残る真言宗の寺",
+   "description": "日本統治時代の吉野移民村にあった真言宗の布教所で、1997年に古跡に指定され、修復されました。\n\n境内には四国八十八か所を表す石仏が並びます。木造の本堂と庭が静かなたたずまいを見せます。",
+   "highlights": [
+    "八十八の石仏",
+    "木造の本堂",
+    "吉野移民村の歴史"
+   ],
+   "access": "台鉄吉安駅・花蓮駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-lintianshan",
+  "prefCode": "18",
+  "municipalityName": "鳳林鎮",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Lintianshan Forestry Culture Park",
+  "commonsQuery": "Lintianshan Forestry Culture Park",
+  "lat": 23.7172,
+  "lon": 121.39945,
+  "name": "林田山林業文化園區",
+  "nameEn": "Lintianshan Forestry Culture Park",
+  "nameJa": "林田山林業文化園区",
+  "zh": {
+   "tagline": "山腳下的檜木伐木村",
+   "description": "林田山曾是臺灣重要的伐木基地，有「小九份」之稱，全盛時期學校、戲院、宿舍一應俱全。\n\n檜木房舍沿山坡排列，留下運材鐵道與機關車。園區開放情形請先查官方公告。",
+   "highlights": [
+    "檜木日式房舍",
+    "運材鐵道",
+    "伐木歷史"
+   ],
+   "access": "臺鐵萬榮站步行或轉乘計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Fenglin Township",
+   "tagline": "A cypress-built logging village",
+   "description": "Once a major logging base nicknamed \"Little Jiufen\", in its heyday it had a school, cinema and housing.\n\nCypress houses climb the slope among old tracks and engines. Check the official notice for opening status.",
+   "highlights": [
+    "Cypress houses",
+    "Logging railway",
+    "Forestry history"
+   ],
+   "access": "Walk or taxi from TRA Wanrong Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鳳林鎮",
+   "tagline": "檜で建てた林業の村",
+   "description": "かつては台湾有数の伐採基地で、「小九份」とも呼ばれました。最盛期には学校や映画館、宿舎がそろっていました。\n\n檜の家屋が斜面に並び、運材鉄道の線路と機関車が残ります。公開状況は公式案内をご確認ください。",
+   "highlights": [
+    "檜の家屋",
+    "運材鉄道",
+    "林業の歴史"
+   ],
+   "access": "台鉄万栄駅から徒歩またはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-sugar-factory",
+  "prefCode": "18",
+  "municipalityName": "光復鄉",
+  "category": "歷史文化",
+  "wikiTitle": "花蓮糖廠",
+  "wikidata": "Q15942668",
+  "commonsCategory": "Hualien Sugar Factory",
+  "commonsQuery": "Hualien Sugar Factory",
+  "lat": 23.659055555555554,
+  "lon": 121.42211111111112,
+  "name": "花蓮觀光糖廠（光復糖廠）",
+  "nameEn": "Hualien Sugar Factory",
+  "nameJa": "花蓮観光製糖工場",
+  "zh": {
+   "tagline": "吃冰、餵魚、住日式宿舍",
+   "description": "前身是日治時期的花蓮港製糖所大和工場，停產後改為觀光園區，糖廠冰品是花東旅行的經典。\n\n園區有魚池、老廠房與日式木屋旅館。光復2025年曾遭洪災，營運情形請看官方公告。",
+   "highlights": [
+    "糖廠冰品",
+    "日式木屋住宿",
+    "老製糖設備"
+   ],
+   "access": "臺鐵光復站步行約13分鐘",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Guangfu Township",
+   "tagline": "Ice cream, carp and Japanese lodgings",
+   "description": "Originally the Yamato mill of the Japanese era, it now welcomes visitors, and its ice cream is an east-coast classic.\n\nThere is a carp pond, the old mill and lodgings in Japanese wooden houses. Guangfu was hit by floods in 2025, so check current opening.",
+   "highlights": [
+    "Sugar-mill ice cream",
+    "Wooden-house stays",
+    "Old machinery"
+   ],
+   "access": "About 13 minutes on foot from TRA Guangfu Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "光復郷",
+   "tagline": "アイスと鯉、日本式の宿",
+   "description": "日本統治時代の花蓮港製糖所大和工場が前身で、現在は観光施設です。製糖工場のアイスは東部旅行の定番です。\n\n鯉の池、古い工場、日本式木造家屋の宿があります。光復は2025年に水害を受けたため、営業状況をご確認ください。",
+   "highlights": [
+    "製糖工場のアイス",
+    "木造家屋の宿",
+    "古い設備"
+   ],
+   "access": "台鉄光復駅から徒歩約13分",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-farglory-ocean-park",
+  "prefCode": "18",
+  "municipalityName": "壽豐鄉",
+  "category": "主題樂園",
+  "wikiTitle": "遠雄海洋公園",
+  "wikidata": "Q14610973",
+  "commonsCategory": "Farglory Ocean Park",
+  "commonsQuery": "Farglory Ocean Park",
+  "lat": 23.90111111,
+  "lon": 121.60138889,
+  "name": "遠雄海洋公園",
+  "nameEn": "Farglory Ocean Park",
+  "nameJa": "遠雄海洋公園",
+  "zh": {
+   "tagline": "面對太平洋的主題樂園",
+   "description": "位在壽豐鄉鹽寮海邊的山坡上，占地約51公頃，是東臺灣最大的遊樂園，有八大主題區。\n\n可以玩遊樂設施、搭纜車看海。海豚表演已在2026年4月結束，節目內容以官方公告為準。",
+   "highlights": [
+    "東臺灣最大樂園",
+    "海景纜車",
+    "八大主題區"
+   ],
+   "access": "臺鐵花蓮站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Shoufeng Township",
+   "tagline": "A theme park facing the Pacific",
+   "description": "On the slopes above Yanliao in Shoufeng, this 51-hectare park with eight themed areas is the largest in eastern Taiwan.\n\nEnjoy the rides and the cable car over the sea. The dolphin shows ended in April 2026; check the current programme.",
+   "highlights": [
+    "Largest in the east",
+    "Sea-view cable car",
+    "Eight zones"
+   ],
+   "access": "Bus from TRA Hualien Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "寿豊郷",
+   "tagline": "太平洋を望むテーマパーク",
+   "description": "寿豊郷塩寮の海を望む斜面にある約51ヘクタールの遊園地で、東台湾最大です。八つのテーマエリアがあります。\n\nアトラクションや海を見渡すロープウェイが楽しめます。イルカショーは2026年4月に終了しました。最新の内容は公式案内をご確認ください。",
+   "highlights": [
+    "東台湾最大",
+    "海の見えるロープウェイ",
+    "八つのエリア"
+   ],
+   "access": "台鉄花蓮駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "hualien-chike-mountain",
+  "prefCode": "18",
+  "municipalityName": "玉里鎮",
+  "category": "自然風景",
+  "wikiTitle": "赤科山",
+  "wikidata": "Q98442586",
+  "commonsCategory": "Chike Mountain",
+  "commonsQuery": "Chike Mountain",
+  "lat": 23.38823,
+  "lon": 121.38778,
+  "name": "赤科山",
+  "nameEn": "Chike Mountain",
+  "nameJa": "赤科山",
+  "zh": {
+   "tagline": "八月的金針花海",
+   "description": "位在玉里鎮，海拔約900公尺，八七水災後由嘉義移民開墾種金針，花季時滿山橘黃。\n\n和富里的六十石山齊名，小瑞士、三巨石是有名的觀景點。山路窄，花季請留意交通管制。",
+   "highlights": [
+    "金針花海",
+    "三巨石觀景點",
+    "與六十石山齊名"
+   ],
+   "access": "臺鐵玉里站轉乘花季接駁車、計程車或租車",
+   "bestSeason": "8月至9月金針花季",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Yuli Township",
+   "tagline": "A sea of daylilies in August",
+   "description": "At about 900 m in Yuli, the slopes were planted with daylilies by migrants from Chiayi after the 1959 floods and turn orange in season.\n\nIt rivals Liushidan Mountain in Fuli. The roads are narrow, with traffic control at peak bloom.",
+   "highlights": [
+    "Daylily fields",
+    "Three Boulders viewpoint",
+    "Rival to Liushidan"
+   ],
+   "access": "Seasonal shuttle, taxi or rental from TRA Yuli Station",
+   "bestSeason": "August to September, daylily season",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "玉里鎮",
+   "tagline": "8月に咲くキンシンサイの海",
+   "description": "玉里鎮の標高約900メートルにあり、1959年の大水害の後に嘉義から来た人々がキンシンサイを植えました。花の季節は山が橙色に染まります。\n\n富里の六十石山と並ぶ名所です。道が狭いので、花季の交通規制にご注意ください。",
+   "highlights": [
+    "キンシンサイの花畑",
+    "三巨石の展望",
+    "六十石山と並ぶ名所"
+   ],
+   "access": "台鉄玉里駅から花季バス・タクシー",
+   "bestSeason": "8月〜9月のキンシンサイの季節",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "taitung-railway-art-village",
+  "prefCode": "19",
+  "municipalityName": "臺東市",
+  "category": "城市地標",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Taitung Railway Art Village",
+  "commonsQuery": "Taitung Railway Art Village",
+  "lat": 22.7521,
+  "lon": 121.14667,
+  "name": "臺東鐵道藝術村",
+  "nameEn": "Taitung Railway Art Village",
+  "nameJa": "台東鉄道芸術村",
+  "zh": {
+   "tagline": "舊臺東車站的藝文街區",
+   "description": "舊臺東車站停用後，站房、月台與鐵軌改成藝術村，熱氣球彩繪燈籠是代表畫面。\n\n原本的鐵花村音樂聚落已在2023年底結束營運，現在可以逛旁邊的波浪屋與鐵道步道。",
+   "highlights": [
+    "舊車站與月台",
+    "熱氣球燈籠",
+    "波浪屋"
+   ],
+   "access": "臺東轉運站旁，臺鐵臺東站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Taitung City",
+   "tagline": "Arts around the old Taitung Station",
+   "description": "After the old Taitung Station closed, its platforms and tracks became an arts village, known for hanging hot-air-balloon lanterns.\n\nThe Tiehua music village ended at the close of 2023, but the Wave House arts market and rail-trail walk are right here.",
+   "highlights": [
+    "Old station platforms",
+    "Balloon lanterns",
+    "Wave House"
+   ],
+   "access": "By Taitung Bus Station; bus from TRA Taitung Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "台東市",
+   "tagline": "旧台東駅の芸術エリア",
+   "description": "旧台東駅の廃止後、駅舎、ホーム、線路が芸術村に生まれ変わり、熱気球のランタンが象徴的な風景です。\n\n音楽の「鉄花村」は2023年末で営業を終えましたが、隣の波浪屋や線路跡の散歩道を楽しめます。",
+   "highlights": [
+    "旧駅とホーム",
+    "熱気球ランタン",
+    "波浪屋"
+   ],
+   "access": "台東バスターミナル横、台鉄台東駅からバス",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "taitung-duoliang-station",
+  "prefCode": "19",
+  "municipalityName": "太麻里鄉",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "Q115611307",
+  "commonsCategory": "Duoliang Station",
+  "commonsQuery": "Duoliang Station",
+  "lat": 22.50747,
+  "lon": 120.95888,
+  "name": "多良車站",
+  "nameEn": "Duoliang Station",
+  "nameJa": "多良駅",
+  "zh": {
+   "tagline": "最靠近太平洋的看海舊站",
+   "description": "多良車站已不停靠旅客列車，但月台上方的觀景台能同時看到紅色欄杆、火車與太平洋。\n\n觀景台整修後在2024年7月重新開放，可先查火車通過時刻再來等待。請勿進入軌道。",
+   "highlights": [
+    "太平洋海景",
+    "火車同框",
+    "2024年重新開放"
+   ],
+   "access": "臺鐵太麻里站或金崙站轉乘計程車、公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Taimali Township",
+   "tagline": "An old station above the Pacific",
+   "description": "Passenger trains no longer stop here, but the platform above looks over red railings, passing trains and the open Pacific.\n\nThe viewing deck reopened in July 2024 after repairs. Check train times and wait for one to pass; never enter the tracks.",
+   "highlights": [
+    "Pacific views",
+    "Trains in frame",
+    "Reopened 2024"
+   ],
+   "access": "Taxi or bus from TRA Taimali or Jinlun Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "太麻里郷",
+   "tagline": "太平洋を見下ろす旧駅",
+   "description": "旅客列車は停まりませんが、展望台からは赤い柵、列車、太平洋を一枚の写真に収められます。\n\n展望台は改修を経て2024年7月に再開しました。列車の通過時刻を調べて待ちましょう。線路への立ち入りは禁止です。",
+   "highlights": [
+    "太平洋の眺め",
+    "列車と海",
+    "2024年再開"
+   ],
+   "access": "台鉄太麻里駅・金崙駅からタクシーまたはバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taitung-xiaoyeliu",
+  "prefCode": "19",
+  "municipalityName": "臺東市",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Xiaoyeliu Scenic Area",
+  "commonsQuery": "Xiaoyeliu",
+  "lat": 22.79517,
+  "lon": 121.19555,
+  "name": "小野柳",
+  "nameEn": "Xiaoyeliu",
+  "nameJa": "小野柳",
+  "zh": {
+   "tagline": "臺東市北邊的奇岩海岸",
+   "description": "位在富岡漁港旁，砂岩與頁岩受海蝕形成豆腐岩、蜂窩岩，像縮小版的野柳，所以叫小野柳。\n\n可以沿步道看岩石與防風林，也有露營區，是東海岸公路旅行的第一站。",
+   "highlights": [
+    "豆腐岩與蜂窩岩",
+    "海岸步道",
+    "鄰近富岡漁港"
+   ],
+   "access": "臺東市區搭台灣好行東部海岸線",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Taitung City",
+   "tagline": "Strange rocks north of Taitung",
+   "description": "Beside Fugang harbour, sandstone and shale have eroded into tofu and honeycomb shapes, like a small Yehliu.\n\nPaths pass the rocks and coastal woods, and there is a campsite. It is the first stop on an east-coast drive.",
+   "highlights": [
+    "Tofu and honeycomb rocks",
+    "Coastal path",
+    "Near Fugang harbour"
+   ],
+   "access": "East Coast tourist shuttle from Taitung City",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "台東市",
+   "tagline": "台東の北の奇岩海岸",
+   "description": "富岡漁港のそばにあり、砂岩や頁岩が削られて豆腐岩や蜂の巣岩になっています。野柳を小さくしたような景観が名の由来です。\n\n遊歩道から岩と海岸林を眺められ、キャンプ場もあります。東海岸ドライブの最初の立ち寄り地です。",
+   "highlights": [
+    "豆腐岩と蜂の巣岩",
+    "海岸の道",
+    "富岡漁港の近く"
+   ],
+   "access": "台東市街から観光バス東部海岸線",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taitung-forest-park",
+  "prefCode": "19",
+  "municipalityName": "臺東市",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Taitung Forest Park",
+  "commonsQuery": "Taitung Forest Park",
+  "lat": 22.76303,
+  "lon": 121.15769,
+  "name": "臺東森林公園",
+  "nameEn": "Taitung Forest Park",
+  "nameJa": "台東森林公園",
+  "zh": {
+   "tagline": "騎單車去看琵琶湖",
+   "description": "大片防風林闢成的公園，當地人也叫黑森林，裡面有活水湖、鷺鷥湖與琵琶湖。\n\n最適合租單車慢慢騎，琵琶湖的水非常清澈，出口不遠就是海濱公園的地標「國際地標」裝置。",
+   "highlights": [
+    "清澈琵琶湖",
+    "林間單車道",
+    "活水湖"
+   ],
+   "access": "臺東轉運站租單車前往",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Taitung City",
+   "tagline": "Cycle to Pipa Lake",
+   "description": "Made from a coastal windbreak and nicknamed the Black Forest, the park holds Flowing Lake, Egret Lake and Pipa Lake.\n\nHire a bike and take your time. Pipa Lake is remarkably clear, and Seashore Park is close by.",
+   "highlights": [
+    "Clear Pipa Lake",
+    "Forest cycling",
+    "Flowing Lake"
+   ],
+   "access": "Cycle from Taitung Bus Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "台東市",
+   "tagline": "自転車で琵琶湖へ",
+   "description": "海岸の防風林を整備した公園で、地元では「黒森林」とも呼ばれます。活水湖、鷺鷥湖、琵琶湖があります。\n\n自転車でゆっくり巡るのがおすすめです。琵琶湖の水はとても澄んでいて、海浜公園もすぐ近くです。",
+   "highlights": [
+    "澄んだ琵琶湖",
+    "林間サイクリング",
+    "活水湖"
+   ],
+   "access": "台東バスターミナルから自転車",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taitung-jialulan",
+  "prefCode": "19",
+  "municipalityName": "臺東市",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Jialulan Recreation Area",
+  "lat": 22.80725,
+  "lon": 121.197,
+  "name": "加路蘭遊憩區",
+  "nameEn": "Jialulan Recreation Area",
+  "nameJa": "加路蘭レクリエーションエリア",
+  "zh": {
+   "tagline": "海邊草地上的漂流木藝術",
+   "description": "加路蘭由廢棄土堆置場整理而成，現在是面向太平洋的大草地，擺著漂流木與石頭裝置藝術。\n\n可以遠望都蘭山，停下來吹海風、拍照都很舒服，離小野柳只有幾分鐘車程。",
+   "highlights": [
+    "漂流木裝置藝術",
+    "太平洋草地",
+    "遠望都蘭山"
+   ],
+   "access": "臺東市區搭台灣好行東部海岸線",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Taitung City",
+   "tagline": "Driftwood art on a seaside lawn",
+   "description": "Reclaimed from a dumping ground for spoil, this lawn above the Pacific now displays art of driftwood and stone.\n\nDulan Mountain rises in the distance. It is a breezy photo stop a few minutes' drive from Xiaoyeliu.",
+   "highlights": [
+    "Driftwood installations",
+    "Pacific lawn",
+    "Dulan Mountain view"
+   ],
+   "access": "East Coast tourist shuttle from Taitung City",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "台東市",
+   "tagline": "海辺の芝生の流木アート",
+   "description": "残土置き場を整備した、太平洋を望む広い芝生に、流木や石のアート作品が置かれています。\n\n遠くに都蘭山を眺め、海風に吹かれて一休みできます。小野柳からは車で数分です。",
+   "highlights": [
+    "流木アート",
+    "太平洋の芝生",
+    "都蘭山の眺め"
+   ],
+   "access": "台東市街から観光バス東部海岸線",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "taitung-guanshan-water-park",
+  "prefCode": "19",
+  "municipalityName": "關山鎮",
+  "category": "自然風景",
+  "wikiTitle": "关山亲水公园",
+  "wikidata": "Q38251672",
+  "commonsCategory": "Guanshan Waterfront Park",
+  "commonsQuery": "Guanshan Waterfront Park",
+  "lat": 23.04,
+  "lon": 121.17388889,
+  "name": "關山親水公園",
+  "nameEn": "Guanshan Waterfront Park",
+  "nameJa": "関山親水公園",
+  "zh": {
+   "tagline": "環鎮單車道旁的湖畔綠地",
+   "description": "位在關山車站後方、新武呂溪畔，占地約32公頃，原是河川砂礫地，整理成親水公園。\n\n關山環鎮自行車道是臺灣最早的環鎮單車道之一，沿途是稻田、水圳與山景，騎完可以吃關山便當。",
+   "highlights": [
+    "環鎮自行車道",
+    "稻田山景",
+    "關山便當"
+   ],
+   "access": "臺鐵關山站步行或騎單車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Guanshan Township",
+   "tagline": "Green lakeside by the town cycle loop",
+   "description": "Behind Guanshan Station by the Xinwulu River, this 32-hectare park was once a gravel bed.\n\nThe town's cycle loop, one of the first in Taiwan, passes rice fields, channels and mountains. Finish with a Guanshan lunch box.",
+   "highlights": [
+    "Town cycle loop",
+    "Rice-field scenery",
+    "Guanshan lunch box"
+   ],
+   "access": "Walk or cycle from TRA Guanshan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "関山鎮",
+   "tagline": "町を巡る自転車道と湖の公園",
+   "description": "関山駅の裏、新武呂渓のほとりにある約32ヘクタールの公園で、もとは砂利の河原でした。\n\n町を一周する自転車道は台湾でも早い時期に整備されたもので、田んぼと水路、山並みの中を走ります。締めは関山弁当で。",
+   "highlights": [
+    "町を巡る自転車道",
+    "田園と山",
+    "関山弁当"
+   ],
+   "access": "台鉄関山駅から徒歩または自転車",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taitung-chulu-ranch",
+  "prefCode": "19",
+  "municipalityName": "卑南鄉",
+  "category": "主題樂園",
+  "wikiTitle": "初鹿牧場",
+  "wikidata": "Q10898252",
+  "commonsCategory": "Chulu Ranch",
+  "commonsQuery": "Chulu Ranch",
+  "lat": 22.86605556,
+  "lon": 121.10827778,
+  "name": "初鹿牧場",
+  "nameEn": "Chulu Ranch",
+  "nameJa": "初鹿牧場",
+  "zh": {
+   "tagline": "山坡草原與濃醇鮮奶",
+   "description": "位在卑南鄉明峰村，是建在山坡地上的乳牛牧場，以初鹿鮮奶聞名。\n\n可以餵牛、滑草、在森林裡散步，買一瓶鮮奶或牛奶冰棒，再往鹿野高台前進。",
+   "highlights": [
+    "初鹿鮮奶",
+    "餵牛與滑草",
+    "可接鹿野高台"
+   ],
+   "access": "臺鐵臺東站搭台灣好行縱谷鹿野線",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Beinan Township",
+   "tagline": "Hillside pasture and rich milk",
+   "description": "In Mingfeng, Beinan, this dairy farm spreads over the hillside and gave its name to a popular milk brand.\n\nFeed cows, slide down the grass, walk in the woods and have a milk ice pop on the way to Luye Highland.",
+   "highlights": [
+    "Chulu milk",
+    "Cow feeding and grass sliding",
+    "Near Luye Highland"
+   ],
+   "access": "Tourist shuttle from TRA Taitung Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "卑南郷",
+   "tagline": "斜面の草原と濃厚牛乳",
+   "description": "卑南郷明峰村の斜面に広がる酪農場で、初鹿牛乳で知られます。\n\n牛の餌やり、草すべり、森の散歩が楽しめます。牛乳やミルクアイスを味わったら鹿野高台へ向かいましょう。",
+   "highlights": [
+    "初鹿牛乳",
+    "餌やりと草すべり",
+    "鹿野高台の近く"
+   ],
+   "access": "台鉄台東駅から観光バス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "penghu-duxing-tenth-village",
+  "prefCode": "20",
+  "municipalityName": "馬公市",
+  "category": "歷史文化",
+  "wikiTitle": "篤行十村",
+  "wikidata": "Q107969828",
+  "commonsCategory": "Magong Duxing 10th Village",
+  "commonsQuery": "Duxing 10th Village",
+  "lat": 23.563608344444276,
+  "lon": 119.56099981464901,
+  "name": "篤行十村（澎湖眷村文化保存園區）",
+  "nameEn": "Duxing 10th Village",
+  "nameJa": "篤行十村",
+  "zh": {
+   "tagline": "〈外婆的澎湖灣〉的故鄉",
+   "description": "前身是日治時期重砲兵大隊官舍，戰後成為眷村，2007年登錄為歷史建築。\n\n歌手潘安邦與張雨生的故居都在這裡，石牆老屋之間有餐廳與民宿，旁邊就是觀音亭。",
+   "highlights": [
+    "日式官舍與眷村",
+    "潘安邦與張雨生故居",
+    "鄰近觀音亭"
+   ],
+   "access": "馬公市區步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Magong City",
+   "tagline": "Penghu's old military village",
+   "description": "Built as housing for a Japanese heavy artillery unit, it became a village for military families and was listed as historic in 2007.\n\nSingers Pan An-bang and Chang Yu-sheng grew up here. Restaurants and guesthouses fill the stone-walled houses.",
+   "highlights": [
+    "Officers' housing",
+    "Singers' childhood homes",
+    "Near Guanyinting"
+   ],
+   "access": "Walk from central Magong",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "馬公市",
+   "tagline": "歌に歌われた澎湖の軍人村",
+   "description": "日本統治時代の重砲兵大隊の官舎で、戦後は軍人家族の村となり、2007年に歴史建築に登録されました。\n\n歌手の潘安邦と張雨生が育った家があり、石塀の家々には飲食店や宿が入っています。観音亭もすぐ隣です。",
+   "highlights": [
+    "旧官舎と軍人村",
+    "歌手の旧居",
+    "観音亭の近く"
+   ],
+   "access": "馬公市街から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "penghu-great-bridge",
+  "prefCode": "20",
+  "municipalityName": "白沙鄉",
+  "category": "城市地標",
+  "wikiTitle": "澎湖跨海大橋",
+  "wikidata": "Q717624",
+  "commonsCategory": "Penghu Great Bridge",
+  "commonsQuery": "Penghu Great Bridge",
+  "lat": 23.65,
+  "lon": 119.547,
+  "name": "澎湖跨海大橋",
+  "nameEn": "Penghu Great Bridge",
+  "nameJa": "澎湖跨海大橋",
+  "zh": {
+   "tagline": "連接白沙與西嶼的海上大橋",
+   "description": "第一代大橋1970年完工，讓白沙與西嶼連在一起，後來改建成現在的橋，橋頭拱門是必拍景點。\n\n橋下是水流湍急的吼門水道，晚上會點燈。海風很強，騎機車過橋請放慢速度。",
+   "highlights": [
+    "拱門地標",
+    "吼門水道",
+    "夜間點燈"
+   ],
+   "access": "馬公搭台灣好行北環線或騎車、開車",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Baisha Township",
+   "tagline": "The sea bridge to Xiyu",
+   "description": "The first bridge was completed in 1970, linking Baisha and Xiyu, and later rebuilt. Its entrance arch is a must for photos.\n\nThe fast-flowing Houmen channel runs beneath, and the bridge lights up at night. Ride slowly: the wind is fierce.",
+   "highlights": [
+    "Entrance arch",
+    "Houmen channel",
+    "Lit at night"
+   ],
+   "access": "North loop shuttle from Magong, or by scooter",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "白沙郷",
+   "tagline": "白沙と西嶼を結ぶ橋",
+   "description": "1970年に初代の橋が完成して白沙と西嶼が結ばれ、後に現在の橋へ架け替えられました。入口のアーチは定番の撮影場所です。\n\n下は潮の速い吼門水道で、夜は点灯されます。風が強いので、バイクは速度を落としましょう。",
+   "highlights": [
+    "入口のアーチ",
+    "吼門水道",
+    "夜の点灯"
+   ],
+   "access": "馬公から観光バス北環線またはバイク",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "penghu-tongliang-banyan",
+  "prefCode": "20",
+  "municipalityName": "白沙鄉",
+  "category": "自然風景",
+  "wikiTitle": "通梁古榕",
+  "wikidata": "Q15934624",
+  "commonsCategory": "Tongliang Great Banyan",
+  "commonsQuery": "Tongliang Great Banyan",
+  "lat": 23.65777778,
+  "lon": 119.55527778,
+  "name": "通梁古榕",
+  "nameEn": "Tongliang Great Banyan",
+  "nameJa": "通梁の大ガジュマル",
+  "zh": {
+   "tagline": "樹齡三百多年的大榕樹",
+   "description": "相傳植於1673年，近百條氣根撐起大片樹蔭，覆蓋保安宮前的廣場。\n\n夏天走進樹下立刻涼快，旁邊有名的仙人掌冰是必吃，接著就能走上跨海大橋。",
+   "highlights": [
+    "三百多年樹齡",
+    "近百條氣根",
+    "仙人掌冰"
+   ],
+   "access": "馬公搭台灣好行北環線至通梁",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Baisha Township",
+   "tagline": "A banyan over 300 years old",
+   "description": "Said to have been planted in 1673, it spreads over the square of Bao'an Temple on nearly a hundred aerial roots.\n\nThe shade is instantly cool in summer. Try the famous cactus ice cream beside it before crossing the Great Bridge.",
+   "highlights": [
+    "Over 300 years old",
+    "Near 100 aerial roots",
+    "Cactus ice"
+   ],
+   "access": "North loop shuttle from Magong to Tongliang",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "白沙郷",
+   "tagline": "樹齢300年を超える大樹",
+   "description": "1673年に植えられたと伝わり、100本近い気根が保安宮前の広場を覆う枝を支えています。\n\n夏でも木陰は涼しく、隣の名物サボテンアイスは必食です。跨海大橋もすぐ近くです。",
+   "highlights": [
+    "樹齢300年以上",
+    "100本近い気根",
+    "サボテンアイス"
+   ],
+   "access": "馬公から観光バス北環線で通梁へ",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "penghu-daguoye-basalt",
+  "prefCode": "20",
+  "municipalityName": "西嶼鄉",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Daguoye Columnar basalt",
+  "commonsQuery": "Daguoye Columnar Basalt",
+  "lat": 23.595,
+  "lon": 119.5067,
+  "name": "大菓葉柱狀玄武岩",
+  "nameEn": "Daguoye Columnar Basalt",
+  "nameJa": "大菓葉柱状玄武岩",
+  "zh": {
+   "tagline": "整面石柱與水窪倒影",
+   "description": "火山熔岩冷卻收縮後形成一根根直立石柱，在西嶼大菓葉露出整面岩壁，是澎湖玄武岩的代表。\n\n雨後或漲潮時，岩壁前的水窪會映出倒影，是攝影人很喜歡的角度。請勿攀爬岩壁。",
+   "highlights": [
+    "柱狀玄武岩",
+    "水窪倒影",
+    "西嶼地質景觀"
+   ],
+   "access": "馬公騎車、開車至西嶼池東",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Xiyu Township",
+   "tagline": "A wall of stone columns",
+   "description": "Lava that cooled and shrank left a wall of upright columns here in Xiyu, a textbook display of Penghu's basalt.\n\nAfter rain, pools at the base mirror the wall, a favourite of photographers. Please don't climb the rock.",
+   "highlights": [
+    "Columnar basalt",
+    "Pool reflections",
+    "Xiyu geology"
+   ],
+   "access": "By scooter or car to Chidong, Xiyu",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "西嶼郷",
+   "tagline": "石柱の壁と水たまりの反射",
+   "description": "溶岩が冷えて縮み、まっすぐな石柱が並ぶ岩壁となりました。澎湖の玄武岩を代表する景観です。\n\n雨の後は岩壁の前の水たまりに姿が映り、撮影者に人気です。岩には登らないでください。",
+   "highlights": [
+    "柱状節理",
+    "水たまりの反射",
+    "西嶼の地質"
+   ],
+   "access": "馬公から西嶼・池東までバイクまたは車",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "penghu-kuibishan",
+  "prefCode": "20",
+  "municipalityName": "湖西鄉",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Kuibishan Geopark",
+  "lat": 23.60021,
+  "lon": 119.67116,
+  "name": "奎壁山摩西分海",
+  "nameEn": "Kuibishan Geopark",
+  "nameJa": "奎壁山",
+  "zh": {
+   "tagline": "退潮時走路過海",
+   "description": "奎壁山在湖西鄉，退潮時海中會露出一條S形礫石步道，可以走到對面的赤嶼，被稱為「摩西分海」。\n\n開放時間依潮汐公告，漲潮前務必折返，建議穿防滑鞋。",
+   "highlights": [
+    "S形海中步道",
+    "赤嶼",
+    "依潮汐開放"
+   ],
+   "access": "馬公搭台灣好行湖西線或騎車、開車",
+   "bestSeason": "4月至9月，依潮汐時間",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Huxi Township",
+   "tagline": "Walk across the sea at low tide",
+   "description": "In Huxi, low tide uncovers an S-shaped gravel path across the sea to Chiyu islet, nicknamed the parting of the Red Sea.\n\nAccess follows posted tide times. Turn back before the water rises and wear shoes with grip.",
+   "highlights": [
+    "S-shaped sea path",
+    "Chiyu islet",
+    "Tide-timed access"
+   ],
+   "access": "Huxi shuttle from Magong, or by scooter",
+   "bestSeason": "April to September, by the tide",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "湖西郷",
+   "tagline": "潮が引くと海の道が現れる",
+   "description": "湖西郷にあり、干潮になると対岸の赤嶼まで続くS字形の砂利道が海に現れ、「モーゼの海割れ」と呼ばれます。\n\n通行時間は潮汐に合わせて告知されます。満ちる前に必ず戻り、滑りにくい靴でお出かけください。",
+   "highlights": [
+    "S字の海の道",
+    "赤嶼",
+    "潮に合わせて通行"
+   ],
+   "access": "馬公から観光バス湖西線またはバイク",
+   "bestSeason": "4月〜9月、潮の時間に合わせて",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "penghu-tongpan-island",
+  "prefCode": "20",
+  "municipalityName": "馬公市",
+  "category": "海島秘境",
+  "wikiTitle": "桶盤嶼",
+  "wikidata": "Q10355682",
+  "commonsCategory": "Tongpan Island",
+  "commonsQuery": "Tongpan Island",
+  "lat": 23.511225,
+  "lon": 119.51852778,
+  "name": "桶盤嶼",
+  "nameEn": "Tongpan Island",
+  "nameJa": "桶盤嶼",
+  "zh": {
+   "tagline": "被石柱圍起來的小島",
+   "description": "桶盤嶼在馬公西南方約7公里，面積約0.4平方公里，四周幾乎都是柱狀玄武岩。\n\n環島步道可以近看石柱與海蝕平台，常和虎井、望安、七美排在南海行程。",
+   "highlights": [
+    "環島柱狀玄武岩",
+    "海蝕平台",
+    "南海跳島"
+   ],
+   "access": "馬公南海遊客中心搭船約20分鐘",
+   "bestSeason": "4月至9月",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Magong City",
+   "tagline": "An island ringed by stone columns",
+   "description": "About 7 km southwest of Magong and only 0.4 square km in area, the island is almost entirely edged with basalt columns.\n\nA path leads close to the columns and wave-cut platforms. It is often part of a South Sea tour with Hujing, Wang'an and Qimei.",
+   "highlights": [
+    "Columns all around",
+    "Wave-cut platform",
+    "Island hopping"
+   ],
+   "access": "About 20 minutes by boat from the South Sea Visitor Center, Magong",
+   "bestSeason": "April to September",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "馬公市",
+   "tagline": "石柱に囲まれた島",
+   "description": "馬公の南西約7キロにある面積約0.4平方キロの島で、周囲のほとんどが柱状玄武岩です。\n\n島の道から石柱や波食台を間近に見られます。虎井、望安、七美と合わせた南海ツアーで訪れる人が多い島です。",
+   "highlights": [
+    "島を囲む石柱",
+    "波食台",
+    "南海の島めぐり"
+   ],
+   "access": "馬公・南海ビジターセンターから船で約20分",
+   "bestSeason": "4月〜9月",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "penghu-shanshui-beach",
+  "prefCode": "20",
+  "municipalityName": "馬公市",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Shanshui Village",
+  "commonsQuery": "Shanshui Beach",
+  "lat": 23.51255,
+  "lon": 119.59511,
+  "name": "山水沙灘",
+  "nameEn": "Shanshui Beach",
+  "nameJa": "山水ビーチ",
+  "zh": {
+   "tagline": "澎湖本島的白沙與浪花",
+   "description": "山水在馬公南邊，白色沙灘長而平緩，夏天可以踩浪、衝浪，是本島最受歡迎的沙灘之一。\n\n旁邊有餐廳、民宿與濕地，傍晚光線最好。冬天東北季風強，不建議下水。",
+   "highlights": [
+    "白色沙灘",
+    "夏季衝浪",
+    "傍晚海景"
+   ],
+   "access": "馬公市區搭公車或騎車",
+   "bestSeason": "5月至9月",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Magong City",
+   "tagline": "White sand and waves near Magong",
+   "description": "South of Magong, this long gentle white beach is one of the main island's favourites for paddling and surfing in summer.\n\nRestaurants, guesthouses and a wetland are close, and evening light is best. Avoid swimming in the winter monsoon.",
+   "highlights": [
+    "White sand",
+    "Summer surfing",
+    "Evening light"
+   ],
+   "access": "Bus or scooter from central Magong",
+   "bestSeason": "May to September",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "馬公市",
+   "tagline": "馬公近くの白い砂浜",
+   "description": "馬公の南にある、なだらかで長い白砂の浜で、夏は波遊びやサーフィンが楽しめる人気のビーチです。\n\n飲食店や民宿、湿地も近く、夕方の光が最も美しい時間です。冬は季節風が強いので海に入らないでください。",
+   "highlights": [
+    "白い砂浜",
+    "夏のサーフィン",
+    "夕方の海"
+   ],
+   "access": "馬公市街からバスまたはバイク",
+   "bestSeason": "5月〜9月",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "penghu-erkan-village",
+  "prefCode": "20",
+  "municipalityName": "西嶼鄉",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Erkan Village",
+  "commonsQuery": "Erkan Village",
+  "lat": 23.60495,
+  "lon": 119.51872,
+  "name": "二崁聚落",
+  "nameEn": "Erkan Village",
+  "nameJa": "二崁集落",
+  "zh": {
+   "tagline": "玄武岩與咾咕石蓋成的老村",
+   "description": "二崁是西嶼的陳姓聚落，房屋用玄武岩與咾咕石砌成，1910年興建的陳家古厝最精緻。\n\n沿巷子走能聞到傳香、喝杏仁茶，牆上的褒歌很有趣，從跨海大橋過來不遠。",
+   "highlights": [
+    "陳家古厝",
+    "咾咕石建築",
+    "傳香與杏仁茶"
+   ],
+   "access": "馬公搭台灣好行北環線至二崁",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xiyu Township",
+   "tagline": "A village of basalt and coral stone",
+   "description": "A village of the Chen clan in Xiyu, its houses are built of basalt and coral stone, the finest being the Chen residence of 1910.\n\nSmell the herbal incense, sip almond tea and read folk-song verses on the walls. The Great Bridge is not far.",
+   "highlights": [
+    "Chen residence",
+    "Coral-stone houses",
+    "Incense and almond tea"
+   ],
+   "access": "North loop shuttle from Magong to Erkan",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "西嶼郷",
+   "tagline": "玄武岩とサンゴ石の古い村",
+   "description": "西嶼にある陳姓一族の集落で、家々は玄武岩とサンゴ石で造られています。1910年築の陳家古厝が最も見事です。\n\n路地を歩けばお香が漂い、杏仁茶も味わえます。壁に掲げられた民謡の歌詞も楽しみです。",
+   "highlights": [
+    "陳家古厝",
+    "サンゴ石の家",
+    "お香と杏仁茶"
+   ],
+   "access": "馬公から観光バス北環線で二崁へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-juguang-tower",
+  "prefCode": "21",
+  "municipalityName": "金城鎮",
+  "category": "歷史文化",
+  "wikiTitle": "莒光樓",
+  "wikidata": "Q8291305",
+  "commonsCategory": "Juguang Tower",
+  "commonsQuery": "Juguang Tower",
+  "lat": 24.425,
+  "lon": 118.319,
+  "name": "莒光樓",
+  "nameEn": "Juguang Tower",
+  "nameJa": "莒光楼",
+  "zh": {
+   "tagline": "印在郵票上的金門地標",
+   "description": "建於1952年，樓高三層，為紀念古寧頭戰役的國軍官兵而建，仿宮殿式外觀曾多次印上郵票。\n\n登樓可以遠望金城與烈嶼，館內展出相關文物，晚上點燈也很好看。",
+   "highlights": [
+    "1952年建成",
+    "郵票圖案",
+    "登樓遠眺"
+   ],
+   "access": "金城車站轉乘公車或步行",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jincheng Township",
+   "tagline": "The Kinmen landmark on the stamps",
+   "description": "Built in 1952 to honour soldiers of the Guningtou battle, this three-storey palace-style tower has appeared on many stamps.\n\nClimb for views to Jincheng and Lieyu, see the displays inside, and return for the night lighting.",
+   "highlights": [
+    "Built 1952",
+    "Featured on stamps",
+    "Views from the top"
+   ],
+   "access": "Bus or walk from Jincheng Bus Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "金城鎮",
+   "tagline": "切手になった金門の象徴",
+   "description": "1952年、古寧頭戦役の将兵を記念して建てられた三階建ての宮殿風の楼閣で、何度も切手に描かれました。\n\n上階から金城や烈嶼を望め、館内には資料が展示されています。夜の照明も見事です。",
+   "highlights": [
+    "1952年築",
+    "切手の図柄",
+    "上階からの眺め"
+   ],
+   "access": "金城バスターミナルからバスまたは徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-shuitou-village",
+  "prefCode": "21",
+  "municipalityName": "金城鎮",
+  "category": "歷史文化",
+  "wikiTitle": "前水頭得月樓及黃輝煌洋樓",
+  "wikidata": "Q46991707",
+  "commonsCategory": "Deyue Gun Tower",
+  "commonsQuery": "Shuitou Village and Deyue Tower",
+  "lat": 24.40583333,
+  "lon": 118.30055556,
+  "name": "水頭聚落與得月樓",
+  "nameEn": "Shuitou Village and Deyue Tower",
+  "nameJa": "水頭集落と得月楼",
+  "zh": {
+   "tagline": "南洋僑匯蓋起的洋樓村",
+   "description": "水頭人到南洋經商致富後，返鄉蓋起一棟棟洋樓。黃輝煌洋樓與防盜用的得月樓都建於1931年。\n\n閩南古厝與洋樓並排，巷弄非常好拍，附近就是水頭碼頭。",
+   "highlights": [
+    "1931年得月樓",
+    "洋樓與閩南古厝",
+    "僑鄉歷史"
+   ],
+   "access": "金城車站搭公車至水頭",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jincheng Township",
+   "tagline": "Mansions built with overseas fortunes",
+   "description": "Villagers who made fortunes in Southeast Asia came home to build Western-style mansions. The Huang Huihuang house and its Deyue gun tower date from 1931.\n\nFujian-style homes and mansions stand side by side, and Shuitou Pier is close.",
+   "highlights": [
+    "1931 Deyue Tower",
+    "Mansions and old homes",
+    "Emigrant history"
+   ],
+   "access": "Bus to Shuitou from Jincheng Bus Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "金城鎮",
+   "tagline": "華僑の富が築いた洋館の村",
+   "description": "東南アジアで成功した村人が故郷に洋館を建てました。黄輝煌洋楼と、盗賊に備えた得月楼は1931年の建築です。\n\n閩南式の古民家と洋館が並ぶ路地は写真映えします。水頭埠頭も近くです。",
+   "highlights": [
+    "1931年の得月楼",
+    "洋館と古民家",
+    "華僑の歴史"
+   ],
+   "access": "金城バスターミナルからバスで水頭へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-mofan-street",
+  "prefCode": "21",
+  "municipalityName": "金城鎮",
+  "category": "歷史文化",
+  "wikiTitle": "模範街",
+  "wikidata": "Q11121308",
+  "commonsCategory": "Mofan Street",
+  "commonsQuery": "Mofan Street",
+  "lat": 24.4317,
+  "lon": 118.319,
+  "name": "模範街",
+  "nameEn": "Mofan Street",
+  "nameJa": "模範街",
+  "zh": {
+   "tagline": "百年紅磚連拱街",
+   "description": "1924年由金門商會會長傅錫琪等人號召、向南洋僑民集資興建，40間街屋的拱廊整齊相連。\n\n建築融合閩南、西洋、日本與南洋風格，現在有餐館與小店，旁邊就是邱良功母節孝坊。",
+   "highlights": [
+    "紅磚連拱騎樓",
+    "40間街屋",
+    "融合建築風格"
+   ],
+   "access": "金城車站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Jincheng Township",
+   "tagline": "A century-old street of brick arches",
+   "description": "Built from 1924 with funds raised among emigrants in Southeast Asia, its 40 shophouses share a neat row of brick arches.\n\nThe style mixes Fujian, Western, Japanese and Nanyang touches. Cafés and small shops now fill it, near the Qiu Liang-gong chastity arch.",
+   "highlights": [
+    "Brick arcades",
+    "40 shophouses",
+    "Blended styles"
+   ],
+   "access": "Walk from Jincheng Bus Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "金城鎮",
+   "tagline": "百年続く赤れんがのアーチ",
+   "description": "1924年、商会の会長らが東南アジアの華僑から資金を集めて造った通りで、40軒の町家のアーチが整然と続きます。\n\n閩南、西洋、日本、南洋の様式が混ざり、今は飲食店や小さな店が入っています。邱良功母節孝坊も近くです。",
+   "highlights": [
+    "赤れんがのアーケード",
+    "40軒の町家",
+    "混ざり合う様式"
+   ],
+   "access": "金城バスターミナルから徒歩",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "kinmen-shishan-howitzer",
+  "prefCode": "21",
+  "municipalityName": "金沙鎮",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Shishan Howitzer Fort",
+  "commonsQuery": "Shishan Howitzer Front",
+  "lat": 24.50367,
+  "lon": 118.43692,
+  "name": "獅山砲陣地",
+  "nameEn": "Shishan Howitzer Front",
+  "nameJa": "獅山砲陣地",
+  "zh": {
+   "tagline": "坑道裡看操砲表演",
+   "description": "獅山是開鑿在花崗岩裡的榴彈砲陣地，坑道內保留巨大的八吋砲與戰地展示。\n\n每天有固定場次的操砲表演，坑道裡很涼，走出來就是山后民俗文化村。",
+   "highlights": [
+    "八吋榴彈砲",
+    "操砲表演",
+    "花崗岩坑道"
+   ],
+   "access": "搭公車或台灣好行至山后民俗文化村",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jinsha Township",
+   "tagline": "Gun drills inside a tunnel",
+   "description": "This howitzer position is carved into granite, its tunnel still holding a massive eight-inch gun and wartime displays.\n\nGun-drill shows run at set times each day. The tunnel is cool, and Shanhou folk village is just outside.",
+   "highlights": [
+    "Eight-inch howitzer",
+    "Gun-drill shows",
+    "Granite tunnel"
+   ],
+   "access": "Bus or tourist shuttle to Shanhou",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "金沙鎮",
+   "tagline": "坑道で見る砲操演",
+   "description": "花崗岩を掘った榴弾砲陣地で、坑道には巨大な八インチ砲と当時の展示が残ります。\n\n毎日決まった時間に砲操演が行われます。坑道の中は涼しく、外に出ると山后民俗文化村です。",
+   "highlights": [
+    "八インチ榴弾砲",
+    "砲操演",
+    "花崗岩の坑道"
+   ],
+   "access": "バスで山后民俗文化村へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-jiangong-islet",
+  "prefCode": "21",
+  "municipalityName": "金城鎮",
+  "category": "海島秘境",
+  "wikiTitle": "建功嶼",
+  "wikidata": "Q19459215",
+  "commonsCategory": "Jiangong Island",
+  "commonsQuery": "Jiangong Islet",
+  "lat": 24.42722222,
+  "lon": 118.3,
+  "name": "建功嶼",
+  "nameEn": "Jiangong Islet",
+  "nameJa": "建功嶼",
+  "zh": {
+   "tagline": "退潮才走得到的小島",
+   "description": "建功嶼在浯江溪口，是一座潮汐小島，退潮時才露出石板路，可以從金城海邊走過去。\n\n島上有鄭成功雕像，兩側蚵田與夕陽是攝影重點。上島前一定要查潮汐時間。",
+   "highlights": [
+    "潮汐步道",
+    "鄭成功雕像",
+    "蚵田夕陽"
+   ],
+   "access": "金城車站轉乘公車或步行至海邊",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jincheng Township",
+   "tagline": "An islet you can reach only at low tide",
+   "description": "At the mouth of the Wujiang River, this tidal islet is reached on a stone causeway that appears only at low tide.\n\nA statue of Koxinga stands on top, with oyster beds and sunsets all around. Always check the tide table first.",
+   "highlights": [
+    "Tidal causeway",
+    "Koxinga statue",
+    "Oyster-bed sunsets"
+   ],
+   "access": "Bus or walk from Jincheng to the shore",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "金城鎮",
+   "tagline": "干潮時だけ渡れる小島",
+   "description": "浯江渓の河口にある潮汐の島で、干潮時だけ現れる石の道を歩いて渡れます。\n\n島には鄭成功の像が立ち、周囲の牡蠣畑と夕日が美しい場所です。必ず潮の時間を確認してください。",
+   "highlights": [
+    "潮汐の道",
+    "鄭成功像",
+    "牡蠣畑の夕日"
+   ],
+   "access": "金城からバスまたは徒歩で海岸へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-qionglin-village",
+  "prefCode": "21",
+  "municipalityName": "金湖鎮",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "Q72615711",
+  "commonsCategory": "Qionglin Village, Kinmen",
+  "commonsQuery": "Qionglin Village",
+  "lat": 24.4547,
+  "lon": 118.37384,
+  "name": "瓊林聚落",
+  "nameEn": "Qionglin Village",
+  "nameJa": "瓊林集落",
+  "zh": {
+   "tagline": "祠堂最多的村子與地下坑道",
+   "description": "瓊林是蔡氏聚落，歷代科舉人才輩出，村內祠堂密集，有「七座八祠」之稱。\n\n居民戰時挖的戰鬥坑道開放參觀，村口的風獅爺也是金門最有名的一尊之一。",
+   "highlights": [
+    "蔡氏宗祠群",
+    "地下戰鬥坑道",
+    "瓊林風獅爺"
+   ],
+   "access": "金城車站或山外車站搭公車至瓊林",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jinhu Township",
+   "tagline": "Ancestral halls and a village tunnel",
+   "description": "Home of the Tsai clan, which produced many imperial scholars, the village is known for \"seven buildings, eight shrines\".\n\nA wartime tunnel dug beneath the houses can be visited, and its wind lion god is among Kinmen's best known.",
+   "highlights": [
+    "Tsai ancestral halls",
+    "Combat tunnel",
+    "Wind lion god"
+   ],
+   "access": "Bus to Qionglin from Jincheng or Shanwai",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "金湖鎮",
+   "tagline": "祠堂の里と地下坑道",
+   "description": "多くの科挙合格者を出した蔡氏の集落で、祠堂が集まり「七座八祠」と呼ばれます。\n\n戦時に村人が掘った地下坑道を見学できます。入口の風獅爺は金門で特に有名な一体です。",
+   "highlights": [
+    "蔡氏の祠堂群",
+    "地下坑道",
+    "風獅爺"
+   ],
+   "access": "金城・山外からバスで瓊林へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kinmen-taiwu-mountain",
+  "prefCode": "21",
+  "municipalityName": "金湖鎮",
+  "category": "自然風景",
+  "wikiTitle": "太武山",
+  "wikidata": "Q10039262",
+  "commonsCategory": "Taiwu Mountain",
+  "commonsQuery": "Taiwu Mountain",
+  "lat": 24.45708333,
+  "lon": 118.40452778,
+  "name": "太武山",
+  "nameEn": "Taiwu Mountain",
+  "nameJa": "太武山",
+  "zh": {
+   "tagline": "金門最高峰與毋忘在莒",
+   "description": "太武山海拔253公尺，是金門最高峰，也是金門唯一的臺灣小百岳，山路以花崗岩巨石聞名。\n\n路上可看到「毋忘在莒」勒石與海印寺，步道平緩，約一到兩小時可來回。",
+   "highlights": [
+    "金門最高峰",
+    "毋忘在莒勒石",
+    "海印寺"
+   ],
+   "access": "山外車站轉乘公車或計程車至登山口",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Jinhu Township",
+   "tagline": "Kinmen's highest peak",
+   "description": "At 253 m this granite hill is Kinmen's highest point and its only entry among Taiwan's 100 minor peaks.\n\nThe easy paved route passes the famous \"Wu Wang Zai Ju\" rock inscription and Haiyin Temple, one to two hours return.",
+   "highlights": [
+    "Highest in Kinmen",
+    "Famous inscription",
+    "Haiyin Temple"
+   ],
+   "access": "Bus or taxi from Shanwai to the trailhead",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "金湖鎮",
+   "tagline": "金門の最高峰",
+   "description": "標高253メートルの花崗岩の山で、金門の最高峰、そして台湾の小百岳に選ばれた金門唯一の山です。\n\n「毋忘在莒」の石刻と海印寺を通るなだらかな道で、往復1〜2時間ほどです。",
+   "highlights": [
+    "金門の最高峰",
+    "毋忘在莒の石刻",
+    "海印寺"
+   ],
+   "access": "山外からバスまたはタクシーで登山口へ",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "matsu-iron-fort",
+  "prefCode": "22",
+  "municipalityName": "南竿鄉",
+  "category": "歷史文化",
+  "wikiTitle": "鐵堡",
+  "wikidata": "Q56660223",
+  "commonsCategory": "Iron Fort",
+  "commonsQuery": "Iron Fort",
+  "lat": 26.14152778,
+  "lon": 119.92075,
+  "name": "鐵堡",
+  "nameEn": "Iron Fort",
+  "nameJa": "鉄堡",
+  "zh": {
+   "tagline": "礁岩裡挖出的海上碉堡",
+   "description": "鐵堡是南竿仁愛村外礁岩上的軍事據點，整塊岩石被挖成坑道，裡面有射口、寢室與廚房。\n\n從射口望出去就是海，能感受當年駐軍的生活。地面潮濕，請穿好走的鞋。",
+   "highlights": [
+    "礁岩軍事據點",
+    "射口海景",
+    "戰地生活空間"
+   ],
+   "access": "南竿搭公車至仁愛或騎車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Nangan Township",
+   "tagline": "A fort dug into a sea rock",
+   "description": "This military post off Ren'ai village was tunnelled out of a single reef, with gun ports, bunks and a kitchen inside.\n\nThe ports frame the open sea and give a sense of life on garrison duty. Floors are damp, so wear good shoes.",
+   "highlights": [
+    "Reef fort",
+    "Sea through gun ports",
+    "Garrison quarters"
+   ],
+   "access": "Bus to Ren'ai or scooter on Nangan",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "南竿郷",
+   "tagline": "岩礁をくり抜いた要塞",
+   "description": "南竿・仁愛村の沖の岩礁に造られた軍事拠点で、岩の中に銃眼、寝室、台所が掘られています。\n\n銃眼からは海が見え、当時の守備隊の暮らしが伝わります。足元が湿っているので歩きやすい靴で。",
+   "highlights": [
+    "岩礁の拠点",
+    "銃眼の海",
+    "兵士の生活空間"
+   ],
+   "access": "南竿でバスまたはバイク、仁愛へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "matsu-magang-tianhou-temple",
+  "prefCode": "22",
+  "municipalityName": "南竿鄉",
+  "category": "歷史文化",
+  "wikiTitle": "馬祖境天后宮",
+  "wikidata": "Q15930269",
+  "commonsCategory": "Magang Tianhou Temple",
+  "commonsQuery": "Matsu Tianhou Temple and Giant Mazu Statue",
+  "lat": 26.158375,
+  "lon": 119.918268,
+  "name": "馬祖境天后宮與媽祖巨神像",
+  "nameEn": "Matsu Tianhou Temple and Giant Mazu Statue",
+  "nameJa": "馬祖境天后宮と巨大媽祖像",
+  "zh": {
+   "tagline": "「馬祖」地名的由來",
+   "description": "天后宮面向馬祖港，正殿內有相傳為媽祖墓穴的靈穴，馬祖列島的名稱也與這段傳說有關。\n\n後方山上的媽祖巨神像以花崗岩打造，連同基座高近29公尺，視野很好。",
+   "highlights": [
+    "媽祖靈穴",
+    "媽祖巨神像",
+    "馬祖港海景"
+   ],
+   "access": "南竿搭公車至馬祖村",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Nangan Township",
+   "tagline": "The temple behind the name Matsu",
+   "description": "Facing Matsu harbour, the temple holds a vault said to be Mazu's tomb, the legend behind the islands' name.\n\nOn the hill behind stands a granite Mazu statue about 29 m tall, with fine views.",
+   "highlights": [
+    "Mazu's vault",
+    "Giant statue",
+    "Harbour views"
+   ],
+   "access": "Bus to Matsu Village on Nangan",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "南竿郷",
+   "tagline": "「馬祖」の名の由来",
+   "description": "馬祖港に面し、本殿には媽祖の墓と伝わる霊穴があります。馬祖列島の名もこの伝説にちなみます。\n\n裏山には花崗岩の巨大な媽祖像が立ち、高さは約29メートル。眺めも抜群です。",
+   "highlights": [
+    "媽祖の霊穴",
+    "巨大媽祖像",
+    "馬祖港の眺め"
+   ],
+   "access": "南竿でバス、馬祖村へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "matsu-daqiu-island",
+  "prefCode": "22",
+  "municipalityName": "北竿鄉",
+  "category": "海島秘境",
+  "wikiTitle": "大坵島",
+  "wikidata": "Q49636255",
+  "commonsCategory": "Daqiu Island",
+  "commonsQuery": "Daqiu Island",
+  "lat": 26.24735,
+  "lon": 120.00126,
+  "name": "大坵島",
+  "nameEn": "Daqiu Island",
+  "nameJa": "大坵島",
+  "zh": {
+   "tagline": "梅花鹿自由走動的小島",
+   "description": "大坵島離北竿很近，島上沒有一般居民聚落，臺灣梅花鹿自在生活，走步道就能遇到。\n\n環島步道不長，可以順便看據點與海景。請和鹿保持距離，依規定餵食，船班看海況。",
+   "highlights": [
+    "臺灣梅花鹿",
+    "環島步道",
+    "藍眼淚季節海景"
+   ],
+   "access": "北竿橋仔漁港搭船約10分鐘",
+   "bestSeason": "4月至10月",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Beigan Township",
+   "tagline": "An islet where deer roam",
+   "description": "Just off Beigan, this islet has no regular village; Formosan sika deer wander freely along its trails.\n\nThe loop walk is short, with old posts and sea views. Keep your distance from the deer. Boats depend on the weather.",
+   "highlights": [
+    "Formosan sika deer",
+    "Island loop trail",
+    "Sea views"
+   ],
+   "access": "About 10 minutes by boat from Qiaozai, Beigan",
+   "bestSeason": "April to October",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "北竿郷",
+   "tagline": "鹿が歩く小島",
+   "description": "北竿のすぐ沖にある、集落のない島で、台湾の梅花鹿が自由に暮らし、散策路で出会えます。\n\n島を巡る道は短く、旧軍の拠点や海の眺めも楽しめます。鹿とは距離を保ちましょう。船は海の状況によります。",
+   "highlights": [
+    "台湾の梅花鹿",
+    "島の散策路",
+    "海の眺め"
+   ],
+   "access": "北竿・橋仔漁港から船で約10分",
+   "bestSeason": "4月〜10月",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "matsu-jinsha-village",
+  "prefCode": "22",
+  "municipalityName": "南竿鄉",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "",
+  "commonsQuery": "Jinsha Village",
+  "lat": 26.1458,
+  "lon": 119.91332,
+  "name": "津沙聚落",
+  "nameEn": "Jinsha Village",
+  "nameJa": "津沙集落",
+  "zh": {
+   "tagline": "沙灘旁的閩東石屋",
+   "description": "津沙是南竿保存完整的閩東式聚落，石頭屋沿著灣澳排列，屋瓦上壓著防風的石塊。\n\n村前有沙灘，傍晚可看夕陽，春夏夜裡也有人來等藍眼淚，還能吃到紅糟口味小吃。",
+   "highlights": [
+    "閩東石屋聚落",
+    "沙灘夕陽",
+    "紅糟小吃"
+   ],
+   "access": "南竿搭公車至津沙",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Nangan Township",
+   "tagline": "Stone houses beside a beach",
+   "description": "One of Nangan's best-preserved Eastern Fujian villages, its stone houses follow the bay, with rocks weighing down the roof tiles.\n\nThe beach in front is good for sunset, and in spring and early summer people wait for the glowing \"blue tears\". Try the red-yeast snacks.",
+   "highlights": [
+    "Stone village",
+    "Beach sunset",
+    "Red-yeast snacks"
+   ],
+   "access": "Bus to Jinsha on Nangan",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "南竿郷",
+   "tagline": "浜辺に並ぶ閩東の石造り家屋",
+   "description": "南竿によく残る閩東式の集落で、石の家が入り江に沿って並び、屋根瓦には風よけの石が載っています。\n\n前の浜は夕日の名所で、春から初夏の夜は「青い涙」を待つ人も訪れます。紅麹を使った軽食もどうぞ。",
+   "highlights": [
+    "石造りの集落",
+    "浜の夕日",
+    "紅麹の軽食"
+   ],
+   "access": "南竿でバス、津沙へ",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "matsu-tunnel-88",
+  "prefCode": "22",
+  "municipalityName": "南竿鄉",
+  "category": "美食街區",
+  "wikiTitle": "八八坑道",
+  "wikidata": "Q30624183",
+  "commonsCategory": "Tunnel 88",
+  "commonsQuery": "Tunnel 88",
+  "lat": 26.16030556,
+  "lon": 119.95325,
+  "name": "八八坑道",
+  "nameEn": "Tunnel 88",
+  "nameJa": "八八坑道",
+  "zh": {
+   "tagline": "藏著高粱酒的戰車坑道",
+   "description": "原本是戰備用的戰車坑道，後來交給馬祖酒廠存放老酒與高粱酒，因完工時逢蔣中正88歲而得名。\n\n坑道終年涼爽，一走進去就是濃濃酒香，出口可以試飲、選購。喝了酒請不要騎車。",
+   "highlights": [
+    "坑道酒窖",
+    "高粱酒與老酒",
+    "終年涼爽"
+   ],
+   "access": "南竿搭公車至馬祖酒廠",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Nangan Township",
+   "tagline": "A tank tunnel full of sorghum liquor",
+   "description": "Dug for tanks and named for Chiang Kai-shek's 88th birthday, the tunnel now stores the Matsu Distillery's aged rice wine and sorghum liquor.\n\nCool all year, it is thick with the scent of spirits. Taste and buy at the distillery, and don't ride afterwards.",
+   "highlights": [
+    "Tunnel cellar",
+    "Sorghum and aged wine",
+    "Cool all year"
+   ],
+   "access": "Bus to Matsu Distillery on Nangan",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "南竿郷",
+   "tagline": "高粱酒が眠る戦車坑道",
+   "description": "戦車用に掘られ、蔣介石の88歳にちなんで名付けられた坑道で、今は馬祖酒廠が老酒と高粱酒を貯蔵しています。\n\n一年中涼しく、入るとお酒の香りに包まれます。試飲や購入もできます。飲んだら運転はやめましょう。",
+   "highlights": [
+    "坑道の酒蔵",
+    "高粱酒と老酒",
+    "一年中涼しい"
+   ],
+   "access": "南竿でバス、馬祖酒廠へ",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "kaohsiung-eye-of-gangshan",
+  "prefCode": "16",
+  "municipalityName": "岡山區",
+  "category": "城市地標",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Siaogangshan Skywalk Park",
+  "commonsQuery": "Eye of Gangshan",
+  "lat": 22.81254,
+  "lon": 120.33442,
+  "name": "崗山之眼",
+  "nameEn": "Eye of Gangshan",
+  "nameJa": "崗山之眼",
+  "zh": {
+   "tagline": "小崗山上的提琴造型天空步道",
+   "description": "位在小崗山上，斜張步道外型像小提琴，走到最前端可以俯瞰高雄平原與阿公店水庫。\n\n園區目前因整修暫停開放，預計2027年農曆春節前重新開放，出發前請先確認官方公告。",
+   "highlights": [
+    "提琴造型天空步道",
+    "阿公店水庫景觀",
+    "整修後重新開放"
+   ],
+   "access": "高雄捷運岡山站轉乘公車或開車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Gangshan District",
+   "tagline": "A violin-shaped skywalk on Xiaogangshan",
+   "description": "On Xiaogangshan hill, this cable-stayed walkway is shaped like a violin and looks over the Kaohsiung plain and Agongdian Reservoir.\n\nIt is currently closed for renovation and is expected to reopen before Lunar New Year 2027. Check the official notice before going.",
+   "highlights": [
+    "Violin-shaped skywalk",
+    "Reservoir views",
+    "Reopening after renovation"
+   ],
+   "access": "Bus or car from the Gangshan area",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "岡山区",
+   "tagline": "小崗山のバイオリン形の空中歩道",
+   "description": "小崗山にある斜張式の空中歩道で、バイオリンのような形をしています。先端からは高雄平野と阿公店ダムを見渡せます。\n\n現在は改修のため休園中で、2027年の旧正月前に再開する見込みです。お出かけ前に公式案内をご確認ください。",
+   "highlights": [
+    "バイオリン形の歩道",
+    "阿公店ダムの眺め",
+    "改修後に再開"
+   ],
+   "access": "岡山からバスまたは車",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ }
+]

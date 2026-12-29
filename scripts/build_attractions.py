@@ -131,7 +131,7 @@ def load():
                 if "\n\n" not in (a[lang].get("description") or ""):
                     err(aid, f"{lang}.description is not two paragraphs")
             zh = a["name"] + a["municipalityName"] + json.dumps(a["zh"], ensure_ascii=False)
-            bad = sorted(set(zh) & SIMPLIFIED)
+            bad = sorted(set(zh.replace("藍晒圖", "")) & SIMPLIFIED)
             if bad:
                 err(aid, f"simplified-looking characters: {''.join(bad)}")
             kana = re.findall(r"[ぁ-ゖァ-ヺ]+", zh)

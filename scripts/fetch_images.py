@@ -44,6 +44,10 @@ BAD_TITLE = re.compile(
 
 FOOD = re.compile(r"noodle|soup|\bfood|dish|meal|cuisine|snack|\bcat\b|\bdog\b|\bbus\b|insect|麵|小吃|料理|公車|客運|車站出口|cosplay|hanfu|model|wedding|外拍|婚紗|人像|寫真|exhibition|特展", re.I)
 
+GENERIC = {"File:" + t + ".jpg" for t in (
+    "Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas", "Huka Falls", "Taipei 101 from afar", "Wapiti from Wagon Trails",
+    "MercadodeSanJuandeDios", "World Game 2009 Stadium completed", "Double lions gold")} | {"File:Breeze Center.JPG"}
+
 lock = threading.Lock()
 pause_until, next_call = {}, {}  # per host
 GAP = {"upload.wikimedia.org": 0.12}  # seconds between requests; API hosts use 0.7
@@ -98,6 +102,12 @@ def search(q, n=50):
     d = api(COMMONS, action="query", generator="search", gsrnamespace=6, gsrsearch=f"{q} filemime:image/jpeg",
             gsrlimit=n, **II)
     return sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 999))
+
+
+def members(cat):
+    """Files directly in a Commons category; works while the search service is overloaded."""
+    d = api(COMMONS, action="query", generator="categorymembers", gcmtype="file", gcmtitle=f"Category:{cat}", gcmlimit=50, **II)
+    return d.get("query", {}).get("pages", [])
 
 
 def plain(s):
@@ -256,7 +266,8 @@ def article_images(links):
                     for aid in {x for n in names for x in by_t.get(n, [])}:
                         out.setdefault(aid, []).extend(fs)
                 cont = d.get("continue")
-    return {k: list(dict.fromkeys(v))[:40] for k, v in out.items()}
+    # Navigation and portal boxes put the same picture (Everest, Huka Falls, a mall in Taipei) into unrelated articles.
+    return {k: [t for t in dict.fromkeys(v) if t not in GENERIC][:40] for k, v in out.items()}
 
 
 lead_info = {}
@@ -267,7 +278,7 @@ def sources(a, lead, cats, arts, api_ok):
     aid = a["id"]
     if pins.get(aid):
         order = [t.replace("_", " ") for t in pins[aid]]
-        yield sorted(filter(None, map(candidate, file_infos(order))), key=lambda c: order.index(c["title"]) if c["title"] in order else 99)
+        yield sorted(filter(None, (candidate(p, 0.5) for p in file_infos(order))), key=lambda c: order.index(c["title"]) if c["title"] in order else 99)
     if lead.get(aid):
         yield ranked([lead_info[t] for t in dict.fromkeys(lead[aid]) if t in lead_info], 0.95)
     names = list(dict.fromkeys(c.replace("_", " ").removeprefix("Category:") for c in (a.get("commonsCategory"), cats.get(aid)) if c))
@@ -278,12 +289,16 @@ def sources(a, lead, cats, arts, api_ok):
     if not api_ok:
         return
     for c in names:
+        yield ranked(members(c), words=words)
+    for c in names:
         yield ranked(search(f'incategory:"{c}" {c}') or search(f'incategory:"{c}"'), words=words)
     for c in names:
         yield ranked(search(f'deepcat:"{c}"'), words=words)
-    if a.get("commonsQuery"):
-        yield ranked(search(a["commonsQuery"], 20))
-    yield ranked(search(f'"{re.split("[・（(與]", a["name"])[0]}"', 20))
+    # Free-text search returns famous places elsewhere, so the file name must name this place.
+    core = re.split("[・（(與 ]", a["name"])[0]
+    near = [w.lower() for w in (*words, core, core.replace("臺", "台")) if len(w) > 1]
+    for q in filter(None, (a.get("commonsQuery"), f'"{core}"')):
+        yield ranked([p for p in search(q, 20) if any(w in p["title"].replace("_", " ").lower() for w in near)])
 
 
 def fetch_one(a, lead, cats, arts, limit, api_ok=True):

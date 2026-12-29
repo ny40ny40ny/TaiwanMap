@@ -1,0 +1,1751 @@
+[
+ {
+  "id": "taipei-ximending",
+  "prefCode": "01",
+  "municipalityName": "萬華區",
+  "category": "美食街區",
+  "wikiTitle": "西門町",
+  "wikidata": "Q63227",
+  "commonsCategory": "Ximending",
+  "commonsQuery": "Ximending",
+  "lat": 25.042643,
+  "lon": 121.507539,
+  "name": "西門町",
+  "nameEn": "Ximending",
+  "nameJa": "西門町",
+  "zh": {
+   "tagline": "臺北年輕人的電影街與徒步區",
+   "description": "名字來自已拆除的臺北府城西門，日治時期就是熱鬧的娛樂區。1990年代末改造成臺北市第一個大型行人徒步區後，人潮重新回流。\n\n電影院、潮流小店、小吃和街頭表演擠在一起，傍晚到夜裡最有氣氛。",
+   "highlights": [
+    "臺北市第一個大型徒步區",
+    "電影院與潮流小店",
+    "街頭表演"
+   ],
+   "access": "捷運西門站6號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Wanhua District",
+   "tagline": "Taipei's street-fashion and cinema quarter",
+   "description": "The name comes from the demolished west gate of the old walled city, and the area was already an entertainment quarter in the Japanese era. It revived in the late 1990s as Taipei's first large pedestrian zone.\n\nCinemas, fashion shops, snacks and street performers fill the blocks, liveliest from dusk into the night.",
+   "highlights": [
+    "Taipei's first big pedestrian zone",
+    "Cinemas and fashion shops",
+    "Street performances"
+   ],
+   "access": "MRT Ximen Station, Exit 6",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "万華区",
+   "tagline": "若者が集まる台北の歩行者天国",
+   "description": "地名は取り壊された台北府城の西門に由来し、日本統治時代から娯楽の街でした。1990年代末に台北市初の大規模な歩行者天国となり、にぎわいを取り戻しました。\n\n映画館、流行の店、軽食、大道芸が集まり、夕方から夜が一番の見どころです。",
+   "highlights": [
+    "台北初の大規模歩行者天国",
+    "映画館と流行の店",
+    "大道芸"
+   ],
+   "access": "MRT西門駅6番出口",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "taipei-shilin-night-market",
+  "prefCode": "01",
+  "municipalityName": "士林區",
+  "category": "美食街區",
+  "wikiTitle": "士林夜市",
+  "wikidata": "Q697118",
+  "commonsCategory": "Shilin Night Market",
+  "commonsQuery": "Shilin Night Market",
+  "lat": 25.08522222,
+  "lon": 121.52472222,
+  "name": "士林夜市",
+  "nameEn": "Shilin Night Market",
+  "nameJa": "士林夜市",
+  "zh": {
+   "tagline": "名氣最大的臺北夜市",
+   "description": "以市定古蹟士林公有市場為中心，向文林路、基河路一帶延伸，是臺北規模最大的夜市。\n\n從小吃攤起家，如今連周邊巷弄都是服飾、遊戲與餐飲店，第一次來臺北的旅客幾乎都會排進行程。",
+   "highlights": [
+    "臺北最大夜市",
+    "古蹟士林市場",
+    "小吃與逛街一次滿足"
+   ],
+   "access": "捷運劍潭站1號出口步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Shilin District",
+   "tagline": "Taipei's most famous night market",
+   "description": "Centred on the historic Shilin public market and spreading between Wenlin and Jihe roads, this is the largest night market in Taipei.\n\nIt grew from food stalls, and the lanes around it are now packed with clothing, games and restaurants. Most first-time visitors put it on the list.",
+   "highlights": [
+    "Largest night market in Taipei",
+    "Historic Shilin Market",
+    "Snacks and shopping together"
+   ],
+   "access": "Short walk from MRT Jiantan Station, Exit 1",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "士林区",
+   "tagline": "台北で最も有名な夜市",
+   "description": "市の古跡に指定された士林公有市場を中心に、文林路と基河路の間に広がる台北最大の夜市です。\n\n屋台から始まり、今では周辺の路地まで衣料品店やゲーム、飲食店が並びます。初めての台北なら外せない場所です。",
+   "highlights": [
+    "台北最大の夜市",
+    "歴史ある士林市場",
+    "食べ歩きと買い物"
+   ],
+   "access": "MRT剣潭駅1番出口から徒歩すぐ",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "taipei-elephant-mountain",
+  "prefCode": "01",
+  "municipalityName": "信義區",
+  "category": "自然風景",
+  "wikiTitle": "象山 (臺北市)",
+  "wikidata": "Q15919621",
+  "commonsCategory": "Mount Elephant (Taipei)",
+  "commonsQuery": "Elephant Mountain (Xiangshan)",
+  "lat": 25.02694444,
+  "lon": 121.57638889,
+  "name": "象山",
+  "nameEn": "Elephant Mountain (Xiangshan)",
+  "nameJa": "象山",
+  "zh": {
+   "tagline": "看台北101最經典的角度",
+   "description": "象山因山形像大象而得名，與獅山、虎山、豹山合稱四獸山，山頂海拔184公尺。\n\n離市區很近，走一段石階就能俯瞰信義區與台北101，黃昏和夜景時段常有人架腳架等待。",
+   "highlights": [
+    "台北101全景",
+    "四獸山之一",
+    "夕陽與夜景"
+   ],
+   "access": "捷運象山站2號出口，步行至登山口",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Xinyi District",
+   "tagline": "The classic view of Taipei 101",
+   "description": "Named for its elephant-like outline, this 184 m hill is one of the Four Beasts together with Lion, Tiger and Leopard mountains.\n\nA stretch of stone steps from the city leads to views over Xinyi and Taipei 101. Photographers line up for sunset and the night view.",
+   "highlights": [
+    "Full view of Taipei 101",
+    "One of the Four Beasts",
+    "Sunset and night views"
+   ],
+   "access": "Walk to the trailhead from MRT Xiangshan Station, Exit 2",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "信義区",
+   "tagline": "台北101を望む定番の展望地",
+   "description": "形が象に似ることから名付けられた標高184メートルの山で、獅山・虎山・豹山とともに四獣山と呼ばれます。\n\n市街地のすぐそばにあり、石段を登ると信義区と台北101を見下ろせます。夕暮れと夜景の時間は撮影者でにぎわいます。",
+   "highlights": [
+    "台北101の眺望",
+    "四獣山の一つ",
+    "夕景と夜景"
+   ],
+   "access": "MRT象山駅2番出口から登山口まで徒歩",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "taipei-xinyi-shopping-district",
+  "prefCode": "01",
+  "municipalityName": "信義區",
+  "category": "城市地標",
+  "wikiTitle": "信義計畫區",
+  "wikidata": "Q10888037",
+  "commonsCategory": "",
+  "commonsQuery": "Xinyi Shopping District",
+  "lat": 25.03611111,
+  "lon": 121.57083333,
+  "name": "信義商圈",
+  "nameEn": "Xinyi Shopping District",
+  "nameJa": "信義商圏",
+  "zh": {
+   "tagline": "百貨公司最密集的現代臺北",
+   "description": "信義計畫區自1980年代開始開發，如今市政府、世貿中心、台北101與眾多百貨、旅館都在這裡。\n\n百貨之間有空橋相連，逛街、看電影、吃飯都方便；歲末的燈飾與跨年活動也集中在這一帶。",
+   "highlights": [
+    "百貨公司聚集",
+    "空橋串聯",
+    "跨年與耶誕燈飾"
+   ],
+   "access": "捷運市政府站或台北101／世貿站",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Xinyi District",
+   "tagline": "Modern Taipei, wall to wall with department stores",
+   "description": "Developed from the 1980s, the Xinyi district now holds City Hall, the World Trade Center, Taipei 101 and a cluster of department stores and hotels.\n\nSkybridges link the stores, so shopping, films and dinner are all within a stroll. Year-end lights and New Year events gather here too.",
+   "highlights": [
+    "Cluster of department stores",
+    "Linked by skybridges",
+    "Year-end lights and countdown"
+   ],
+   "access": "MRT Taipei City Hall or Taipei 101/World Trade Center Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "信義区",
+   "tagline": "百貨店が集まる現代の台北",
+   "description": "1980年代から開発が進み、市政府、世界貿易センター、台北101、多くの百貨店やホテルが集まる地区です。\n\n百貨店どうしは空中歩道で結ばれ、買い物、映画、食事を歩いて楽しめます。年末のイルミネーションや年越しイベントもこの一帯です。",
+   "highlights": [
+    "百貨店の集積",
+    "空中歩道",
+    "年末のイルミネーション"
+   ],
+   "access": "MRT市政府駅または台北101/世貿駅",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "taipei-huashan-1914",
+  "prefCode": "01",
+  "municipalityName": "中正區",
+  "category": "歷史文化",
+  "wikiTitle": "華山1914文化創意產業園區",
+  "wikidata": "Q14594864",
+  "commonsCategory": "Huashan 1914 Creative Park",
+  "commonsQuery": "Huashan 1914 Creative Park",
+  "lat": 25.04444444,
+  "lon": 121.52944444,
+  "name": "華山1914文化創意產業園區",
+  "nameEn": "Huashan 1914 Creative Park",
+  "nameJa": "華山1914文化創意産業園区",
+  "zh": {
+   "tagline": "老酒廠裡的展覽與市集",
+   "description": "前身是臺北酒廠，閒置多年後自1999年起開放給藝文界使用，廠房如今是市定古蹟。\n\n紅磚建築間有展覽、表演、電影院、餐廳與小店，週末草地上常見野餐和街頭藝人。",
+   "highlights": [
+    "百年酒廠建築",
+    "展覽與表演",
+    "餐廳與選物店"
+   ],
+   "access": "捷運忠孝新生站1號出口步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongzheng District",
+   "tagline": "Exhibitions and markets in an old winery",
+   "description": "This former Taipei winery stood idle for years before opening to the arts in 1999, and its buildings are now a city monument.\n\nExhibitions, shows, a cinema, restaurants and small shops fill the brick halls, with picnics and buskers on the lawns at weekends.",
+   "highlights": [
+    "Historic winery buildings",
+    "Exhibitions and shows",
+    "Restaurants and design shops"
+   ],
+   "access": "Short walk from MRT Zhongxiao Xinsheng Station, Exit 1",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中正区",
+   "tagline": "古い酒工場で楽しむ展覧会とマーケット",
+   "description": "前身は台北酒工場です。長く使われなかった建物が1999年から芸術活動に開放され、現在は市の古跡に指定されています。\n\n赤れんがの建物に展覧会、公演、映画館、飲食店や小さな店が入り、週末の芝生はピクニックや大道芸でにぎわいます。",
+   "highlights": [
+    "歴史ある酒工場",
+    "展覧会と公演",
+    "飲食店と雑貨店"
+   ],
+   "access": "MRT忠孝新生駅1番出口から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taipei-songshan-creative-park",
+  "prefCode": "01",
+  "municipalityName": "信義區",
+  "category": "歷史文化",
+  "wikiTitle": "松山文創園區",
+  "wikidata": "Q11104372",
+  "commonsCategory": "Songshan Cultural and Creative Park",
+  "commonsQuery": "Songshan Cultural and Creative Park",
+  "lat": 25.04361111,
+  "lon": 121.5625,
+  "name": "松山文創園區",
+  "nameEn": "Songshan Cultural and Creative Park",
+  "nameJa": "松山文創園区",
+  "zh": {
+   "tagline": "菸廠變身的設計聚落",
+   "description": "1939年啟用的松山菸廠於1998年停產，後來列為市定古蹟，2010年轉型為文創園區，大家習慣叫它「松菸」。\n\n長廊、鍋爐房與巴洛克花園保留原貌，倉庫裡輪番舉辦設計展與市集，旁邊就是臺北大巨蛋。",
+   "highlights": [
+    "1939年菸廠古蹟",
+    "設計展覽",
+    "巴洛克花園"
+   ],
+   "access": "捷運國父紀念館站5號出口步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xinyi District",
+   "tagline": "A design hub in a former tobacco factory",
+   "description": "The Songshan Tobacco Factory opened in 1939 and closed in 1998. Listed as a city monument, it became a creative park in 2010 and is known locally as \"Songyan\".\n\nThe corridors, boiler room and baroque garden survive, and the warehouses host design shows and markets. Taipei Dome is next door.",
+   "highlights": [
+    "1939 tobacco factory",
+    "Design exhibitions",
+    "Baroque garden"
+   ],
+   "access": "Walk from MRT Sun Yat-Sen Memorial Hall Station, Exit 5",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "信義区",
+   "tagline": "たばこ工場から生まれたデザインの拠点",
+   "description": "1939年に稼働した松山たばこ工場は1998年に生産を終え、市の古跡となり、2010年に文化創意園区として生まれ変わりました。\n\n長い廊下やボイラー室、バロック庭園が残り、倉庫ではデザイン展やマーケットが開かれます。隣は台北ドームです。",
+   "highlights": [
+    "1939年のたばこ工場",
+    "デザイン展",
+    "バロック庭園"
+   ],
+   "access": "MRT国父紀念館駅5番出口から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taipei-ningxia-night-market",
+  "prefCode": "01",
+  "municipalityName": "大同區",
+  "category": "美食街區",
+  "wikiTitle": "寧夏夜市",
+  "wikidata": "Q16926585",
+  "commonsCategory": "Ningxia Road Night Market",
+  "commonsQuery": "Ningxia Night Market",
+  "lat": 25.0553758,
+  "lon": 121.5150976,
+  "name": "寧夏夜市",
+  "nameEn": "Ningxia Night Market",
+  "nameJa": "寧夏夜市",
+  "zh": {
+   "tagline": "專心吃小吃的老臺北夜市",
+   "description": "寧夏夜市位在大同區寧夏路，2015年臺北市的夜市票選中拿下「最美味」與「最好逛」等獎項。\n\n範圍不大，兩排攤位幾乎都是吃的，蚵仔煎、滷肉飯、芋丸等臺灣味一條街就能嘗遍。",
+   "highlights": [
+    "幾乎全是小吃攤",
+    "交通方便",
+    "老臺北味道"
+   ],
+   "access": "捷運雙連站或中山站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Datong District",
+   "tagline": "An old-Taipei market that is all about food",
+   "description": "Set along Ningxia Road in Datong District, this market won \"most delicious\" and \"best to stroll\" in Taipei's 2015 night market vote.\n\nIt is compact and almost entirely food, so one street covers oyster omelettes, braised pork rice, taro balls and more.",
+   "highlights": [
+    "Nearly all food stalls",
+    "Easy to reach",
+    "Old Taipei flavours"
+   ],
+   "access": "Walk from MRT Shuanglian or Zhongshan Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "大同区",
+   "tagline": "食べ歩きに集中できる台北の夜市",
+   "description": "大同区の寧夏路にある夜市で、2015年に台北市が行った投票では「最もおいしい夜市」などに選ばれました。\n\n規模は大きくありませんが、並ぶのはほとんど食べ物の屋台です。牡蠣オムレツや魯肉飯、タロイモ団子を一本の通りで味わえます。",
+   "highlights": [
+    "ほとんどが食べ物の屋台",
+    "便利な立地",
+    "昔ながらの味"
+   ],
+   "access": "MRT双連駅または中山駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "taipei-yongkang-street",
+  "prefCode": "01",
+  "municipalityName": "大安區",
+  "category": "美食街區",
+  "wikiTitle": "永康街",
+  "wikidata": "Q11132022",
+  "commonsCategory": "Yongkang Street",
+  "commonsQuery": "Yongkang Street",
+  "lat": 25.03246,
+  "lon": 121.52973,
+  "name": "永康街商圈",
+  "nameEn": "Yongkang Street",
+  "nameJa": "永康街",
+  "zh": {
+   "tagline": "小籠包、牛肉麵與芒果冰的街區",
+   "description": "永康街在大安區東門站旁，街道不寬，卻集中了許多知名餐館、茶館與甜品店。\n\n吃飽後可以往青田街、麗水街散步，巷子裡還有日式老屋、書店與選物小店。",
+   "highlights": [
+    "知名餐館聚集",
+    "茶館與甜品",
+    "巷弄散步"
+   ],
+   "access": "捷運東門站5號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Da'an District",
+   "tagline": "Soup dumplings, beef noodles and mango ice",
+   "description": "Beside Dongmen Station in Da'an, this modest street packs in well-known restaurants, teahouses and dessert shops.\n\nAfter a meal, wander towards Qingtian and Lishui streets, where the lanes hide Japanese-era houses, bookshops and small design stores.",
+   "highlights": [
+    "Famous restaurants",
+    "Teahouses and desserts",
+    "Lane strolling"
+   ],
+   "access": "MRT Dongmen Station, Exit 5",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "大安区",
+   "tagline": "小籠包と牛肉麺、マンゴーかき氷の街",
+   "description": "大安区の東門駅そばにある通りで、広くはありませんが、有名な料理店や茶館、甘味の店が集まっています。\n\n食後は青田街や麗水街へ。路地には日本家屋や書店、雑貨店が点在しています。",
+   "highlights": [
+    "有名店が集まる",
+    "茶館と甘味",
+    "路地散歩"
+   ],
+   "access": "MRT東門駅5番出口",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "taipei-yangmingshan",
+  "prefCode": "01",
+  "municipalityName": "北投區",
+  "category": "自然風景",
+  "wikiTitle": "陽明山國家公園",
+  "wikidata": "Q709029",
+  "commonsCategory": "Yangmingshan National Park",
+  "commonsQuery": "Yangmingshan National Park",
+  "lat": 25.1775,
+  "lon": 121.5475,
+  "name": "陽明山國家公園",
+  "nameEn": "Yangmingshan National Park",
+  "nameJa": "陽明山国家公園",
+  "zh": {
+   "tagline": "離市區最近的火山國家公園",
+   "description": "陽明山屬於大屯火山群，1985年設立國家公園，範圍橫跨臺北市北投、士林與新北市數區。\n\n小油坑的噴氣孔、七星山步道、冷水坑與竹子湖各有風景，春天賞櫻和海芋，秋天看芒草。",
+   "highlights": [
+    "小油坑火山噴氣",
+    "七星山步道",
+    "春季花季"
+   ],
+   "access": "臺北車站或捷運劍潭站搭公車上山",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Beitou District",
+   "tagline": "A volcanic national park at the city's edge",
+   "description": "Part of the Tatun volcano group, the park was established in 1985 and spans Beitou and Shilin in Taipei plus several New Taipei districts.\n\nHighlights include the fumaroles at Xiaoyoukeng, the Qixing trail, Lengshuikeng and Zhuzihu, with cherry blossom and calla lilies in spring and silvergrass in autumn.",
+   "highlights": [
+    "Xiaoyoukeng fumaroles",
+    "Qixing Mountain trail",
+    "Spring blossom season"
+   ],
+   "access": "Bus from Taipei Main Station or MRT Jiantan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "北投区",
+   "tagline": "都心に最も近い火山の国立公園",
+   "description": "大屯火山群に属し、1985年に国家公園となりました。台北市の北投区・士林区と新北市の数区にまたがります。\n\n小油坑の噴気孔、七星山の登山道、冷水坑、竹子湖など見どころが多く、春は桜とカラー、秋はススキが美しい季節です。",
+   "highlights": [
+    "小油坑の噴気",
+    "七星山の登山道",
+    "春の花"
+   ],
+   "access": "台北駅またはMRT剣潭駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taipei-dome",
+  "prefCode": "01",
+  "municipalityName": "信義區",
+  "category": "城市地標",
+  "wikiTitle": "臺北大巨蛋",
+  "wikidata": "Q858333",
+  "commonsCategory": "Taipei Dome",
+  "commonsQuery": "Taipei Dome",
+  "lat": 25.042327,
+  "lon": 121.5601,
+  "name": "臺北大巨蛋",
+  "nameEn": "Taipei Dome",
+  "nameJa": "台北ドーム",
+  "zh": {
+   "tagline": "臺灣唯一的巨蛋棒球場",
+   "description": "臺北大巨蛋是臺灣唯一的巨蛋級多功能室內場館，構想始於1991年，幾經停工後在2023年12月啟用。\n\n職棒與國際賽、大型演唱會都在這裡登場，周邊還有商場，並與松山文創園區相鄰。",
+   "highlights": [
+    "臺灣唯一巨蛋",
+    "職棒與國際賽",
+    "大型演唱會"
+   ],
+   "access": "捷運國父紀念館站5號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xinyi District",
+   "tagline": "Taiwan's only domed ballpark",
+   "description": "Taiwan's only domed multi-purpose stadium was first proposed in 1991 and, after long delays, opened in December 2023.\n\nProfessional and international baseball and major concerts are held here, with shops alongside and Songshan Cultural and Creative Park next door.",
+   "highlights": [
+    "Taiwan's only dome",
+    "Pro and international baseball",
+    "Major concerts"
+   ],
+   "access": "MRT Sun Yat-Sen Memorial Hall Station, Exit 5",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "信義区",
+   "tagline": "台湾唯一のドーム球場",
+   "description": "台湾唯一のドーム型多目的施設です。構想は1991年に始まり、工事の中断を経て2023年12月に開業しました。\n\nプロ野球や国際試合、大型コンサートが開かれ、周辺には商業施設があり、松山文創園区とも隣り合っています。",
+   "highlights": [
+    "台湾唯一のドーム",
+    "プロ野球と国際試合",
+    "大型コンサート"
+   ],
+   "access": "MRT国父紀念館駅5番出口",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taipei-guanghua-digital-plaza",
+  "prefCode": "01",
+  "municipalityName": "中正區",
+  "category": "城市地標",
+  "wikiTitle": "光華商場",
+  "wikidata": "Q697187",
+  "commonsCategory": "Guang Hua Digital Plaza",
+  "commonsQuery": "Guang Hua Digital Plaza",
+  "lat": 25.04526667,
+  "lon": 121.53219722,
+  "name": "光華商場",
+  "nameEn": "Guang Hua Digital Plaza",
+  "nameJa": "光華商場",
+  "zh": {
+   "tagline": "臺北的3C與模型天堂",
+   "description": "光華商場原本在光華陸橋下，後來與西寧電子商場的攤商一起遷入市民大道旁的現址。\n\n電腦零件、相機、手機配件到公仔模型都找得到，周邊街道也開滿3C店，是臺北的電子街。",
+   "highlights": [
+    "電腦零組件",
+    "相機與手機配件",
+    "周邊電子街"
+   ],
+   "access": "捷運忠孝新生站4號出口步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongzheng District",
+   "tagline": "Taipei's home of electronics and gadgets",
+   "description": "The market began under the old Guanghua overpass and later moved, with traders from the Xining electronics market, to its present building by Civic Boulevard.\n\nIt sells everything from computer parts and cameras to phone accessories and figures, and electronics shops fill the surrounding streets.",
+   "highlights": [
+    "Computer parts",
+    "Camera and phone gear",
+    "Surrounding electronics street"
+   ],
+   "access": "Walk from MRT Zhongxiao Xinsheng Station, Exit 4",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中正区",
+   "tagline": "台北の電気街",
+   "description": "もとは光華陸橋の下にあった市場で、西寧電子商場の店とともに市民大道沿いの現在の建物へ移りました。\n\nパソコン部品やカメラ、携帯アクセサリー、フィギュアまでそろい、周辺の通りにも電器店が並びます。",
+   "highlights": [
+    "パソコン部品",
+    "カメラと携帯用品",
+    "周辺の電気街"
+   ],
+   "access": "MRT忠孝新生駅4番出口から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taipei-miramar",
+  "prefCode": "01",
+  "municipalityName": "中山區",
+  "category": "城市地標",
+  "wikiTitle": "美麗華百樂園",
+  "wikidata": "Q699573",
+  "commonsCategory": "Miramar Entertainment Park",
+  "commonsQuery": "Miramar Entertainment Park",
+  "lat": 25.0828198,
+  "lon": 121.5575409,
+  "name": "美麗華百樂園",
+  "nameEn": "Miramar Entertainment Park",
+  "nameJa": "美麗華百楽園",
+  "zh": {
+   "tagline": "屋頂有摩天輪的大直商場",
+   "description": "美麗華百樂園在2004年11月開業，位於基隆河截彎取直後的大直新生地，樓頂的摩天輪是北臺北的明顯地標。\n\n商場有百貨、影城與餐廳，傍晚搭摩天輪可看基隆河與市區燈火。",
+   "highlights": [
+    "屋頂摩天輪",
+    "影城與百貨",
+    "基隆河夜景"
+   ],
+   "access": "捷運劍南路站3號出口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongshan District",
+   "tagline": "The mall with a Ferris wheel on its roof",
+   "description": "Miramar opened in November 2004 on land created when the Keelung River was straightened, and its rooftop Ferris wheel is a north Taipei landmark.\n\nInside are shops, a cinema and restaurants; ride the wheel at dusk for the river and city lights.",
+   "highlights": [
+    "Rooftop Ferris wheel",
+    "Cinema and shops",
+    "Keelung River at night"
+   ],
+   "access": "MRT Jiannan Road Station, Exit 3",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中山区",
+   "tagline": "屋上に観覧車のあるモール",
+   "description": "2004年11月、基隆河の流路変更で生まれた大直の土地に開業しました。屋上の観覧車は台北北部の目印です。\n\n館内には店舗、映画館、レストランがあり、夕暮れの観覧車からは基隆河と街の灯りを眺められます。",
+   "highlights": [
+    "屋上観覧車",
+    "映画館と店舗",
+    "基隆河の夜景"
+   ],
+   "access": "MRT剣南路駅3番出口",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "new-taipei-tamsui-old-street",
+  "prefCode": "02",
+  "municipalityName": "淡水區",
+  "category": "美食街區",
+  "wikiTitle": "淡水老街",
+  "wikidata": "Q11152333",
+  "commonsCategory": "Tamsui Old Street",
+  "commonsQuery": "Tamsui Old Street",
+  "lat": 25.1696,
+  "lon": 121.442,
+  "name": "淡水老街",
+  "nameEn": "Tamsui Old Street",
+  "nameJa": "淡水老街",
+  "zh": {
+   "tagline": "吃阿給、看河口夕陽",
+   "description": "淡水老街以中正路為主軸，是淡水最熱鬧的一段，從捷運站走出來就到。\n\n阿給、魚丸、鐵蛋是必吃小吃，走到河岸步道可以等夕陽，也能搭渡輪到對岸八里。",
+   "highlights": [
+    "阿給與魚丸",
+    "河岸夕陽",
+    "渡輪到八里"
+   ],
+   "access": "捷運淡水站1號出口步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Tamsui District",
+   "tagline": "Stuffed tofu and estuary sunsets",
+   "description": "Running along Zhongzheng Road, this is the busiest part of Tamsui and starts just outside the MRT station.\n\nTry a-gei stuffed tofu, fish balls and \"iron eggs\", wait for sunset on the riverside path, or take the ferry across to Bali.",
+   "highlights": [
+    "A-gei and fish balls",
+    "Riverside sunset",
+    "Ferry to Bali"
+   ],
+   "access": "Walk from MRT Tamsui Station, Exit 1",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "淡水区",
+   "tagline": "阿給を食べ、河口の夕日を眺める",
+   "description": "中正路を中心とする淡水で最もにぎやかな通りで、MRTの駅を出るとすぐです。\n\n名物は阿給、魚丸、鉄蛋。川沿いの遊歩道で夕日を待ったり、渡し船で対岸の八里へ渡ったりできます。",
+   "highlights": [
+    "阿給と魚丸",
+    "川辺の夕日",
+    "八里への渡し船"
+   ],
+   "access": "MRT淡水駅1番出口から徒歩",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "new-taipei-pingxi-old-street",
+  "prefCode": "02",
+  "municipalityName": "平溪區",
+  "category": "歷史文化",
+  "wikiTitle": "平溪老街",
+  "wikidata": "",
+  "commonsCategory": "Pingxi Old Street",
+  "commonsQuery": "Pingxi Old Street",
+  "lat": 25.0258,
+  "lon": 121.73864,
+  "name": "平溪老街",
+  "nameEn": "Pingxi Old Street",
+  "nameJa": "平渓老街",
+  "zh": {
+   "tagline": "火車從老街上方開過",
+   "description": "平溪老街舊稱石底老街，長條形街屋沿坡而建，平溪線的鐵橋就從街道上方跨過。\n\n平溪以元宵節的天燈聞名，天燈原本是居民報平安的方式。老街也保留一座日治時期的圓形鐵製郵筒。",
+   "highlights": [
+    "鐵橋跨越老街",
+    "平溪天燈",
+    "日治時期郵筒"
+   ],
+   "access": "臺鐵平溪線平溪站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Pingxi District",
+   "tagline": "Trains pass right above the old street",
+   "description": "Once called Shidi Old Street, its long shophouses climb the slope while the Pingxi Line railway bridge crosses overhead.\n\nPingxi is famous for Lantern Festival sky lanterns, once a way for residents to signal that all was well. A round cast-iron postbox from the Japanese era also survives.",
+   "highlights": [
+    "Railway bridge over the street",
+    "Pingxi sky lanterns",
+    "Japanese-era postbox"
+   ],
+   "access": "Walk from Pingxi Station on the TRA Pingxi Line",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "平渓区",
+   "tagline": "街の上を列車が走る",
+   "description": "かつて石底老街と呼ばれ、細長い町家が坂に沿って並び、その上を平渓線の鉄橋が横切ります。\n\n平渓は元宵節のランタン飛ばしで有名です。もとは住民が無事を知らせる手段でした。日本統治時代の丸い鉄製ポストも残っています。",
+   "highlights": [
+    "街をまたぐ鉄橋",
+    "平渓のランタン",
+    "日本時代のポスト"
+   ],
+   "access": "台鉄平渓線・平渓駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "new-taipei-shenkeng-old-street",
+  "prefCode": "02",
+  "municipalityName": "深坑區",
+  "category": "美食街區",
+  "wikiTitle": "深坑老街",
+  "wikidata": "Q11153169",
+  "commonsCategory": "Shenkeng Old Street",
+  "commonsQuery": "Shenkeng Old Street",
+  "lat": 25.00144444,
+  "lon": 121.61408333,
+  "name": "深坑老街",
+  "nameEn": "Shenkeng Old Street",
+  "nameJa": "深坑老街",
+  "zh": {
+   "tagline": "整條街都是豆腐料理",
+   "description": "深坑以豆腐出名，老街集中在北深路三段到平埔街一帶，還保留不少老建築。\n\n紅燒、麻辣、炭烤臭豆腐到豆腐冰淇淋都有，很適合和貓空、動物園排在同一天。",
+   "highlights": [
+    "深坑豆腐",
+    "炭烤臭豆腐",
+    "老街建築"
+   ],
+   "access": "捷運木柵站轉乘公車至深坑",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Shenkeng District",
+   "tagline": "A whole street of tofu",
+   "description": "Shenkeng means tofu, and the old street between Beishen Road Section 3 and Pingpu Street still has many historic buildings.\n\nExpect it braised, spicy, grilled as stinky tofu or even as ice cream. It pairs well with Maokong or the zoo.",
+   "highlights": [
+    "Shenkeng tofu",
+    "Grilled stinky tofu",
+    "Historic shophouses"
+   ],
+   "access": "Bus to Shenkeng from MRT Muzha Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "深坑区",
+   "tagline": "豆腐料理がずらりと並ぶ街",
+   "description": "深坑といえば豆腐です。老街は北深路三段から平埔街にかけて続き、古い建物も多く残っています。\n\n煮込み、麻辣、炭火焼きの臭豆腐、豆腐アイスまでそろいます。猫空や動物園と同じ日に回るのもおすすめです。",
+   "highlights": [
+    "深坑豆腐",
+    "炭火焼き臭豆腐",
+    "古い町並み"
+   ],
+   "access": "MRT木柵駅からバスで深坑へ",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "new-taipei-sanxia-old-street",
+  "prefCode": "02",
+  "municipalityName": "三峽區",
+  "category": "歷史文化",
+  "wikiTitle": "三峽老街",
+  "wikidata": "Q10865951",
+  "commonsCategory": "Minquan Old Street",
+  "commonsQuery": "Sanxia Old Street",
+  "lat": 24.93302778,
+  "lon": 121.36941667,
+  "name": "三峽老街",
+  "nameEn": "Sanxia Old Street",
+  "nameJa": "三峡老街",
+  "zh": {
+   "tagline": "紅磚拱廊與金牛角麵包",
+   "description": "老街始於18世紀中葉，1895年遭日軍焚毀後由居民重建，1916年起改造成如今的歐風牌樓立面。\n\n民權街上紅磚拱廊相連，山牆上融合洋風裝飾與日式家紋，街尾就是清水祖師廟，金牛角是人氣伴手禮。",
+   "highlights": [
+    "紅磚拱廊街屋",
+    "融合風格的山牆",
+    "金牛角麵包"
+   ],
+   "access": "臺鐵鶯歌站或捷運頂埔站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Sanxia District",
+   "tagline": "Red-brick arcades and ox-horn croissants",
+   "description": "Begun in the mid-18th century, the street was burned by Japanese troops in 1895, rebuilt by residents and given its European-style façades from 1916.\n\nBrick arcades line Minquan Street under gables mixing Western ornament with Japanese crests. The Zushi Temple stands nearby, and ox-horn croissants are the souvenir.",
+   "highlights": [
+    "Red-brick arcades",
+    "Mixed-style gables",
+    "Ox-horn croissants"
+   ],
+   "access": "Bus from TRA Yingge or MRT Dingpu Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "三峡区",
+   "tagline": "赤れんがのアーケードと牛角パン",
+   "description": "18世紀半ばに始まり、1895年に日本軍に焼かれた後、住民が再建しました。1916年からは洋風の外観に改められています。\n\n民権街には赤れんがのアーケードが続き、破風には洋風装飾と日本の家紋が混ざります。清水祖師廟も近く、牛角パンが定番の土産です。",
+   "highlights": [
+    "赤れんがのアーケード",
+    "和洋折衷の破風",
+    "牛角パン"
+   ],
+   "access": "台鉄鶯歌駅またはMRT頂埔駅からバス",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "new-taipei-fishermans-wharf",
+  "prefCode": "02",
+  "municipalityName": "淡水區",
+  "category": "自然風景",
+  "wikiTitle": "淡水漁人碼頭",
+  "wikidata": "Q4708464",
+  "commonsCategory": "Tamsui Fisherman's Wharf",
+  "commonsQuery": "Tamsui Fisherman's Wharf",
+  "lat": 25.18302778,
+  "lon": 121.41055556,
+  "name": "淡水漁人碼頭",
+  "nameEn": "Tamsui Fisherman's Wharf",
+  "nameJa": "淡水漁人碼頭",
+  "zh": {
+   "tagline": "情人橋上看夕陽",
+   "description": "正式名稱是淡水第二漁港，位在淡水河出海口，2001年整建後對外開放，仍保有漁港功能。\n\n白色的跨港情人橋最受歡迎，傍晚可以沿木棧道散步，看太陽落進海裡。",
+   "highlights": [
+    "情人橋",
+    "河口夕陽",
+    "木棧道散步"
+   ],
+   "access": "淡海輕軌淡水漁人碼頭站",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Tamsui District",
+   "tagline": "Sunset from Lover's Bridge",
+   "description": "Officially Tamsui's Second Fishing Harbour, it sits at the river mouth and opened to visitors in 2001 while remaining a working port.\n\nThe white Lover's Bridge is the favourite spot; stroll the boardwalk at dusk and watch the sun drop into the sea.",
+   "highlights": [
+    "Lover's Bridge",
+    "Estuary sunset",
+    "Boardwalk stroll"
+   ],
+   "access": "Danhai LRT Tamsui Fisherman's Wharf Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "淡水区",
+   "tagline": "情人橋から眺める夕日",
+   "description": "正式名称は淡水第二漁港です。淡水河の河口にあり、2001年に整備されて一般に開放され、今も漁港として使われています。\n\n白い情人橋が人気で、夕方は木道を散歩しながら海に沈む太陽を眺められます。",
+   "highlights": [
+    "情人橋",
+    "河口の夕日",
+    "木道の散歩"
+   ],
+   "access": "淡海ライトレール淡水漁人碼頭駅",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "new-taipei-bali-left-bank",
+  "prefCode": "02",
+  "municipalityName": "八里區",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Bali Left Bank Park",
+  "commonsQuery": "Bali Left Bank",
+  "lat": 25.15923,
+  "lon": 121.43574,
+  "name": "八里左岸",
+  "nameEn": "Bali Left Bank",
+  "nameJa": "八里左岸",
+  "zh": {
+   "tagline": "騎單車看淡水河",
+   "description": "八里在淡水對岸，從淡水搭渡輪過河很快就到，碼頭旁有不少小吃店和單車出租店。\n\n沿河岸自行車道可以騎往十三行博物館一帶，途中能看濕地、觀音山和對岸的淡水。",
+   "highlights": [
+    "淡水河渡輪",
+    "河岸單車道",
+    "十三行博物館"
+   ],
+   "access": "淡水渡船頭搭渡輪至八里渡船頭",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Bali District",
+   "tagline": "Cycling beside the Tamsui River",
+   "description": "Bali lies across the river from Tamsui, a short ferry ride away, with snack shops and bike rentals beside the pier.\n\nThe riverside cycle path leads towards the Shihsanhang Museum, past wetlands and views of Guanyin Mountain and Tamsui.",
+   "highlights": [
+    "Tamsui River ferry",
+    "Riverside cycling",
+    "Shihsanhang Museum nearby"
+   ],
+   "access": "Ferry from Tamsui to Bali Ferry Pier",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "八里区",
+   "tagline": "淡水河沿いのサイクリング",
+   "description": "淡水の対岸にあり、渡し船ですぐに着きます。船着き場のそばには軽食店やレンタサイクルが並びます。\n\n川沿いの自転車道は十三行博物館方面へ続き、湿地や観音山、対岸の淡水を眺めながら走れます。",
+   "highlights": [
+    "淡水河の渡し船",
+    "川沿いの自転車道",
+    "十三行博物館"
+   ],
+   "access": "淡水から渡し船で八里へ",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "new-taipei-bitan",
+  "prefCode": "02",
+  "municipalityName": "新店區",
+  "category": "自然風景",
+  "wikiTitle": "碧潭",
+  "wikidata": "Q4918747",
+  "commonsCategory": "Bitan (landform)",
+  "commonsQuery": "Bitan",
+  "lat": 24.95723889,
+  "lon": 121.53596389,
+  "name": "碧潭",
+  "nameEn": "Bitan",
+  "nameJa": "碧潭",
+  "zh": {
+   "tagline": "吊橋、碧水與天鵝船",
+   "description": "新店溪從山區流到這裡變得寬闊，水色澄碧，因此叫碧潭，早年就是臺北郊區的名勝。\n\n橫跨水面的吊橋是地標，可以租船遊潭，也能坐在岸邊餐廳看燈光亮起。",
+   "highlights": [
+    "碧潭吊橋",
+    "租船遊潭",
+    "捷運直達"
+   ],
+   "access": "捷運新店站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Xindian District",
+   "tagline": "Suspension bridge, green water and swan boats",
+   "description": "The Xindian River widens here as it leaves the hills, and its clear green water gave Bitan its name. It has long been a favourite outing from Taipei.\n\nThe suspension bridge is the landmark; rent a boat or sit by the bank as the lights come on.",
+   "highlights": [
+    "Bitan Suspension Bridge",
+    "Boat hire",
+    "Direct by MRT"
+   ],
+   "access": "Walk from MRT Xindian Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "新店区",
+   "tagline": "吊り橋と碧い水、スワンボート",
+   "description": "山から流れてきた新店渓がここで広がり、澄んだ碧色の水から碧潭と名付けられました。古くからの行楽地です。\n\n水面に架かる吊り橋が目印で、ボートに乗ったり、岸辺の店で灯りがともるのを待ったりできます。",
+   "highlights": [
+    "碧潭吊り橋",
+    "貸しボート",
+    "MRTで直行"
+   ],
+   "access": "MRT新店駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "new-taipei-yingge-old-street",
+  "prefCode": "02",
+  "municipalityName": "鶯歌區",
+  "category": "歷史文化",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Yingge Old Street",
+  "commonsQuery": "Yingge Ceramics Old Street",
+  "lat": 24.95107,
+  "lon": 121.34879,
+  "name": "鶯歌陶瓷老街",
+  "nameEn": "Yingge Ceramics Old Street",
+  "nameJa": "鶯歌陶瓷老街",
+  "zh": {
+   "tagline": "挑碗盤、捏陶的陶瓷之鄉",
+   "description": "鶯歌是臺灣知名的陶瓷產地，老街以尖山埔路的徒步區為主，兩旁都是陶瓷店與工作室。\n\n從平價碗盤到茶器作品都有，也有店家提供手捏陶體驗，可和陶瓷博物館一起逛。",
+   "highlights": [
+    "陶瓷店聚集",
+    "手捏陶體驗",
+    "鄰近陶瓷博物館"
+   ],
+   "access": "臺鐵鶯歌站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "各店家不同，多為中午至晚間"
+  },
+  "en": {
+   "municipalityName": "Yingge District",
+   "tagline": "Taiwan's pottery town",
+   "description": "Yingge is one of Taiwan's best-known pottery towns, and its old street centres on the pedestrian stretch of Jianshanpu Road.\n\nShops sell everything from everyday bowls to fine tea ware, some offer pottery sessions, and the Ceramics Museum is close by.",
+   "highlights": [
+    "Rows of ceramics shops",
+    "Pottery workshops",
+    "Near the Ceramics Museum"
+   ],
+   "access": "Walk from TRA Yingge Station",
+   "bestSeason": "All year",
+   "hours": "Varies by shop, mostly midday to evening"
+  },
+  "ja": {
+   "municipalityName": "鶯歌区",
+   "tagline": "器選びと陶芸体験の街",
+   "description": "鶯歌は台湾有数の焼き物の町です。老街は尖山埔路の歩行者区間が中心で、陶磁器店や工房が並びます。\n\n日用の器から茶器の作品までそろい、陶芸体験のできる店もあります。陶瓷博物館と一緒にどうぞ。",
+   "highlights": [
+    "並ぶ陶磁器店",
+    "陶芸体験",
+    "陶瓷博物館の近く"
+   ],
+   "access": "台鉄鶯歌駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "店舗により異なる（主に昼〜夜）"
+  }
+ },
+ {
+  "id": "new-taipei-mitsui-outlet-linkou",
+  "prefCode": "02",
+  "municipalityName": "林口區",
+  "category": "城市地標",
+  "wikiTitle": "MITSUI OUTLET PARK 林口",
+  "wikidata": "Q24836909",
+  "commonsCategory": "Mitsui Outlet Park Taiwan Linkou",
+  "commonsQuery": "Mitsui Outlet Park Linkou",
+  "lat": 25.071138888889,
+  "lon": 121.36386111111,
+  "name": "MITSUI OUTLET PARK 林口",
+  "nameEn": "Mitsui Outlet Park Linkou",
+  "nameJa": "三井アウトレットパーク 台湾林口",
+  "zh": {
+   "tagline": "北臺灣最熱門的Outlet",
+   "description": "三井在林口的Outlet於2016年1月開幕，約有220個品牌進駐，二館也在2024年11月開幕。\n\n除了折扣品牌，還有美食街與影城，從機場捷運站走過去就到，出入境前後都能安排。",
+   "highlights": [
+    "約220個品牌",
+    "二館2024年開幕",
+    "機場捷運可達"
+   ],
+   "access": "機場捷運林口站（A9）步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Linkou District",
+   "tagline": "North Taiwan's go-to outlet mall",
+   "description": "Opened in January 2016 with about 220 brands, the outlet added a second building in November 2024.\n\nBesides discounted labels it has a food court and cinema, and it is a walk from the Airport MRT, handy before or after a flight.",
+   "highlights": [
+    "About 220 brands",
+    "Second building since 2024",
+    "On the Airport MRT"
+   ],
+   "access": "Walk from Linkou Station (A9) on the Airport MRT",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "林口区",
+   "tagline": "北台湾の人気アウトレット",
+   "description": "2016年1月に約220ブランドで開業し、2024年11月には2館目もオープンしました。\n\n割引ブランドのほかフードコートや映画館もあり、空港MRTの駅から歩けるので出入国の前後にも便利です。",
+   "highlights": [
+    "約220ブランド",
+    "2館目は2024年開業",
+    "空港MRTで便利"
+   ],
+   "access": "空港MRT林口駅（A9）から徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "new-taipei-lehua-night-market",
+  "prefCode": "02",
+  "municipalityName": "永和區",
+  "category": "美食街區",
+  "wikiTitle": "樂華夜市",
+  "wikidata": "Q11120852",
+  "commonsCategory": "Lehua Night Market",
+  "commonsQuery": "Lehua Night Market",
+  "lat": 25.0087,
+  "lon": 121.513,
+  "name": "樂華夜市",
+  "nameEn": "Lehua Night Market",
+  "nameJa": "楽華夜市",
+  "zh": {
+   "tagline": "永和在地人的夜市",
+   "description": "樂華夜市主要在永和的永平路上，白天只有小菜市場，黃昏後攤販與人潮才湧入。\n\n米糕、天婦羅、蚵仔煎、蝦仁肉羹都有，也有不少服飾與雜貨店，週末尤其熱鬧。",
+   "highlights": [
+    "永和代表夜市",
+    "在地小吃",
+    "服飾雜貨"
+   ],
+   "access": "捷運頂溪站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Yonghe District",
+   "tagline": "Yonghe's neighbourhood night market",
+   "description": "The market runs mainly along Yongping Road in Yonghe: a small wet market by day, it fills with stalls and crowds from dusk.\n\nLook for rice cakes, tempura, oyster omelettes and shrimp-and-pork soup, plus clothing and sundries. Weekends are busiest.",
+   "highlights": [
+    "Yonghe's main night market",
+    "Local snacks",
+    "Clothing and sundries"
+   ],
+   "access": "Walk from MRT Dingxi Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "永和区",
+   "tagline": "永和の地元で愛される夜市",
+   "description": "永和の永平路を中心とする夜市です。昼は小さな市場ですが、夕方になると屋台と人でいっぱいになります。\n\n米糕、天ぷら、牡蠣オムレツ、海老と肉のとろみスープなどがそろい、衣料品や雑貨の店も多く、週末は特ににぎわいます。",
+   "highlights": [
+    "永和を代表する夜市",
+    "地元の軽食",
+    "衣料と雑貨"
+   ],
+   "access": "MRT頂渓駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "new-taipei-laomei-green-reef",
+  "prefCode": "02",
+  "municipalityName": "石門區",
+  "category": "自然風景",
+  "wikiTitle": "",
+  "wikidata": "",
+  "commonsCategory": "Laomei Green Reef",
+  "commonsQuery": "Laomei Green Reef",
+  "lat": 25.2925,
+  "lon": 121.5455,
+  "name": "老梅綠石槽",
+  "nameEn": "Laomei Green Reef",
+  "nameJa": "老梅緑石槽",
+  "zh": {
+   "tagline": "只有春天才會變綠的海岸",
+   "description": "老梅海岸的礁石被海浪沖刷成一道道長溝，春天時表面長滿海藻，整片變成鮮綠色。\n\n退潮時最好看。為了保護海藻，也避免滑倒，請不要踩上石槽，在沙灘上觀賞就好。",
+   "highlights": [
+    "春季限定綠色海岸",
+    "退潮時最美",
+    "長條石槽地形"
+   ],
+   "access": "石門區老梅，搭淡水往基隆方向公車",
+   "bestSeason": "春季3月至5月",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Shimen District",
+   "tagline": "A shore that turns green in spring",
+   "description": "Waves have carved the reef at Laomei into long parallel grooves, and in spring algae cover them in vivid green.\n\nIt looks best at low tide. Please stay on the sand and off the reef, both to protect the algae and to avoid slipping.",
+   "highlights": [
+    "Green only in spring",
+    "Best at low tide",
+    "Long grooved reef"
+   ],
+   "access": "Bus between Tamsui and Keelung to Laomei, Shimen",
+   "bestSeason": "March to May",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "石門区",
+   "tagline": "春だけ緑に染まる海岸",
+   "description": "波に削られた岩礁に長い溝が並び、春になると海藻が付いて一面が鮮やかな緑色に変わります。\n\n見頃は干潮時です。海藻を守り、転倒を防ぐためにも、岩の上には乗らず砂浜から眺めましょう。",
+   "highlights": [
+    "春限定の緑",
+    "干潮時が見頃",
+    "溝状の岩礁"
+   ],
+   "access": "淡水・基隆間のバスで石門区老梅へ",
+   "bestSeason": "3月〜5月",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "keelung-marine-science-museum",
+  "prefCode": "03",
+  "municipalityName": "中正區",
+  "category": "城市地標",
+  "wikiTitle": "國立海洋科技博物館",
+  "wikidata": "Q8784491",
+  "commonsCategory": "National Museum of Marine Science and Technology",
+  "commonsQuery": "National Museum of Marine Science and Technology",
+  "lat": 25.14075,
+  "lon": 121.79697222,
+  "name": "國立海洋科技博物館",
+  "nameEn": "National Museum of Marine Science and Technology",
+  "nameJa": "国立海洋科技博物館",
+  "zh": {
+   "tagline": "八斗子的海洋博物館與潮境公園",
+   "description": "海科館位在基隆八斗子，以海洋科技為主題，設有9個展示廳，依山傍海，園區約48公頃。\n\n附近的潮境公園有大草坪和裝置藝術，能遠望九份與基隆嶼，適合全家待上半天。",
+   "highlights": [
+    "9個展示廳",
+    "潮境公園",
+    "火車直達"
+   ],
+   "access": "臺鐵深澳線海科館站",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongzheng District",
+   "tagline": "Ocean museum by the sea at Badouzi",
+   "description": "At Badouzi in Keelung, the museum explores the ocean and its technology in nine galleries on a 48-hectare seaside site.\n\nNearby Chaojing Park has lawns, outdoor art and views to Jiufen and Keelung Islet: an easy half day for families.",
+   "highlights": [
+    "Nine galleries",
+    "Chaojing Park",
+    "Reachable by train"
+   ],
+   "access": "TRA Haikeguan Station, Shen'ao Line",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中正区",
+   "tagline": "八斗子の海の博物館",
+   "description": "基隆の八斗子にある海洋科学の博物館で、9つの展示室と約48ヘクタールの敷地を持ちます。\n\n近くの潮境公園には広い芝生とアート作品があり、九份や基隆嶼を望めます。家族で半日過ごすのにぴったりです。",
+   "highlights": [
+    "9つの展示室",
+    "潮境公園",
+    "鉄道で直行"
+   ],
+   "access": "台鉄深澳線・海科館駅",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "keelung-tower",
+  "prefCode": "03",
+  "municipalityName": "中正區",
+  "category": "城市地標",
+  "wikiTitle": "基隆塔",
+  "wikidata": "Q124514502",
+  "commonsCategory": "Keelung Tower",
+  "commonsQuery": "Keelung Tower",
+  "lat": 25.13281,
+  "lon": 121.74701,
+  "name": "基隆塔",
+  "nameEn": "Keelung Tower",
+  "nameJa": "基隆塔",
+  "zh": {
+   "tagline": "橋式起重機造型的港都新地標",
+   "description": "基隆塔在2023年12月開放，低處連接義二路商圈，高處通往主普壇與中正公園。\n\n搭電梯上去就能走空橋看市區與港口，也省去爬坡，是認識基隆山海地形的好起點。",
+   "highlights": [
+    "2023年底開放",
+    "俯瞰基隆港",
+    "連接中正公園"
+   ],
+   "access": "臺鐵基隆站步行可達義二路入口",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongzheng District",
+   "tagline": "A new landmark shaped like a harbour crane",
+   "description": "Opened in December 2023, the tower links the Yi'er Road shops below with the Zhupu Altar and Zhongzheng Park above.\n\nTake the lift, cross the skybridge and look over the city and harbour without the climb.",
+   "highlights": [
+    "Opened late 2023",
+    "Views over the harbour",
+    "Links to Zhongzheng Park"
+   ],
+   "access": "Walk from TRA Keelung Station to the Yi'er Road entrance",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中正区",
+   "tagline": "港のクレーンを模した新名所",
+   "description": "2023年12月に公開された塔で、下は義二路の商店街、上は主普壇と中正公園につながっています。\n\nエレベーターで上がれば、坂を登らずに空中歩道から街と港を見渡せます。",
+   "highlights": [
+    "2023年末に公開",
+    "基隆港の眺め",
+    "中正公園に直結"
+   ],
+   "access": "台鉄基隆駅から義二路の入口まで徒歩",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "keelung-maritime-plaza",
+  "prefCode": "03",
+  "municipalityName": "仁愛區",
+  "category": "城市地標",
+  "wikiTitle": "基隆海洋廣場",
+  "wikidata": "Q22569427",
+  "commonsCategory": "Keelung Maritime Plaza",
+  "commonsQuery": "Keelung Maritime Plaza",
+  "lat": 25.130972222222,
+  "lon": 121.74141666667,
+  "name": "基隆海洋廣場",
+  "nameEn": "Keelung Maritime Plaza",
+  "nameJa": "基隆海洋広場",
+  "zh": {
+   "tagline": "走出車站就看到港口",
+   "description": "海洋廣場蓋在基隆港水面上，是約5,000平方公尺的木板平台，前方就是停靠的船舶。\n\n彩色的KEELUNG大字最適合拍照，晚上看完港景，再走去廟口夜市剛剛好。",
+   "highlights": [
+    "KEELUNG彩色地標",
+    "港口景觀",
+    "鄰近廟口夜市"
+   ],
+   "access": "臺鐵基隆站步行可達",
+   "bestSeason": "全年皆宜",
+   "hours": "全天開放"
+  },
+  "en": {
+   "municipalityName": "Ren'ai District",
+   "tagline": "The harbour, right by the station",
+   "description": "Built out over the water of Keelung Harbour, this timber deck of about 5,000 square metres faces the ships at berth.\n\nThe colourful KEELUNG letters are the photo stop, and Miaokou Night Market is an easy walk afterwards.",
+   "highlights": [
+    "KEELUNG letters",
+    "Harbour views",
+    "Near Miaokou Night Market"
+   ],
+   "access": "Walk from TRA Keelung Station",
+   "bestSeason": "All year",
+   "hours": "Open 24 hours"
+  },
+  "ja": {
+   "municipalityName": "仁愛区",
+   "tagline": "駅を出てすぐの港の広場",
+   "description": "基隆港の水面にせり出した約5,000平方メートルの木のデッキで、目の前に停泊する船が見えます。\n\nカラフルな「KEELUNG」の文字は撮影スポットです。夜の港を眺めた後は、廟口夜市まで歩いて行けます。",
+   "highlights": [
+    "KEELUNGの文字",
+    "港の眺め",
+    "廟口夜市の近く"
+   ],
+   "access": "台鉄基隆駅から徒歩",
+   "bestSeason": "通年",
+   "hours": "終日開放"
+  }
+ },
+ {
+  "id": "taoyuan-shimen-reservoir",
+  "prefCode": "04",
+  "municipalityName": "大溪區",
+  "category": "自然風景",
+  "wikiTitle": "石門水庫 (臺灣)",
+  "wikidata": "Q101230894",
+  "commonsCategory": "Shimen Reservoir",
+  "commonsQuery": "Shimen Reservoir",
+  "lat": 24.81111111,
+  "lon": 121.24583333,
+  "name": "石門水庫",
+  "nameEn": "Shimen Reservoir",
+  "nameJa": "石門ダム",
+  "zh": {
+   "tagline": "湖光、楓紅與活魚",
+   "description": "石門水庫攔截大漢溪而成，是臺灣第一座多功能水庫，也曾是遠東最大的水庫。\n\n環湖可看壩體與湖景，秋冬有楓葉，附近的活魚餐廳是許多家庭旅遊的固定行程。",
+   "highlights": [
+    "臺灣首座多功能水庫",
+    "秋冬楓紅",
+    "石門活魚"
+   ],
+   "access": "臺鐵中壢站或桃園站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Daxi District",
+   "tagline": "Lake views, maples and fresh fish",
+   "description": "Formed by damming the Dahan River, this was Taiwan's first multi-purpose reservoir and once the largest in the Far East.\n\nDrive around the lake for views of the dam, come in autumn and winter for maples, and finish at one of the fresh-fish restaurants.",
+   "highlights": [
+    "Taiwan's first multi-purpose dam",
+    "Autumn maples",
+    "Fresh-fish restaurants"
+   ],
+   "access": "Bus from TRA Zhongli or Taoyuan Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "大渓区",
+   "tagline": "湖の景色と紅葉、活魚料理",
+   "description": "大漢渓をせき止めた台湾初の多目的ダムで、かつては極東最大の規模でした。\n\n湖畔からは堤体と湖を眺められ、秋から冬は紅葉も楽しめます。近くの活魚料理店は家族旅行の定番です。",
+   "highlights": [
+    "台湾初の多目的ダム",
+    "秋冬の紅葉",
+    "活魚料理"
+   ],
+   "access": "台鉄中壢駅または桃園駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taoyuan-lala-mountain",
+  "prefCode": "04",
+  "municipalityName": "復興區",
+  "category": "自然風景",
+  "wikiTitle": "拉拉山",
+  "wikidata": "Q11076961",
+  "commonsCategory": "Lala Mountain",
+  "commonsQuery": "Lala Mountain",
+  "lat": 24.73055556,
+  "lon": 121.43416667,
+  "name": "拉拉山",
+  "nameEn": "Lala Mountain",
+  "nameJa": "拉拉山",
+  "zh": {
+   "tagline": "千年神木與水蜜桃的故鄉",
+   "description": "拉拉山海拔2,031公尺，位於桃園復興與新北烏來交界，名字來自泰雅語，也叫達觀山。\n\n自然保護區裡有成群的紅檜巨木，步道不難走；夏天沿路都在賣當地種的水蜜桃。",
+   "highlights": [
+    "紅檜巨木群",
+    "夏季水蜜桃",
+    "泰雅族山區"
+   ],
+   "access": "自桃園市區沿北橫公路上山，建議開車或參加行程",
+   "bestSeason": "6月至8月水蜜桃季；秋冬賞楓",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Fuxing District",
+   "tagline": "Ancient cypresses and summer peaches",
+   "description": "At 2,031 m on the border of Fuxing and Wulai, Lala Mountain takes its name from the Atayal language and is also called Daguan Mountain.\n\nAn easy trail in the nature reserve passes giant red cypresses, and roadside stands sell local peaches in summer.",
+   "highlights": [
+    "Giant red cypresses",
+    "Summer peaches",
+    "Atayal highlands"
+   ],
+   "access": "By car along the Northern Cross-Island Highway",
+   "bestSeason": "June to August for peaches; autumn for foliage",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "復興区",
+   "tagline": "巨木の森と桃の里",
+   "description": "桃園市復興区と新北市烏来区の境にある標高2,031メートルの山です。名はタイヤル語に由来し、達観山とも呼ばれます。\n\n自然保護区の歩きやすい道でタイワンベニヒノキの巨木に出会えます。夏は道沿いで地元の桃が売られます。",
+   "highlights": [
+    "ベニヒノキの巨木",
+    "夏の桃",
+    "タイヤル族の山里"
+   ],
+   "access": "北部横貫公路を車で",
+   "bestSeason": "6〜8月は桃、秋は紅葉",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taoyuan-cihu",
+  "prefCode": "04",
+  "municipalityName": "大溪區",
+  "category": "歷史文化",
+  "wikiTitle": "慈湖陵寢",
+  "wikidata": "Q5119906",
+  "commonsCategory": "Mausoleum of Late President Lord Chiang",
+  "commonsQuery": "Cihu",
+  "lat": 24.842116,
+  "lon": 121.299394,
+  "name": "慈湖",
+  "nameEn": "Cihu",
+  "nameJa": "慈湖",
+  "zh": {
+   "tagline": "湖畔步道與雕塑公園",
+   "description": "慈湖位在大溪，是蔣中正的陵寢所在地，四周青山環繞、湖水平靜。\n\n旁邊的雕塑紀念公園收集了各地移來的蔣中正銅像，數量之多相當少見，可以和大溪老街一起走。",
+   "highlights": [
+    "湖畔步道",
+    "雕塑紀念公園",
+    "可串聯大溪老街"
+   ],
+   "access": "臺鐵桃園站或中壢站轉乘公車",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Daxi District",
+   "tagline": "Lakeside paths and a sculpture park",
+   "description": "Cihu in Daxi, a quiet lake among green hills, is the site of Chiang Kai-shek's mausoleum.\n\nThe neighbouring sculpture park has collected statues of him from all over Taiwan, a rather unusual sight. Combine it with Daxi Old Street.",
+   "highlights": [
+    "Lakeside walk",
+    "Memorial sculpture park",
+    "Near Daxi Old Street"
+   ],
+   "access": "Bus from TRA Taoyuan or Zhongli Station",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "大渓区",
+   "tagline": "湖畔の道と彫像公園",
+   "description": "大渓にある静かな湖で、周囲を緑の山に囲まれ、蔣介石の陵墓が置かれています。\n\n隣の彫像公園には各地から移された蔣介石像が集められ、珍しい光景が見られます。大渓老街と合わせてどうぞ。",
+   "highlights": [
+    "湖畔の散歩",
+    "彫像公園",
+    "大渓老街と合わせて"
+   ],
+   "access": "台鉄桃園駅または中壢駅からバス",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taoyuan-gloria-outlets",
+  "prefCode": "04",
+  "municipalityName": "中壢區",
+  "category": "城市地標",
+  "wikiTitle": "華泰名品城",
+  "wikidata": "Q24836922",
+  "commonsCategory": "Gloria Outlets",
+  "commonsQuery": "Gloria Outlets",
+  "lat": 25.01402778,
+  "lon": 121.21311111,
+  "name": "華泰名品城",
+  "nameEn": "Gloria Outlets",
+  "nameJa": "グロリア・アウトレット",
+  "zh": {
+   "tagline": "高鐵站旁的露天Outlet",
+   "description": "華泰名品城在2015年12月開幕，之後又完成二、三期，是臺灣最大的露天美式購物中心。\n\n棚廊街道串起國際品牌與餐廳，和高鐵桃園站有天橋相連，附近還有Xpark水族館。",
+   "highlights": [
+    "臺灣最大露天購物中心",
+    "高鐵天橋相連",
+    "鄰近Xpark"
+   ],
+   "access": "高鐵桃園站、機場捷運A18站以天橋相連",
+   "bestSeason": "全年皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongli District",
+   "tagline": "Open-air outlets beside the HSR",
+   "description": "Opened in December 2015 and expanded in two later phases, this is Taiwan's largest open-air American-style mall.\n\nWalkways connect international labels and restaurants, a footbridge leads to the HSR station, and the Xpark aquarium is nearby.",
+   "highlights": [
+    "Taiwan's largest open-air mall",
+    "Footbridge to HSR",
+    "Near Xpark"
+   ],
+   "access": "Footbridge from HSR Taoyuan Station and Airport MRT A18",
+   "bestSeason": "All year",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中壢区",
+   "tagline": "高鉄駅前の屋外アウトレット",
+   "description": "2015年12月に開業し、2期・3期の拡張を経て、台湾最大の屋外型アメリカンスタイルのモールになりました。\n\n国際ブランドとレストランが並び、高鉄桃園駅とは歩道橋で結ばれています。水族館Xparkも近くです。",
+   "highlights": [
+    "台湾最大の屋外モール",
+    "高鉄駅と直結",
+    "Xparkの近く"
+   ],
+   "access": "高鉄桃園駅・空港MRT A18駅から歩道橋",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taoyuan-night-market",
+  "prefCode": "04",
+  "municipalityName": "桃園區",
+  "category": "美食街區",
+  "wikiTitle": "桃園觀光夜市",
+  "wikidata": "Q11112225",
+  "commonsCategory": "",
+  "commonsQuery": "Taoyuan Night Market",
+  "lat": 25.0029113,
+  "lon": 121.3063119,
+  "name": "桃園觀光夜市",
+  "nameEn": "Taoyuan Night Market",
+  "nameJa": "桃園観光夜市",
+  "zh": {
+   "tagline": "北埔路上的小吃夜市",
+   "description": "桃園觀光夜市在桃園區北埔路，介於正康二街與中正一街之間，以傳統小吃最有名。\n\n鼎邊趖、花枝羹、蚵仔煎、大腸麵線、鹽酥雞都能找到，是桃園市區吃宵夜的好去處。",
+   "highlights": [
+    "傳統小吃",
+    "桃園市區",
+    "宵夜好去處"
+   ],
+   "access": "臺鐵桃園站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Taoyuan District",
+   "tagline": "Snack stalls along Beipu Road",
+   "description": "The market lies on Beipu Road in Taoyuan District and is best known for traditional snacks.\n\nLook for rice-noodle soup, squid soup, oyster omelettes, intestine vermicelli and crispy chicken: downtown Taoyuan's late-night choice.",
+   "highlights": [
+    "Traditional snacks",
+    "Central Taoyuan",
+    "Late-night eats"
+   ],
+   "access": "Bus or taxi from TRA Taoyuan Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "桃園区",
+   "tagline": "北埔路の食べ歩き夜市",
+   "description": "桃園区の北埔路にある夜市で、昔ながらの軽食で知られています。\n\n鼎辺趖、イカのとろみスープ、牡蠣オムレツ、大腸麺線、台湾風唐揚げなどがそろう、桃園市街の夜食の定番です。",
+   "highlights": [
+    "伝統の軽食",
+    "桃園市街",
+    "夜食に最適"
+   ],
+   "access": "台鉄桃園駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "taoyuan-zhongli-night-market",
+  "prefCode": "04",
+  "municipalityName": "中壢區",
+  "category": "美食街區",
+  "wikiTitle": "中壢觀光夜市",
+  "wikidata": "Q10874943",
+  "commonsCategory": "",
+  "commonsQuery": "Zhongli Night Market",
+  "lat": 24.96045278,
+  "lon": 121.21512778,
+  "name": "中壢觀光夜市（新明夜市）",
+  "nameEn": "Zhongli Night Market",
+  "nameJa": "中壢観光夜市（新明夜市）",
+  "zh": {
+   "tagline": "桃園最大的觀光夜市",
+   "description": "當地人也叫它新明夜市，在中壢新明路上，總長約700公尺，是全市最大的觀光夜市。\n\n白天是車流不斷的馬路，傍晚攤位擺開後才變身夜市，假日人潮可破六千人。",
+   "highlights": [
+    "全長約700公尺",
+    "桃園最大夜市",
+    "假日人潮多"
+   ],
+   "access": "臺鐵中壢站轉乘公車或計程車",
+   "bestSeason": "全年皆宜",
+   "hours": "傍晚至深夜，各攤位不同"
+  },
+  "en": {
+   "municipalityName": "Zhongli District",
+   "tagline": "Taoyuan's largest night market",
+   "description": "Also called Xinming Night Market, it stretches about 700 m along Xinming Road and is the largest in the city.\n\nBy day it is an ordinary busy road; stalls take over at dusk, drawing more than 6,000 people on holidays.",
+   "highlights": [
+    "About 700 m long",
+    "Largest in Taoyuan",
+    "Busy on holidays"
+   ],
+   "access": "Bus or taxi from TRA Zhongli Station",
+   "bestSeason": "All year",
+   "hours": "Evening to late night, varies by stall"
+  },
+  "ja": {
+   "municipalityName": "中壢区",
+   "tagline": "桃園最大の夜市",
+   "description": "地元では新明夜市とも呼ばれ、中壢の新明路に約700メートル続く市内最大の夜市です。\n\n昼は車の多い普通の道路ですが、夕方に屋台が並ぶと夜市に変わり、休日は6,000人以上が訪れます。",
+   "highlights": [
+    "全長約700メートル",
+    "桃園最大",
+    "休日は大にぎわい"
+   ],
+   "access": "台鉄中壢駅からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "夕方〜深夜（店により異なる）"
+  }
+ },
+ {
+  "id": "taoyuan-rakuten-stadium",
+  "prefCode": "04",
+  "municipalityName": "中壢區",
+  "category": "城市地標",
+  "wikiTitle": "樂天桃園棒球場",
+  "wikidata": "Q701569",
+  "commonsCategory": "Taoyuan International Baseball Stadium",
+  "commonsQuery": "Rakuten Taoyuan Baseball Stadium",
+  "lat": 25.00131389,
+  "lon": 121.20161944,
+  "name": "樂天桃園棒球場",
+  "nameEn": "Rakuten Taoyuan Baseball Stadium",
+  "nameJa": "楽天桃園野球場",
+  "zh": {
+   "tagline": "樂天桃猿主場的應援夜",
+   "description": "原名桃園國際棒球場，2009年完工，2011年起成為職棒猿隊主場，2022年改為現名。\n\n最值得體驗的是臺式應援，啦啦隊、音樂與全場合唱從第一局持續到最後，不懂棒球也會投入。",
+   "highlights": [
+    "樂天桃猿主場",
+    "臺式應援",
+    "機場捷運可達"
+   ],
+   "access": "機場捷運桃園體育園區站（A19）步行可達",
+   "bestSeason": "棒球季約3月至10月",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Zhongli District",
+   "tagline": "Home of the Rakuten Monkeys",
+   "description": "Completed in 2009 as Taoyuan International Baseball Stadium, it has been the Monkeys' home since 2011 and took its current name in 2022.\n\nCome for Taiwanese-style cheering: cheerleaders, music and singing from first inning to last, fun even if you don't follow baseball.",
+   "highlights": [
+    "Rakuten Monkeys home",
+    "Taiwanese cheering",
+    "On the Airport MRT"
+   ],
+   "access": "Walk from Taoyuan Sports Park Station (A19), Airport MRT",
+   "bestSeason": "Baseball season, about March to October",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中壢区",
+   "tagline": "楽天モンキーズの本拠地",
+   "description": "2009年に桃園国際野球場として完成し、2011年からモンキーズの本拠地、2022年に現在の名称になりました。\n\n見どころは台湾式の応援です。チアリーダーと音楽、球場全体の合唱が最後まで続き、野球に詳しくなくても楽しめます。",
+   "highlights": [
+    "楽天モンキーズの本拠地",
+    "台湾式応援",
+    "空港MRTで便利"
+   ],
+   "access": "空港MRT桃園体育園区駅（A19）から徒歩",
+   "bestSeason": "野球シーズン（3〜10月頃）",
+   "hours": "公式案内をご確認ください"
+  }
+ }
+]

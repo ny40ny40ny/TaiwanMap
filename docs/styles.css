@@ -4970,6 +4970,10 @@ button, input, textarea, select {
     background: rgba(250, 248, 243, 0.96);
     box-shadow: var(--shadow-sm);
   }
+  /* The open search row takes this spot, and the switcher would cover the typed text */
+  .top-bar:has(.search-wrap.mobile-open) .mode-switcher {
+    display: none;
+  }
   .mode-tab {
     height: 28px;
     padding: 0 7px;

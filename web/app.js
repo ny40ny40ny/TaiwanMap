@@ -2693,7 +2693,7 @@
       const bAct = b.items.some((p) => state.selectedMuniCodes.has(p.muniCode)) ? 2 : 0;
       const aHov = hover && hover.type === "pin" && a.items.some((p) => p.id === hover.code) ? 1 : 0;
       const bHov = hover && hover.type === "pin" && b.items.some((p) => p.id === hover.code) ? 1 : 0;
-      return (aAct + aHov) - (bAct + bHov);
+      return (aAct + aHov) - (bAct + bHov) || a.items.length - b.items.length;
     });
 
     ctx.textAlign = "center";
@@ -2703,7 +2703,7 @@
     const mapFont = CANVAS_FONT_MAP[getActiveFontTheme()];
     const fScale = getActiveFontScale();
     const lblPx = Math.round(10.8 * fScale * 10) / 10;
-    const occupied = new Set();
+    const labels = [];
 
     for (let i = 0; i < ordered.length; i++) {
       const c = ordered[i];
@@ -2747,30 +2747,51 @@
         ctx.fill();
       }
 
-      // Non-overlapping exact attraction / cluster label with smooth hover pop animation!
       if (!fast || isAct || isHov) {
         const lbl = count > 1 ? `${first.shortLabel} +${count - 1}` : first.shortLabel;
-        const ly = sy + (count > 1 ? 18.5 : 16.5) + (fScale - 1) * 5 + 1.8 * hovT;
-        const gx = Math.floor(sx / 76);
-        const gy = Math.floor(ly / 18);
-        const key = `${gx},${gy}`;
-        if (isAct || isHov || !occupied.has(key)) {
-          occupied.add(key);
-          drawAnimatedLabel(
-            lbl,
-            sx,
-            ly,
-            "center",
-            `700 ${lblPx}px ${mapFont}`,
-            lblPx,
-            isAct ? "#24476e" : (hovT > 0.35 ? "#c84b31" : "#1b2d42"),
-            "rgba(255, 255, 255, 0.96)",
-            3.2,
-            hovT,
-            { type: "pin", code: first.id, muniCode: first.muniCode, cluster: c }
-          );
-        }
+        const off = (count > 1 ? 18.5 : 16.5) + (fScale - 1) * 5 + 1.8 * hovT;
+        labels.push({ lbl, c, sx, sy, off, first, isAct, isHov, hovT });
       }
+    }
+
+    // Labels go on top of every pin: below the pin, else above it, else hidden until zoomed in or hovered.
+    // The hovered and selected pins come last in `ordered`, so they choose their place first.
+    const font = `700 ${lblPx}px ${mapFont}`;
+    const placed = [];
+    const hits = (x0, y0, x1, y1) =>
+      placed.some((b) => x0 < b[2] && x1 > b[0] && y0 < b[3] && y1 > b[1]);
+    const coversPin = (own, x0, y0, x1, y1) =>
+      ordered.some((c) => c !== own && c.sx > x0 - 6 && c.sx < x1 + 6 && c.sy > y0 - 5 && c.sy < y1 + 5);
+    ctx.font = font;
+    for (let i = labels.length - 1; i >= 0; i--) {
+      const L = labels[i];
+      const w = ctx.measureText(L.lbl).width / 2 + 2;
+      const h = lblPx * 0.6 + 1;
+      const free = [L.sy + L.off, L.sy - L.off].find(
+        (y) => !hits(L.sx - w, y - h, L.sx + w, y + h) && !coversPin(L.c, L.sx - w, y - h, L.sx + w, y + h)
+      );
+      if (free === undefined && !L.isAct && !L.isHov) {
+        L.ly = null;
+        continue;
+      }
+      L.ly = free === undefined ? L.sy + L.off : free;
+      placed.push([L.sx - w, L.ly - h, L.sx + w, L.ly + h]);
+    }
+    for (const L of labels) {
+      if (L.ly === null) continue;
+      drawAnimatedLabel(
+        L.lbl,
+        L.sx,
+        L.ly,
+        "center",
+        font,
+        lblPx,
+        L.isAct ? "#24476e" : (L.hovT > 0.35 ? "#c84b31" : "#1b2d42"),
+        "rgba(255, 255, 255, 0.96)",
+        3.2,
+        L.hovT,
+        { type: "pin", code: L.first.id, muniCode: L.first.muniCode, cluster: L.c }
+      );
     }
   }
 
