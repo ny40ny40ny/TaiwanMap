@@ -1,10 +1,59 @@
 {
+ "changhua-baguashan-great-buddha_0.jpg": {
+  "title": "File:彰化地標 八卦山大佛 遠拍.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%BD%B0%E5%8C%96%E5%9C%B0%E6%A8%99_%E5%85%AB%E5%8D%A6%E5%B1%B1%E5%A4%A7%E4%BD%9B_%E9%81%A0%E6%8B%8D.jpg",
+  "author": "Guan Zhen Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "changhua-lukang-longshan-temple_0.jpg": {
+  "title": "File:鹿港龍山寺正殿.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E9%BE%8D%E5%B1%B1%E5%AF%BA%E6%AD%A3%E6%AE%BF.jpg",
+  "author": "Fcuk1203",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "changhua-roundhouse_0.jpg": {
+  "title": "File:扇形車庫--張利聰.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%89%87%E5%BD%A2%E8%BB%8A%E5%BA%AB--%E5%BC%B5%E5%88%A9%E8%81%B0.jpg",
+  "author": "Cpc3711",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "changhua-wanggong-fishing-port_0.jpg": {
+  "title": "File:王功海洋故事館 攝於2018年3月.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E5%8A%9F%E6%B5%B7%E6%B4%8B%E6%95%85%E4%BA%8B%E9%A4%A8_%E6%94%9D%E6%96%BC2018%E5%B9%B43%E6%9C%88.jpg",
+  "author": "Kerolf666",
+  "license": "CC BY-SA 2.0 tw",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/tw/deed.en"
+ },
  "chiayi-alishan-forest_0.jpg": {
   "title": "File:Alishan National Forest Recreation Area main entrance 20170317.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Alishan_National_Forest_Recreation_Area_main_entrance_20170317.jpg",
   "author": "徐芳蘭",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "chiayi-alishan-forest_1.jpg": {
+  "title": "File:Interior of Alishan Museum- 01.2023-11-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Alishan_Museum-_01.2023-11-11.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-alishan-forest_2.jpg": {
+  "title": "File:Alishan Museum-03.2023-11-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alishan_Museum-03.2023-11-11.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-alishan-forest_3.jpg": {
+  "title": "File:Jushan sunrise 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jushan_sunrise_02.jpg",
+  "author": "raisin bun",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
  },
  "chiayi-aogu-wetland_0.jpg": {
   "title": "File:Oweko Wetland.jpg",
@@ -13,6 +62,27 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  },
+ "chiayi-aogu-wetland_1.jpg": {
+  "title": "File:DSC05770嘉義鰲鼓溼地.冬候鳥的天堂555593995.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:DSC05770%E5%98%89%E7%BE%A9%E9%B0%B2%E9%BC%93%E6%BA%BC%E5%9C%B0.%E5%86%AC%E5%80%99%E9%B3%A5%E7%9A%84%E5%A4%A9%E5%A0%82555593995.jpg",
+  "author": "WEN CHIANG CHIOU",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-aogu-wetland_2.jpg": {
+  "title": "File:Aogu Wetland, bird hide (Taiwan).JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Aogu_Wetland,_bird_hide_(Taiwan).JPG",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "chiayi-aogu-wetland_3.jpg": {
+  "title": "File:Aogu Farm Da090031.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aogu_Farm_Da090031.jpg",
+  "author": "Teng Feng-Chou",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "chiayi-fenqihu_0.jpg": {
   "title": "File:Fenchihu in foggy forest.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Fenchihu_in_foggy_forest.jpg",
@@ -20,10 +90,52 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  },
+ "chiayi-fenqihu_1.jpg": {
+  "title": "File:View of the village of Fenqihu 02 20251211.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_the_village_of_Fenqihu_02_20251211.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-fenqihu_2.jpg": {
+  "title": "File:Fenqihu \"Wooden Horse\" Logging Track 20251211.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fenqihu_%22Wooden_Horse%22_Logging_Track_20251211.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-fenqihu_3.jpg": {
+  "title": "File:Fenqihu Charcoal Kilns 02 20251211.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fenqihu_Charcoal_Kilns_02_20251211.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "chiayi-high-heel-church_0.jpg": {
   "title": "File:高跟歡喜.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E8%B7%9F%E6%AD%A1%E5%96%9C.jpg",
   "author": "Chujuste",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-high-heel-church_1.jpg": {
+  "title": "File:高跟鞋教堂.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E8%B7%9F%E9%9E%8B%E6%95%99%E5%A0%82.jpg",
+  "author": "Accord14",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-high-heel-church_2.jpg": {
+  "title": "File:高根鞋教堂園區空拍實景.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%A0%B9%E9%9E%8B%E6%95%99%E5%A0%82%E5%9C%92%E5%8D%80%E7%A9%BA%E6%8B%8D%E5%AF%A6%E6%99%AF.jpg",
+  "author": "Guanting Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-high-heel-church_3.jpg": {
+  "title": "File:High-Heel Church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:High-Heel_Church.jpg",
+  "author": "Pilzland",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
@@ -34,9 +146,51 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "chiayi-hinoki-village_1.jpg": {
+  "title": "File:檜意森活村--張利聰jpg.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%AA%9C%E6%84%8F%E6%A3%AE%E6%B4%BB%E6%9D%91--%E5%BC%B5%E5%88%A9%E8%81%B0jpg.jpg",
+  "author": "Cpc3711",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-hinoki-village_2.jpg": {
+  "title": "File:Hinoki Village wooden wall by Chiayi Forestry District Office 20160326.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hinoki_Village_wooden_wall_by_Chiayi_Forestry_District_Office_20160326.jpg",
+  "author": "Solomon203",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-hinoki-village_3.jpg": {
+  "title": "File:嘉義市 檜意森活村 日式房屋 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%B8%82_%E6%AA%9C%E6%84%8F%E6%A3%AE%E6%B4%BB%E6%9D%91_%E6%97%A5%E5%BC%8F%E6%88%BF%E5%B1%8B_-_panoramio.jpg",
+  "author": "Chi-Hung Lin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "chiayi-npm-southern-branch_0.jpg": {
   "title": "File:Southern Branch of the National Palace Museum main building and zhimei bridge.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Southern_Branch_of_the_National_Palace_Museum_main_building_and_zhimei_bridge.jpg",
+  "author": "B2322858",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "chiayi-npm-southern-branch_1.jpg": {
+  "title": "File:NPMSB Moyun Hall and Feibai Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:NPMSB_Moyun_Hall_and_Feibai_Hall.jpg",
+  "author": "雲嘉南濱海國家風景區管理處",
+  "license": "Attribution",
+  "licenseUrl": ""
+ },
+ "chiayi-npm-southern-branch_2.jpg": {
+  "title": "File:故宮南院願景館.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%95%85%E5%AE%AE%E5%8D%97%E9%99%A2%E9%A1%98%E6%99%AF%E9%A4%A8.jpg",
+  "author": "MediocreVisitor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "chiayi-npm-southern-branch_3.jpg": {
+  "title": "File:Southern Branch of the National Palace Museum Entrance slope.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Southern_Branch_of_the_National_Palace_Museum_Entrance_slope.jpg",
   "author": "B2322858",
   "license": "Public domain",
   "licenseUrl": ""
@@ -48,12 +202,54 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "chiayi-old-prison_1.jpg": {
+  "title": "File:2022年的嘉義舊監獄入口。.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2022%E5%B9%B4%E7%9A%84%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E7%8D%84%E5%85%A5%E5%8F%A3%E3%80%82.jpg",
+  "author": "Mrmarkertw",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-old-prison_2.jpg": {
+  "title": "File:嘉義舊監獄--張利聰.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E7%8D%84--%E5%BC%B5%E5%88%A9%E8%81%B0.jpg",
+  "author": "Cpc3711",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-old-prison_3.jpg": {
+  "title": "File:Old Chiayi Prison, Central Platform, Chiayi City (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Chiayi_Prison,_Central_Platform,_Chiayi_City_(Taiwan).jpg",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "chiayi-park_0.jpg": {
   "title": "File:Chia yi park wt.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Chia_yi_park_wt.JPG",
   "author": "No machine-readable author provided. Niceplaza~commonswiki assumed (based on copyright claims).",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "chiayi-park_1.jpg": {
+  "title": "File:Chiayi Park.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chiayi_Park.jpg",
+  "author": "Mearchan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "chiayi-park_2.jpg": {
+  "title": "File:嘉義公園小西湖夜景20180827.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%85%AC%E5%9C%92%E5%B0%8F%E8%A5%BF%E6%B9%96%E5%A4%9C%E6%99%AF20180827.jpg",
+  "author": "Shouji Hasegawa",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "chiayi-park_3.jpg": {
+  "title": "File:嘉義公園忠烈祠.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E7%BE%A9%E5%85%AC%E5%9C%92%E5%BF%A0%E7%83%88%E7%A5%A0.jpg",
+  "author": "Zu3612403",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "chiayi-wenhua-road-night-market_0.jpg": {
   "title": "File:嘉義文化路夜市.jpg",
@@ -62,6 +258,132 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "chiayi-wenhua-road-night-market_1.jpg": {
+  "title": "File:文化路夜市20180217.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%8C%96%E8%B7%AF%E5%A4%9C%E5%B8%8220180217.jpg",
+  "author": "Shouji Hasegawa",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "chiayi-wenhua-road-night-market_2.jpg": {
+  "title": "File:MercadodeSanJuandeDios.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MercadodeSanJuandeDios.jpg",
+  "author": "Christian Frausto Bernal from Tepic, Nayarit, MEXICO",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "chiayi-wenhua-road-night-market_3.jpg": {
+  "title": "File:Wenhua Road Night Market, Chiayi (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wenhua_Road_Night_Market,_Chiayi_(Taiwan).jpg",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hsinchu-beipu-old-street_0.jpg": {
+  "title": "File:北埔慈天宮正面照.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%9F%94%E6%85%88%E5%A4%A9%E5%AE%AE%E6%AD%A3%E9%9D%A2%E7%85%A7.jpg",
+  "author": "Outlookxp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hsinchu-city-god-temple_0.jpg": {
+  "title": "File:Hsinchu City God Temple-01.2023-11-21.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hsinchu_City_God_Temple-01.2023-11-21.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hsinchu-east-gate_0.jpg": {
+  "title": "File:North West part of East Gate in modern Hsinchu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:North_West_part_of_East_Gate_in_modern_Hsinchu.jpg",
+  "author": "No machine-readable author provided. Atinncnu assumed (based on copyright claims).",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "hsinchu-hukou-old-street_0.jpg": {
+  "title": "File:湖口老街 Hukou Old Street - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8F%A3%E8%80%81%E8%A1%97_Hukou_Old_Street_-_panoramio_(1).jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "hsinchu-leofoo-village_0.jpg": {
+  "title": "File:LeofooVillage MainEntrance Back.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LeofooVillage_MainEntrance_Back.jpg",
+  "author": "Rico Shen",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "hsinchu-neiwan-old-street_0.jpg": {
+  "title": "File:Neiwan Old Theatre.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Neiwan_Old_Theatre.jpg",
+  "author": "Yuriy kosygin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hsinchu-siangshan-wetland_0.jpg": {
+  "title": "File:退潮時的香山濕地.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%80%80%E6%BD%AE%E6%99%82%E7%9A%84%E9%A6%99%E5%B1%B1%E6%BF%95%E5%9C%B0.jpg",
+  "author": "寺人孟子",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hsinchu-smangus_0.jpg": {
+  "title": "File:Smangus.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Smangus.jpg",
+  "author": "Peellden",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hsinchu-zoo_0.jpg": {
+  "title": "File:New gate 1 of Hsinchu Zoo 2020.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:New_gate_1_of_Hsinchu_Zoo_2020.jpg",
+  "author": "Taiwania Justo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "hualien-liushidan-mountain_0.jpg": {
+  "title": "File:983, Taiwan, 花蓮縣富里鄉新興村 - panoramio (24).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:983,_Taiwan,_%E8%8A%B1%E8%93%AE%E7%B8%A3%E5%AF%8C%E9%87%8C%E9%84%89%E6%96%B0%E8%88%88%E6%9D%91_-_panoramio_(24).jpg",
+  "author": "徐月春",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "hualien-liyu-lake_0.jpg": {
+  "title": "File:Taiwan 2009 HuaLien Carp Lake FRD 5321.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_HuaLien_Carp_Lake_FRD_5321.jpg",
+  "author": "Fred Hsu ( Wikipedia:User:Fred Hsu on en.wikipedia )",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hualien-pine-garden_0.jpg": {
+  "title": "File:花蓮松園別館.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E8%93%AE%E6%9D%BE%E5%9C%92%E5%88%A5%E9%A4%A8.jpg",
+  "author": "王嘉新",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hualien-qingshui-cliff_0.jpg": {
+  "title": "File:Taiwan 2009 CingShui Cliffs on SuHua Highway FRD 6762 Pano Extracted.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_CingShui_Cliffs_on_SuHua_Highway_FRD_6762_Pano_Extracted.jpg",
+  "author": "Fred Hsu",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hualien-qixingtan_0.jpg": {
+  "title": "File:2004.02.01.七星潭 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2004.02.01.%E4%B8%83%E6%98%9F%E6%BD%AD_-_panoramio.jpg",
+  "author": "MickeyDisney",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "hualien-shitiping_0.jpg": {
+  "title": "File:Sunny sky over Shihtiping.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunny_sky_over_Shihtiping.jpg",
+  "author": "yudeLin",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
  "kaohsiung-cihou-lighthouse_0.jpg": {
   "title": "File:旗後燈塔.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%BE%8C%E7%87%88%E5%A1%94.JPG",
@@ -69,10 +391,52 @@
   "license": "Public domain",
   "licenseUrl": ""
  },
+ "kaohsiung-cihou-lighthouse_1.jpg": {
+  "title": "File:Cihou Lighthouse in Evening 20140508.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cihou_Lighthouse_in_Evening_20140508.jpg",
+  "author": "玄史生",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "kaohsiung-cihou-lighthouse_2.jpg": {
+  "title": "File:Cijin Island from Kaohsiung Lighthouse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cijin_Island_from_Kaohsiung_Lighthouse.jpg",
+  "author": "The Nature Box",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "kaohsiung-cihou-lighthouse_3.jpg": {
+  "title": "File:Kaohsiung Taiwan Kaohsiung-Lighthouse-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Taiwan_Kaohsiung-Lighthouse-01.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "kaohsiung-eda-theme-park_0.jpg": {
   "title": "File:E-Da Theme Park Monorail.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:E-Da_Theme_Park_Monorail.jpg",
   "author": "SSR2000",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kaohsiung-eda-theme-park_1.jpg": {
+  "title": "File:Super Star, Freak Out and KMG Booster, night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Super_Star,_Freak_Out_and_KMG_Booster,_night.jpg",
+  "author": "Unknown",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "kaohsiung-eda-theme-park_2.jpg": {
+  "title": "File:高雄市大樹區 義大遊樂世界 - panoramio (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A7%E6%A8%B9%E5%8D%80_%E7%BE%A9%E5%A4%A7%E9%81%8A%E6%A8%82%E4%B8%96%E7%95%8C_-_panoramio_(2).jpg",
+  "author": "Chi-Hung Lin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kaohsiung-eda-theme-park_3.jpg": {
+  "title": "File:高雄市大樹區 義大世界 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E5%B8%82%E5%A4%A7%E6%A8%B9%E5%8D%80_%E7%BE%A9%E5%A4%A7%E4%B8%96%E7%95%8C_-_panoramio.jpg",
+  "author": "Chi-Hung Lin",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
@@ -83,12 +447,54 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "kaohsiung-fo-guang-shan-buddha-museum_1.jpg": {
+  "title": "File:Full view of the Buddha Memorial Center.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_view_of_the_Buddha_Memorial_Center.jpg",
+  "author": "Yuan mdx",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "kaohsiung-fo-guang-shan-buddha-museum_2.jpg": {
+  "title": "File:佛陀紀念館-主殿.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8-%E4%B8%BB%E6%AE%BF.jpg",
+  "author": "雅婕",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-fo-guang-shan-buddha-museum_3.jpg": {
+  "title": "File:佛陀紀念館-大廳.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8-%E5%A4%A7%E5%BB%B3.jpg",
+  "author": "雅婕",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "kaohsiung-former-british-consulate_0.jpg": {
   "title": "File:Former British Consul's Residence at Takow, Former British Consulate at Takow - Kaohsiung (2026) - img 07.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Former_British_Consul%27s_Residence_at_Takow,_Former_British_Consulate_at_Takow_-_Kaohsiung_(2026)_-_img_07.jpg",
   "author": "Chainwit.",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "kaohsiung-former-british-consulate_1.jpg": {
+  "title": "File:Former British Consulate at Takao.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao.jpg",
+  "author": "clsung (@flickr)",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "kaohsiung-former-british-consulate_2.jpg": {
+  "title": "File:Former British Consulate at Takao at night 2026 03 27 184357.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takao_at_night_2026_03_27_184357.jpg",
+  "author": "The Nature Box",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "kaohsiung-former-british-consulate_3.jpg": {
+  "title": "File:Former British Consulate at Takow, Gushan Dist., Kaohsiung City (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Former_British_Consulate_at_Takow,_Gushan_Dist.,_Kaohsiung_City_(Taiwan).jpg",
+  "author": "Mk2010",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "kaohsiung-formosa-boulevard-station_0.jpg": {
   "title": "File:高雄捷運 MiNe-KissX 103-0064RG (3181388669).jpg",
@@ -97,10 +503,52 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  },
+ "kaohsiung-formosa-boulevard-station_1.jpg": {
+  "title": "File:Formosa Boulevard Station entrances at night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Formosa_Boulevard_Station_entrances_at_night.jpg",
+  "author": "大雄 汪",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "kaohsiung-formosa-boulevard-station_2.jpg": {
+  "title": "File:Exit 1, Formosa Boulevard Station 20221128.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Exit_1,_Formosa_Boulevard_Station_20221128.jpg",
+  "author": "Kevin765432",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-formosa-boulevard-station_3.jpg": {
+  "title": "File:Glassart in Formosa Boulevard Station.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Glassart_in_Formosa_Boulevard_Station.JPG",
+  "author": "Howard61313",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
  "kaohsiung-lotus-pond_0.jpg": {
   "title": "File:Kaohsiung Lianchitan ( WEI, WAN-CHEN ).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Lianchitan_(_WEI,_WAN-CHEN_).jpg",
   "author": "WEI, WAN-CHEN（魏琬臻）",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-lotus-pond_1.jpg": {
+  "title": "File:Lotus Pond, Kaohsiung.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lotus_Pond,_Kaohsiung.jpg",
+  "author": "高雄旅遊網",
+  "license": "Attribution",
+  "licenseUrl": ""
+ },
+ "kaohsiung-lotus-pond_2.jpg": {
+  "title": "File:Kaohsiung Taiwan Kaohsiung-Confucius-Temple-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Taiwan_Kaohsiung-Confucius-Temple-01.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kaohsiung-lotus-pond_3.jpg": {
+  "title": "File:蓮池潭北極亭.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%93%AE%E6%B1%A0%E6%BD%AD%E5%8C%97%E6%A5%B5%E4%BA%AD.jpg",
+  "author": "Sean Chiu",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
@@ -111,12 +559,54 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
  },
+ "kaohsiung-pier-2-art-center_1.jpg": {
+  "title": "File:LiveWarehouse Kaohsiung.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LiveWarehouse_Kaohsiung.jpg",
+  "author": "ABOVE THE SKY",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-pier-2-art-center_2.jpg": {
+  "title": "File:202407 Buntings of the Pier-2 Art Center, Kaohsiung.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:202407_Buntings_of_the_Pier-2_Art_Center,_Kaohsiung.jpg",
+  "author": "Jonashtand",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-pier-2-art-center_3.jpg": {
+  "title": "File:20160706 Hamasen Museum of Taiwan Railway IMG 1993.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20160706_Hamasen_Museum_of_Taiwan_Railway_IMG_1993.jpg",
+  "author": "Tze Chiang Hao",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "kaohsiung-qishan-old-street_0.jpg": {
   "title": "File:Tourists walking along the old street in Cishan.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Tourists_walking_along_the_old_street_in_Cishan.jpg",
   "author": "LWYang",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "kaohsiung-qishan-old-street_1.jpg": {
+  "title": "File:旗山老街.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%B1%B1%E8%80%81%E8%A1%97.jpg",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kaohsiung-qishan-old-street_2.jpg": {
+  "title": "File:旗山老街 Qishan Old Street - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%B1%B1%E8%80%81%E8%A1%97_Qishan_Old_Street_-_panoramio.jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "kaohsiung-qishan-old-street_3.jpg": {
+  "title": "File:旗山亭仔腳外觀.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%97%E5%B1%B1%E4%BA%AD%E4%BB%94%E8%85%B3%E5%A4%96%E8%A7%80.jpg",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "kaohsiung-weiwuying_0.jpg": {
   "title": "File:Wei-Wu-Ying Center for the Arts 01.jpg",
@@ -125,12 +615,355 @@
   "license": "Attribution",
   "licenseUrl": ""
  },
+ "kaohsiung-weiwuying_1.jpg": {
+  "title": "File:20181013 衛武營國家藝術文化中心開幕啟用典禮.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20181013_%E8%A1%9B%E6%AD%A6%E7%87%9F%E5%9C%8B%E5%AE%B6%E8%97%9D%E8%A1%93%E6%96%87%E5%8C%96%E4%B8%AD%E5%BF%83%E9%96%8B%E5%B9%95%E5%95%9F%E7%94%A8%E5%85%B8%E7%A6%AE.jpg",
+  "author": "Joan Huang of 總統府",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "kaohsiung-weiwuying_2.jpg": {
+  "title": "File:Pipe Organ of National Kaohsiung Center for the Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipe_Organ_of_National_Kaohsiung_Center_for_the_Arts.jpg",
+  "author": "Jimmy3357569",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kaohsiung-weiwuying_3.jpg": {
+  "title": "File:The seats area of Weiwuying Opera House.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_seats_area_of_Weiwuying_Opera_House.jpg",
+  "author": "Sean Chiu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "keelung-baimiweng-fort_0.jpg": {
+  "title": "File:Baimiwong fort (白米甕砲台) (11313783914).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baimiwong_fort_(%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0)_(11313783914).jpg",
+  "author": "Alexander Synaptic from Toronto, Canada",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "keelung-heping-island_0.jpg": {
+  "title": "File:2020 Île HePing et le phare de QiuZiShan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2020_%C3%8Ele_HePing_et_le_phare_de_QiuZiShan.jpg",
+  "author": "Taiwankengo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "keelung-miaokou-night-market_0.jpg": {
+  "title": "File:2017-07-15 Keelung Miaokou Night Market 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2017-07-15_Keelung_Miaokou_Night_Market_02.jpg",
+  "author": "Felix Filnkoessl",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "keelung-zhengbin-fishing-port_0.jpg": {
+  "title": "File:Zhengbin Fishing Port 正濱漁港.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhengbin_Fishing_Port_%E6%AD%A3%E6%BF%B1%E6%BC%81%E6%B8%AF.jpg",
+  "author": "毛貓大少爺",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "kinmen-bada-tower_0.jpg": {
+  "title": "File:Badalouzi 20150103.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Badalouzi_20150103.JPG",
+  "author": "BreakdownDiode",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kinmen-chen-jinglan-mansion_0.jpg": {
+  "title": "File:金門 陳景蘭洋樓.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E9%96%80_%E9%99%B3%E6%99%AF%E8%98%AD%E6%B4%8B%E6%A8%93.jpg",
+  "author": "Shuzhenlee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kinmen-folk-culture-village_0.jpg": {
+  "title": "File:山后民俗村 - Shanhou Folk Culture Village - 2014.09 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E5%90%8E%E6%B0%91%E4%BF%97%E6%9D%91_-_Shanhou_Folk_Culture_Village_-_2014.09_-_panoramio.jpg",
+  "author": "rheins",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "kinmen-guningtou-battle-museum_0.jpg": {
+  "title": "File:古宁头战史馆 - Guningtou War Museum - 2014.05 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%88%98%E5%8F%B2%E9%A6%86_-_Guningtou_War_Museum_-_2014.05_-_panoramio.jpg",
+  "author": "rheins",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "kinmen-zhaishan-tunnel_0.jpg": {
+  "title": "File:Zhaishan Tunnel DSC 3378.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zhaishan_Tunnel_DSC_3378.jpg",
+  "author": "P95521708",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "ludao-white-terror-memorial-park_0.jpg": {
+  "title": "File:Green Island Human Rights Memorial Park 2008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Green_Island_Human_Rights_Memorial_Park_2008.jpg",
+  "author": "A-giâu",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "matsu-beihai-tunnel_0.jpg": {
+  "title": "File:Beihai Military Tunnel 北海坑道 - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beihai_Military_Tunnel_%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93_-_panoramio_(1).jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "matsu-dongju-lighthouse_0.jpg": {
+  "title": "File:東莒島燈塔..DSC 5272.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E8%8E%92%E5%B3%B6%E7%87%88%E5%A1%94..DSC_5272.jpg",
+  "author": "顏錫沂2",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "matsu-dongyong-lighthouse_0.jpg": {
+  "title": "File:Tungyin Tao Lighthouse.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tungyin_Tao_Lighthouse.jpg",
+  "author": "Ying-lung LU",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "matsu-qinbi-village_0.jpg": {
+  "title": "File:Qinbi Village 芹壁村 - panoramio (5).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Qinbi_Village_%E8%8A%B9%E5%A3%81%E6%9D%91_-_panoramio_(5).jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "miaoli-baishatun-gongtian-temple_0.jpg": {
+  "title": "File:白沙屯拱天宮正面照.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%B2%99%E5%B1%AF%E6%8B%B1%E5%A4%A9%E5%AE%AE%E6%AD%A3%E9%9D%A2%E7%85%A7.jpg",
+  "author": "Outlookxp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "miaoli-hakka-round-house_0.jpg": {
+  "title": "File:Hakka Round House, Houlong Township, Miaoli County outside overview 20150507.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hakka_Round_House,_Houlong_Township,_Miaoli_County_outside_overview_20150507.jpg",
+  "author": "Bunkichi Chang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "miaoli-longteng-bridge_0.jpg": {
+  "title": "File:苗栗魚藤坪斷橋.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E9%AD%9A%E8%97%A4%E5%9D%AA%E6%96%B7%E6%A9%8B.jpg",
+  "author": "使用canva調整色調明暗",
+  "license": "Public domain",
+  "licenseUrl": ""
+ },
+ "miaoli-nanzhuang-old-street_0.jpg": {
+  "title": "File:南庄洗衫坑.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%BA%84%E6%B4%97%E8%A1%AB%E5%9D%91.jpg",
+  "author": "丘崈",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "miaoli-shengxing-station_0.jpg": {
+  "title": "File:TRA Shengsing Station Frontal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TRA_Shengsing_Station_Frontal.jpg",
+  "author": "SElefant",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "miaoli-taian-hot-springs_0.jpg": {
+  "title": "File:Entrance to the Taian Hot Spring.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Taian_Hot_Spring.jpg",
+  "author": "Neeson Hsu",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "nantou-checheng_0.jpg": {
+  "title": "File:TRA Checheng Station and visitors 20070916.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TRA_Checheng_Station_and_visitors_20070916.jpg",
+  "author": "Bakkai",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "nantou-chung-tai-chan-monastery_0.jpg": {
+  "title": "File:中台禪寺 Chung Tai Chan Monastery - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8F%B0%E7%A6%AA%E5%AF%BA_Chung_Tai_Chan_Monastery_-_panoramio.jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "nantou-cingjing-farm_0.jpg": {
+  "title": "File:Evergreen grassland.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Evergreen_grassland.jpg",
+  "author": "Extremes Tim from Taiwan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "nantou-formosan-aboriginal-culture-village_0.jpg": {
+  "title": "File:Culture Square of Formosan Aboriginal Culture Village 01 20260210.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Culture_Square_of_Formosan_Aboriginal_Culture_Village_01_20260210.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "nantou-hehuanshan_0.jpg": {
+  "title": "File:Hehuanshan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hehuanshan.jpg",
+  "author": "Francisco Carin 范凱令",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "nantou-jiji-station_0.jpg": {
+  "title": "File:Jiji station.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Jiji_station.JPG",
+  "author": "Takoradee~commonswiki",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "nantou-sun-moon-lake_0.jpg": {
+  "title": "File:日月潭日出.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E6%BD%AD%E6%97%A5%E5%87%BA.JPG",
+  "author": "tksteven",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "nantou-xitou-nature-education-area_0.jpg": {
+  "title": "File:溪頭自然教育園區 Xitou Natural Education Park - panoramio (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%BA%AA%E9%A0%AD%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E5%9C%92%E5%8D%80_Xitou_Natural_Education_Park_-_panoramio_(1).jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "new-taipei-fort-san-domingo_0.jpg": {
+  "title": "File:紅毛城之美.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg",
+  "author": "Sdfery",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "new-taipei-fulong-beach_0.jpg": {
+  "title": "File:Hohaiyan 2006 Smaller Band Shell Fulong Beach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hohaiyan_2006_Smaller_Band_Shell_Fulong_Beach.jpg",
+  "author": "KasugaHuang",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "new-taipei-gold-museum_0.jpg": {
+  "title": "File:Gold Museum at Jiufen Taiwan 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_Museum_at_Jiufen_Taiwan_01.jpg",
+  "author": "CT Snow",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "new-taipei-houtong-cat-village_0.jpg": {
+  "title": "File:Houtong Cat Bridge.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Houtong_Cat_Bridge.JPG",
+  "author": "SSR2000",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "new-taipei-jiufen_0.jpg": {
+  "title": "File:180124 Jiufen, Taiwan 九份.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:180124_Jiufen,_Taiwan_%E4%B9%9D%E4%BB%BD.jpg",
+  "author": "Gregg Tavares from Stanton, California",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "new-taipei-lin-family-garden_0.jpg": {
+  "title": "File:林家花園一景.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%AE%B6%E8%8A%B1%E5%9C%92%E4%B8%80%E6%99%AF.jpg",
+  "author": "Art PH Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "new-taipei-sanxia-zushi-temple_0.jpg": {
+  "title": "File:Sansia IMG 1765.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Sansia_IMG_1765.JPG",
+  "author": "Benjiho",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "new-taipei-shifen-waterfall_0.jpg": {
+  "title": "File:ShiFengWaterFall 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ShiFengWaterFall_002.jpg",
+  "author": "The original uploader was Weihao.chiu at Chinese Wikipedia .",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "new-taipei-wulai-waterfall_0.jpg": {
+  "title": "File:Huka Falls.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Huka_Falls.jpg",
+  "author": "Avenue",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "new-taipei-yehliu-geopark_0.jpg": {
+  "title": "File:Yehliu, northern part.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yehliu,_northern_part.jpg",
+  "author": "Jiekeren",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "new-taipei-yingge-ceramics-museum_0.jpg": {
+  "title": "File:新北市立鶯歌陶瓷博物館 20220826.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8_20220826.jpg",
+  "author": "氏子",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "penghu-double-heart-stone-weir_0.jpg": {
+  "title": "File:Double-Heart of Stacked Stones 20150721.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Double-Heart_of_Stacked_Stones_20150721.jpg",
+  "author": "Zeze0729",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "penghu-tianhou-temple_0.jpg": {
+  "title": "File:Penghu Tianhougong 20150618.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Penghu_Tianhougong_20150618.jpg",
+  "author": "Wei-Te Wong",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "penghu-wangan-huazhai_0.jpg": {
+  "title": "File:中社古厝.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E7%A4%BE%E5%8F%A4%E5%8E%9D.JPG",
+  "author": "Issac957",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "penghu-yuwengdao-lighthouse_0.jpg": {
+  "title": "File:漁翁島燈塔 01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%BC%81%E7%BF%81%E5%B3%B6%E7%87%88%E5%A1%94_01.JPG",
+  "author": "Jill11tw",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "pingtung-dapeng-bay_0.jpg": {
   "title": "File:VR影片攝製案照片《印象》屏東 鵬灣跨海大橋01 (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:VR%E5%BD%B1%E7%89%87%E6%94%9D%E8%A3%BD%E6%A1%88%E7%85%A7%E7%89%87%E3%80%8A%E5%8D%B0%E8%B1%A1%E3%80%8B%E5%B1%8F%E6%9D%B1_%E9%B5%AC%E7%81%A3%E8%B7%A8%E6%B5%B7%E5%A4%A7%E6%A9%8B01_(cropped).jpg",
   "author": "觀光局資訊室",
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "pingtung-dapeng-bay_1.jpg": {
+  "title": "File:日月潭日出.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%88%E6%BD%AD%E6%97%A5%E5%87%BA.JPG",
+  "author": "tksteven",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "pingtung-dapeng-bay_2.jpg": {
+  "title": "File:大鵬灣內的紅樹林渠.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%B5%AC%E7%81%A3%E5%85%A7%E7%9A%84%E7%B4%85%E6%A8%B9%E6%9E%97%E6%B8%A0.jpg",
+  "author": "雅婕",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-dapeng-bay_3.jpg": {
+  "title": "File:右岸濕地公園.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B3%E5%B2%B8%E6%BF%95%E5%9C%B0%E5%85%AC%E5%9C%92.jpg",
+  "author": "TimChen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "pingtung-eluanbi-lighthouse_0.jpg": {
   "title": "File:Eluanbi Lighthouse 20240918-3.jpg",
@@ -139,12 +972,54 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "pingtung-eluanbi-lighthouse_1.jpg": {
+  "title": "File:Eluanbi Lighthouse Kenting National Park-ID9286.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eluanbi_Lighthouse_Kenting_National_Park-ID9286.jpg",
+  "author": "Xavier Berlioux",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-eluanbi-lighthouse_2.jpg": {
+  "title": "File:鵝鑾鼻燈塔之附屬建築物 ─ 崗哨.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%B5%9D%E9%91%BE%E9%BC%BB%E7%87%88%E5%A1%94%E4%B9%8B%E9%99%84%E5%B1%AC%E5%BB%BA%E7%AF%89%E7%89%A9_%E2%94%80_%E5%B4%97%E5%93%A8.jpg",
+  "author": "WEI, WAN-CHEN（魏琬臻）",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-eluanbi-lighthouse_3.jpg": {
+  "title": "File:鵝鑾鼻燈塔 屏東縣 歷史建築燈塔 Venation 1.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%B5%9D%E9%91%BE%E9%BC%BB%E7%87%88%E5%A1%94_%E5%B1%8F%E6%9D%B1%E7%B8%A3_%E6%AD%B7%E5%8F%B2%E5%BB%BA%E7%AF%89%E7%87%88%E5%A1%94_Venation_1.JPG",
+  "author": "Venation",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "pingtung-hengchun-old-town_0.jpg": {
   "title": "File:恆春古城.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E6%81%86%E6%98%A5%E5%8F%A4%E5%9F%8E.jpg",
   "author": "李順發",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-hengchun-old-town_1.jpg": {
+  "title": "File:恆春縣城城垣.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%81%86%E6%98%A5%E7%B8%A3%E5%9F%8E%E5%9F%8E%E5%9E%A3.JPG",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pingtung-hengchun-old-town_2.jpg": {
+  "title": "File:Hengchun-Township Taiwan Hengchun-Town-Wall-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hengchun-Township_Taiwan_Hengchun-Town-Wall-01.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pingtung-hengchun-old-town_3.jpg": {
+  "title": "File:恆春縣城城垣砲口.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%81%86%E6%98%A5%E7%B8%A3%E5%9F%8E%E5%9F%8E%E5%9E%A3%E7%A0%B2%E5%8F%A3.JPG",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "pingtung-kenting-national-park_0.jpg": {
   "title": "File:Maobitou Cape 01.jpg",
@@ -153,12 +1028,54 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "pingtung-kenting-national-park_1.jpg": {
+  "title": "File:Nanwan (South Bay).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nanwan_(South_Bay).jpg",
+  "author": "kudumomo",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "pingtung-kenting-national-park_2.jpg": {
+  "title": "File:Hengchun-Township Taiwan Southernmost-Point-of-Taiwan-01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hengchun-Township_Taiwan_Southernmost-Point-of-Taiwan-01.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pingtung-kenting-national-park_3.jpg": {
+  "title": "File:Eluanbi Lighthouse 20240918-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eluanbi_Lighthouse_20240918-3.jpg",
+  "author": "Suicasmo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "pingtung-national-museum-marine-biology_0.jpg": {
   "title": "File:ROC-NMMBA Open Ocean Aquarium 20160515b.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:ROC-NMMBA_Open_Ocean_Aquarium_20160515b.jpg",
   "author": "Chi-Hung Lin",
   "license": "CC BY-SA 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "pingtung-national-museum-marine-biology_1.jpg": {
+  "title": "File:國立海洋生物博物館入口.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E6%B5%B7%E6%B4%8B%E7%94%9F%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%85%A5%E5%8F%A3.jpg",
+  "author": "丘崈",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "pingtung-national-museum-marine-biology_2.jpg": {
+  "title": "File:國立海洋生物博物館水族實驗中心.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E6%B5%B7%E6%B4%8B%E7%94%9F%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%B0%B4%E6%97%8F%E5%AF%A6%E9%A9%97%E4%B8%AD%E5%BF%83.jpg",
+  "author": "CKC1453",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-national-museum-marine-biology_3.jpg": {
+  "title": "File:國立海洋生物博物館牡蠣養殖缸布氏鯧鯵.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E6%B5%B7%E6%B4%8B%E7%94%9F%E7%89%A9%E5%8D%9A%E7%89%A9%E9%A4%A8%E7%89%A1%E8%A0%A3%E9%A4%8A%E6%AE%96%E7%BC%B8%E5%B8%83%E6%B0%8F%E9%AF%A7%E9%AF%B5.jpg",
+  "author": "Lu920815",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "pingtung-sichongxi-hot-spring_0.jpg": {
   "title": "File:Sichongxi hot spring IMG 0856.jpg",
@@ -167,12 +1084,61 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "pingtung-sichongxi-hot-spring_1.jpg": {
+  "title": "File:四重溪溫泉吉祥物.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E9%87%8D%E6%BA%AA%E6%BA%AB%E6%B3%89%E5%90%89%E7%A5%A5%E7%89%A9.jpg",
+  "author": "S8321414",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-sichongxi-hot-spring_2.jpg": {
+  "title": "File:四重溪與福安大橋.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E9%87%8D%E6%BA%AA%E8%88%87%E7%A6%8F%E5%AE%89%E5%A4%A7%E6%A9%8B.jpg",
+  "author": "Outlookxp",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "pingtung-sichongxi-hot-spring_3.jpg": {
+  "title": "File:Mount Yu Shan - Taiwan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mount_Yu_Shan_-_Taiwan.jpg",
+  "author": "Kailing3",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
  "pingtung-xiaoliuqiu_0.jpg": {
   "title": "File:花瓶石.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E7%93%B6%E7%9F%B3.JPG",
   "author": "Jessepylin",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pingtung-xiaoliuqiu_1.jpg": {
+  "title": "File:自大鵬灣遠眺小琉球.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%87%AA%E5%A4%A7%E9%B5%AC%E7%81%A3%E9%81%A0%E7%9C%BA%E5%B0%8F%E7%90%89%E7%90%83.JPG",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "pingtung-xiaoliuqiu_2.jpg": {
+  "title": "File:花瓶岩.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E7%93%B6%E5%B2%A9.jpg",
+  "author": "吉爾",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "pingtung-xiaoliuqiu_3.jpg": {
+  "title": "File:Biyun Temple Liuqiu.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Biyun_Temple_Liuqiu.jpg",
+  "author": "Philipxd",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taichung-dajia-jenn-lann-temple_0.jpg": {
+  "title": "File:Dajia Jenn Lann Temple-02.2024-08-27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dajia_Jenn_Lann_Temple-02.2024-08-27.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "taichung-gaomei-wetlands_0.jpg": {
   "title": "File:高美濕地濱海區域.jpg",
@@ -201,6 +1167,13 @@
   "author": "Maggie Chou",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "taichung-lihpao-land_0.jpg": {
+  "title": "File:View of Lihpao Land.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Lihpao_Land.jpg",
+  "author": "Yuriy kosygin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "taichung-miyahara_0.jpg": {
   "title": "File:Miyahara Eye Hospital in March 2026.jpg",
@@ -314,10 +1287,45 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "taichung-wufeng-lin-family-mansion_0.jpg": {
+  "title": "File:霧峰林家將軍府.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%9C%A7%E5%B3%B0%E6%9E%97%E5%AE%B6%E5%B0%87%E8%BB%8D%E5%BA%9C.jpg",
+  "author": "Fcuk1203",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "taichung-wuling-farm_0.jpg": {
+  "title": "File:Grey-cheeked Fulvetta at Wuling Farm 20080110.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grey-cheeked_Fulvetta_at_Wuling_Farm_20080110.jpg",
+  "author": "Robert tdc",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
  "tainan-anping-old-fort_0.jpg": {
   "title": "File:Tainan Taiwan Fort-Zeelandia-01.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Fort-Zeelandia-01.jpg",
   "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-anping-old-fort_1.jpg": {
+  "title": "File:臺南市安平區安平古堡與臺灣城殘蹟.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E5%AE%89%E5%B9%B3%E5%8F%A4%E5%A0%A1%E8%88%87%E8%87%BA%E7%81%A3%E5%9F%8E%E6%AE%98%E8%B9%9F.jpg",
+  "author": "Lin Wen Hung",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-anping-old-fort_2.jpg": {
+  "title": "File:Tainan Taiwan Fort-Zeelandia-03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Fort-Zeelandia-03.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-anping-old-fort_3.jpg": {
+  "title": "File:安平古堡之美.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B9%B3%E5%8F%A4%E5%A0%A1%E4%B9%8B%E7%BE%8E.jpg",
+  "author": "王崎",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
@@ -328,6 +1336,27 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "tainan-chihkan-tower_1.jpg": {
+  "title": "File:台南 赤崁樓.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8D%97_%E8%B5%A4%E5%B4%81%E6%A8%93.jpg",
+  "author": "Tess1223",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-chihkan-tower_2.jpg": {
+  "title": "File:Tainan Taiwan Fort-Provintia-05.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tainan_Taiwan_Fort-Provintia-05.jpg",
+  "author": "Photo by CEphoto, Uwe Aranas or alternatively © CEphoto, Uwe Aranas",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-chihkan-tower_3.jpg": {
+  "title": "File:Fort Provintia (Chihkan Tower), Wengchang Pavilion, Tainan City (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fort_Provintia_(Chihkan_Tower),_Wengchang_Pavilion,_Tainan_City_(Taiwan).jpg",
+  "author": "Mkoo2010",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "tainan-chimei-museum_0.jpg": {
   "title": "File:Chimei museum1.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Chimei_museum1.jpg",
@@ -335,9 +1364,51 @@
   "license": "Public domain",
   "licenseUrl": ""
  },
+ "tainan-chimei-museum_1.jpg": {
+  "title": "File:20250718奇美博物館.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:20250718%E5%A5%87%E7%BE%8E%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+  "author": "Adece033090",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "tainan-chimei-museum_2.jpg": {
+  "title": "File:2023年奇美博物館內部 20.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2023%E5%B9%B4%E5%A5%87%E7%BE%8E%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%85%A7%E9%83%A8_20.jpg",
+  "author": "Mrmarkertw",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "tainan-chimei-museum_3.jpg": {
+  "title": "File:Interiors of the Chi Mei Museum-01.2023-07-14.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interiors_of_the_Chi_Mei_Museum-01.2023-07-14.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "tainan-guanziling-hot-spring_0.jpg": {
   "title": "File:Guan-Zi-Ling Toong Mao Spa Resort 20170528.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Guan-Zi-Ling_Toong_Mao_Spa_Resort_20170528.jpg",
+  "author": "Kamakura",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-guanziling-hot-spring_1.jpg": {
+  "title": "File:Guanzihling Valley RoadLoop2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Guanzihling_Valley_RoadLoop2.JPG",
+  "author": "User: (WT-shared) Jpatokal at wts wikivoyage",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-guanziling-hot-spring_2.jpg": {
+  "title": "File:水火同源.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E7%81%AB%E5%90%8C%E6%BA%90.JPG",
+  "author": "Outlookxp",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-guanziling-hot-spring_3.jpg": {
+  "title": "File:Guanziling 07.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guanziling_07.jpg",
   "author": "Kamakura",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -349,9 +1420,51 @@
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
+ "tainan-nankunshen-temple_1.jpg": {
+  "title": "File:南鯤鯓代天府祈福與香爐.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%AF%A4%E9%AF%93%E4%BB%A3%E5%A4%A9%E5%BA%9C%E7%A5%88%E7%A6%8F%E8%88%87%E9%A6%99%E7%88%90.jpg",
+  "author": "Guan Zhen Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-nankunshen-temple_2.jpg": {
+  "title": "File:Nankunshen Temple, Dragon Roof Sculpture of Jade Emperor Shrine (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nankunshen_Temple,_Dragon_Roof_Sculpture_of_Jade_Emperor_Shrine_(Taiwan).jpg",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-nankunshen-temple_3.jpg": {
+  "title": "File:Nankunshen Temple, Jade Emperor Shrine (Taiwan).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nankunshen_Temple,_Jade_Emperor_Shrine_(Taiwan).jpg",
+  "author": "Mk2010",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "tainan-national-museum-taiwan-history_0.jpg": {
   "title": "File:國立臺灣歷史博物館 01.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_01.jpg",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-national-museum-taiwan-history_1.jpg": {
+  "title": "File:國立臺灣歷史博物館.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8.jpg",
+  "author": "Fcuk1203",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tainan-national-museum-taiwan-history_2.jpg": {
+  "title": "File:臺史博湖畔圖書館.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E5%8F%B2%E5%8D%9A%E6%B9%96%E7%95%94%E5%9C%96%E6%9B%B8%E9%A4%A8.jpg",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-national-museum-taiwan-history_3.jpg": {
+  "title": "File:國立臺灣歷史博物館 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_02.jpg",
   "author": "Pbdragonwang",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -363,6 +1476,27 @@
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
  },
+ "tainan-qigu-salt-mountain_1.jpg": {
+  "title": "File:七股鹽山.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E8%82%A1%E9%B9%BD%E5%B1%B1.jpg",
+  "author": "月亮灣",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-qigu-salt-mountain_2.jpg": {
+  "title": "File:Salt Mountain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salt_Mountain.jpg",
+  "author": "tommy.lan",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "tainan-qigu-salt-mountain_3.jpg": {
+  "title": "File:Salt Mountain,Chigu,Tainan,Taiwan 台灣台南七股鹽山 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salt_Mountain,Chigu,Tainan,Taiwan_%E5%8F%B0%E7%81%A3%E5%8F%B0%E5%8D%97%E4%B8%83%E8%82%A1%E9%B9%BD%E5%B1%B1_-_panoramio.jpg",
+  "author": "The Erica Chang",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
  "tainan-sicao-green-tunnel_0.jpg": {
   "title": "File:Sihcao Green Tunnel.JPG",
   "page": "https://commons.wikimedia.org/wiki/File:Sihcao_Green_Tunnel.JPG",
@@ -370,12 +1504,54 @@
   "license": "CC BY-SA 1.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0"
  },
+ "tainan-sicao-green-tunnel_1.jpg": {
+  "title": "File:四草大眾廟 Sicao Dazhong Temple - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E8%8D%89%E5%A4%A7%E7%9C%BE%E5%BB%9F_Sicao_Dazhong_Temple_-_panoramio.jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "tainan-sicao-green-tunnel_2.jpg": {
+  "title": "File:Sicao Dazhong Temple 四草大眾廟 - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sicao_Dazhong_Temple_%E5%9B%9B%E8%8D%89%E5%A4%A7%E7%9C%BE%E5%BB%9F_-_panoramio.jpg",
+  "author": "lienyuan lee",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "tainan-sicao-green-tunnel_3.jpg": {
+  "title": "File:四草大眾廟.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E8%8D%89%E5%A4%A7%E7%9C%BE%E5%BB%9F.JPG",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "tainan-wushantou-reservoir_0.jpg": {
-  "title": "File:Coral Lake Tainan from airplane window.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Coral_Lake_Tainan_from_airplane_window.JPG",
-  "author": "Koika",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  "title": "File:烏山頭水庫內深處二.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%83%8F%E5%B1%B1%E9%A0%AD%E6%B0%B4%E5%BA%AB%E5%85%A7%E6%B7%B1%E8%99%95%E4%BA%8C.jpg",
+  "author": "Guanting Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-wushantou-reservoir_1.jpg": {
+  "title": "File:烏山頭水庫內深處二.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%83%8F%E5%B1%B1%E9%A0%AD%E6%B0%B4%E5%BA%AB%E5%85%A7%E6%B7%B1%E8%99%95%E4%BA%8C.jpg",
+  "author": "Guanting Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-wushantou-reservoir_2.jpg": {
+  "title": "File:烏山頭水庫內深處一.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%83%8F%E5%B1%B1%E9%A0%AD%E6%B0%B4%E5%BA%AB%E5%85%A7%E6%B7%B1%E8%99%95%E4%B8%80.jpg",
+  "author": "Guanting Chen",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "tainan-wushantou-reservoir_3.jpg": {
+  "title": "File:烏山頭水庫舊放水口.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%83%8F%E5%B1%B1%E9%A0%AD%E6%B0%B4%E5%BA%AB%E8%88%8A%E6%94%BE%E6%B0%B4%E5%8F%A3.JPG",
+  "author": "Pbdragonwang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "taipei-101_0.jpg": {
   "title": "File:Taipei, November 25, 2024 - 008.jpg",
@@ -405,6 +1581,20 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "taipei-beitou-thermal-valley_0.jpg": {
+  "title": "File:Beitou Hell Valley 20220623 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beitou_Hell_Valley_20220623_01.jpg",
+  "author": "台北旅遊網",
+  "license": "Attribution",
+  "licenseUrl": ""
+ },
+ "taipei-bishanyan_0.jpg": {
+  "title": "File:Bishanyan Photoed from Mingquan Bridge 20120717b (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bishanyan_Photoed_from_Mingquan_Bridge_20120717b_(cropped).jpg",
+  "author": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "taipei-chiang-kai-shek-memorial-hall_0.jpg": {
   "title": "File:Chiang Kai-shek memorial amk.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg",
@@ -433,6 +1623,13 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "taipei-daan-forest-park_0.jpg": {
+  "title": "File:Daan Park Ecological Pool West Zone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Daan_Park_Ecological_Pool_West_Zone.jpg",
+  "author": "玄史生",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
  "taipei-dihua-street_0.jpg": {
   "title": "File:Buildings along Dihua Street 07.23 (2).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Buildings_along_Dihua_Street_07.23_(2).jpg",
@@ -447,6 +1644,13 @@
   "license": "CC BY 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
  },
+ "taipei-grand-hotel_0.jpg": {
+  "title": "File:圓山飯店1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%9C%93%E5%B1%B1%E9%A3%AF%E5%BA%971.jpg",
+  "author": "Sdfery",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
  "taipei-longshan-temple_0.jpg": {
   "title": "File:台北市艋舺龍山寺.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E5%8C%97%E5%B8%82%E8%89%8B%E8%88%BA%E9%BE%8D%E5%B1%B1%E5%AF%BA.jpg",
@@ -458,6 +1662,20 @@
   "title": "File:Bangka Lungshan Temple (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Bangka_Lungshan_Temple_(cropped).jpg",
   "author": "台北旅遊網",
+  "license": "Attribution",
+  "licenseUrl": ""
+ },
+ "taipei-maokong_0.jpg": {
+  "title": "File:貓空壺穴.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%B2%93%E7%A9%BA%E5%A3%BA%E7%A9%B4.JPG",
+  "author": "Outlookxp",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "taipei-music-center_0.jpg": {
+  "title": "File:Taipei Music Center Concert Hall.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Music_Center_Concert_Hall.jpg",
+  "author": "臺北旅遊網",
   "license": "Attribution",
   "licenseUrl": ""
  },
@@ -488,5 +1706,166 @@
   "author": "Jirka Matousek",
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "taipei-qingtiangang_0.jpg": {
+  "title": "File:擎天崗大草原.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%93%8E%E5%A4%A9%E5%B4%97%E5%A4%A7%E8%8D%89%E5%8E%9F.jpg",
+  "author": "Willy1018",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taipei-raohe-night-market_0.jpg": {
+  "title": "File:East Entrance of Raohe Street Night Market 20060118 night.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg",
+  "author": "Fauzty",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taipei-zoo_0.jpg": {
+  "title": "File:Taipei Zoo Entrance.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Taipei_Zoo_Entrance.jpg",
+  "author": "Yu tptw",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taitung-luye-highland_0.jpg": {
+  "title": "File:2010 07 17660 6255 Luye Township, Taiwan, Parks.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:2010_07_17660_6255_Luye_Township,_Taiwan,_Parks.JPG",
+  "author": "Lord Koxinga",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "taitung-mr-brown-avenue_0.jpg": {
+  "title": "File:Mr. Brown Avenue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue.jpg",
+  "author": "Jiashiang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "taitung-museum-of-prehistory_0.jpg": {
+  "title": "File:National Museum of Prehistory, Taitung 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Prehistory,_Taitung_02.jpg",
+  "author": "Kdm852",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taitung-sanxiantai_0.jpg": {
+  "title": "File:Sansiantai Bridge 02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sansiantai_Bridge_02.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "taitung-zhiben-hot-spring_0.jpg": {
+  "title": "File:Jhihben River.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jhihben_River.jpg",
+  "author": "Original uploader was Koika at zh.wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "taoyuan-baishajia-lighthouse_0.jpg": {
+  "title": "File:白沙岬燈塔入口.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%B2%99%E5%B2%AC%E7%87%88%E5%A1%94%E5%85%A5%E5%8F%A3.jpg",
+  "author": "寺人孟子",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taoyuan-daxi-old-street_0.jpg": {
+  "title": "File:Daxi Old Street 20120316.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Daxi_Old_Street_20120316.jpg",
+  "author": "MiNe",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "taoyuan-shrine_0.jpg": {
+  "title": "File:WorshipHallOfTouyanMartyrsShirne.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WorshipHallOfTouyanMartyrsShirne.jpg",
+  "author": "Kagami",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "taoyuan-window-on-china_0.jpg": {
+  "title": "File:TW Win-On-China fdr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TW_Win-On-China_fdr.jpg",
+  "author": "YSFD",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+ },
+ "taoyuan-xpark_0.jpg": {
+  "title": "File:Interior of Xpark- 05.2024-06-11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Interior_of_Xpark-_05.2024-06-11.jpg",
+  "author": "阿道",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "yilan-guishan-island_0.jpg": {
+  "title": "File:龜山戴帽-攝影者吳裕隆.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E9%BE%9C%E5%B1%B1%E6%88%B4%E5%B8%BD-%E6%94%9D%E5%BD%B1%E8%80%85%E5%90%B3%E8%A3%95%E9%9A%86.jpg",
+  "author": "Neycnsa",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "yilan-jiaoxi-hot-springs_0.jpg": {
+  "title": "File:湯圍溝溫泉頭井 (12.03.14) - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E6%B9%AF%E5%9C%8D%E6%BA%9D%E6%BA%AB%E6%B3%89%E9%A0%AD%E4%BA%95_(12.03.14)_-_panoramio.jpg",
+  "author": "張氏_桃園市觀旅局助理員",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yilan-lanyang-museum_0.jpg": {
+  "title": "File:宜蘭 蘭陽博物館 I-lan LanYang Museum Taiwan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%AE%9C%E8%98%AD_%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8_I-lan_LanYang_Museum_Taiwan.jpg",
+  "author": "Jerry Lai",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "yilan-luodong-night-market_0.jpg": {
+  "title": "File:Luodong Night Market.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Luodong_Night_Market.JPG",
+  "author": "Bellenion",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yilan-national-center-for-traditional-arts_0.jpg": {
+  "title": "File:Folk Art Boulevard.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Folk_Art_Boulevard.jpg",
+  "author": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yilan-taipingshan_0.jpg": {
+  "title": "File:太平山森林遊樂區FUJI8469.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%B9%B3%E5%B1%B1%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80FUJI8469.JPG",
+  "author": "Taiwankengo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yunlin-beigang-chaotian-temple_0.jpg": {
+  "title": "File:Chaotian Temple 20120716.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Chaotian_Temple_20120716.jpg",
+  "author": "User: Naplee12 at wikivoyage shared",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "yunlin-hand-puppet-museum_0.jpg": {
+  "title": "File:Yunlin Hand Puppet Museum front view.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Yunlin_Hand_Puppet_Museum_front_view.jpg",
+  "author": "Bunkichi Chang",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "yunlin-janfusun-fancyworld_0.jpg": {
+  "title": "File:Janfusun Fancyworld ferris wheel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Janfusun_Fancyworld_ferris_wheel.jpg",
+  "author": "Roller Coaster Philosophy, Jeremy Thompson",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "yunlin-xiluo-bridge_0.jpg": {
+  "title": "File:西螺大橋.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B.jpg",
+  "author": "Fcuk1203",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }

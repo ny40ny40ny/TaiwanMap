@@ -179,7 +179,9 @@
     "access": "捷運劍潭站搭小15公車至擎天崗，或由陽明山公車總站搭108遊園公車",
     "bestSeason": "春、秋兩季，天氣晴朗時",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-qingtiangang_0.jpg"
+    ],
     "lat": 25.166443,
     "lon": 121.574262
   },
@@ -277,7 +279,9 @@
     "access": "捷運圓山站1號出口附近（玉門街）搭飯店免費接駁車；週六、日另有劍潭站班次",
     "bestSeason": "全年皆宜",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-grand-hotel_0.jpg"
+    ],
     "lat": 25.078725,
     "lon": 121.526388
   },
@@ -300,7 +304,9 @@
     "access": "臺北捷運淡水信義線大安森林公園站",
     "bestSeason": "春、秋兩季",
     "hours": "全天開放，個別設施依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-daan-forest-park_0.jpg"
+    ],
     "lat": 25.030178,
     "lon": 121.535692
   },
@@ -323,7 +329,9 @@
     "access": "捷運內湖站附近轉乘小2公車至「碧山巖」站",
     "bestSeason": "秋、冬晴朗的傍晚",
     "hours": "約05:00–21:30，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-bishanyan_0.jpg"
+    ],
     "lat": 25.097078,
     "lon": 121.587578
   },
@@ -346,7 +354,9 @@
     "access": "臺北捷運板南線昆陽站4號出口步行約8分鐘，或南港站步行約11分鐘",
     "bestSeason": "全年皆宜，依演出檔期安排",
     "hours": "文化館約週二至週日10:00–18:00，週一休館；展覽與演出依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-music-center_0.jpg"
+    ],
     "lat": 25.051944,
     "lon": 121.598056
   },
@@ -369,7 +379,9 @@
     "access": "臺鐵瑞芳車站轉乘788或1062等公車，約15分鐘",
     "bestSeason": "秋季至春季，傍晚燈籠點亮時",
     "hours": "老街全天開放，店家營業時間各異",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-jiufen_0.jpg"
+    ],
     "lat": 25.107,
     "lon": 121.843
   },
@@ -392,7 +404,9 @@
     "access": "臺鐵瑞芳車站轉乘788公車，或由臺北忠孝復興站搭1062公車至「金瓜石」站",
     "bestSeason": "秋季至春季",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-gold-museum_0.jpg"
+    ],
     "lat": 25.10835,
     "lon": 121.85625
   },
@@ -415,7 +429,9 @@
     "access": "捷運淡水站轉乘紅26或836公車至「紅毛城」站",
     "bestSeason": "秋季至春季，午後至黃昏",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-fort-san-domingo_0.jpg"
+    ],
     "lat": 25.17543,
     "lon": 121.43294
   },
@@ -438,7 +454,9 @@
     "access": "臺北搭國光客運1815，或臺鐵基隆車站搭基隆客運790，至「野柳」站步行前往",
     "bestSeason": "春季與秋季，避開強風大浪",
     "hours": "08:00–17:00，夏季延長至18:00，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-yehliu-geopark_0.jpg"
+    ],
     "lat": 25.20556,
     "lon": 121.69044
   },
@@ -461,7 +479,9 @@
     "access": "臺鐵平溪線十分車站步行，經十分遊客中心後約15分鐘可達園區",
     "bestSeason": "春季至秋季，雨後水量較豐",
     "hours": "09:00–17:00，5–9月延長至18:00；閉園前30分鐘停止入園",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-shifen-waterfall_0.jpg"
+    ],
     "lat": 25.04939,
     "lon": 121.78774
   },
@@ -484,7 +504,9 @@
     "access": "捷運新店站轉乘849公車至烏來，再步行或搭烏來台車",
     "bestSeason": "春季賞櫻，秋冬泡湯",
     "hours": "瀑布全天可賞；烏來台車09:00–17:00（7、8月至18:00），每月第一個星期二保養停駛",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-wulai-waterfall_0.jpg"
+    ],
     "lat": 24.8475,
     "lon": 121.552
   },
@@ -507,7 +529,9 @@
     "access": "臺鐵或捷運三鶯線鶯歌車站，由文化路出口步行約10分鐘",
     "bestSeason": "全年皆宜",
     "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-yingge-ceramics-museum_0.jpg"
+    ],
     "lat": 24.94959,
     "lon": 121.35241
   },
@@ -530,7 +554,9 @@
     "access": "捷運三鶯線三峽站步行約15分鐘",
     "bestSeason": "全年皆宜",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-sanxia-zushi-temple_0.jpg"
+    ],
     "lat": 24.93392,
     "lon": 121.3704
   },
@@ -553,7 +579,9 @@
     "access": "臺鐵猴硐車站後方，步行即達",
     "bestSeason": "秋季至春季",
     "hours": "戶外聚落全天開放，店家與展館時間各異",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-houtong-cat-village_0.jpg"
+    ],
     "lat": 25.08733,
     "lon": 121.82696
   },
@@ -576,7 +604,9 @@
     "access": "捷運板南線府中站1號出口步行約10分鐘",
     "bestSeason": "全年皆宜，春秋舒適",
     "hours": "09:00–17:00，每月第一個星期一休園（遇國定假日順延）；修復區域依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-lin-family-garden_0.jpg"
+    ],
     "lat": 25.01054,
     "lon": 121.45488
   },
@@ -599,7 +629,9 @@
     "access": "臺鐵福隆車站步行可達",
     "bestSeason": "夏季",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/new-taipei-fulong-beach_0.jpg"
+    ],
     "lat": 25.02083,
     "lon": 121.94528
   },
@@ -622,7 +654,9 @@
     "access": "台鐵基隆車站步行約10分鐘",
     "bestSeason": "全年皆宜，晚間最熱鬧",
     "hours": "全天皆有店家營業，各攤位時間不同",
-    "images": [],
+    "images": [
+      "/assets/images/keelung-miaokou-night-market_0.jpg"
+    ],
     "lat": 25.128545,
     "lon": 121.742868
   },
@@ -645,7 +679,9 @@
     "access": "台鐵基隆車站轉乘基隆市公車101或102至「和平島公園」站",
     "bestSeason": "夏季，避開颱風與大浪",
     "hours": "地質公園5–10月08:00–19:00，11–4月08:00–18:00；閉園前1小時停止售票",
-    "images": [],
+    "images": [
+      "/assets/images/keelung-heping-island_0.jpg"
+    ],
     "lat": 25.160833,
     "lon": 121.763889
   },
@@ -668,7 +704,9 @@
     "access": "台鐵基隆車站搭基隆市公車101至「和平橋頭」站，或103、104至「中正路正濱路口」站",
     "bestSeason": "全年皆宜，晴天色彩最鮮明",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/keelung-zhengbin-fishing-port_0.jpg"
+    ],
     "lat": 25.152039,
     "lon": 121.766352
   },
@@ -691,7 +729,9 @@
     "access": "台鐵基隆車站搭基隆市公車301或302至「太白莊」站，步行約15分鐘",
     "bestSeason": "春、秋兩季的晴朗傍晚",
     "hours": "戶外遺構全天開放，遊客服務中心時間依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/keelung-baimiweng-fort_0.jpg"
+    ],
     "lat": 25.15535,
     "lon": 121.743
   },
@@ -714,7 +754,9 @@
     "access": "自高鐵桃園站搭乘台灣好行大溪快線（501）前往大溪，再步行遊覽",
     "bestSeason": "全年皆宜，平日人潮較少",
     "hours": "街區全天開放；各店家營業時間不一",
-    "images": [],
+    "images": [
+      "/assets/images/taoyuan-daxi-old-street_0.jpg"
+    ],
     "lat": 24.884899,
     "lon": 121.288
   },
@@ -737,7 +779,9 @@
     "access": "位於桃園區虎頭山，可由桃園市區搭公車或開車前往",
     "bestSeason": "全年皆宜",
     "hours": "週二至週日，園區 09:00–18:00、中門內 09:00–17:00，週一休館（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/taoyuan-shrine_0.jpg"
+    ],
     "lat": 25.006375,
     "lon": 121.325344
   },
@@ -760,7 +804,9 @@
     "access": "自臺鐵中壢站轉乘 5653 路客運，或開車前往；班次請查詢官方資訊",
     "bestSeason": "春、秋季氣候較舒適",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taoyuan-window-on-china_0.jpg"
+    ],
     "lat": 24.832129,
     "lon": 121.187705
   },
@@ -783,7 +829,9 @@
     "access": "自高鐵桃園站步行可達，鄰近華泰名品城",
     "bestSeason": "全年皆宜，雨天亦適合",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taoyuan-xpark_0.jpg"
+    ],
     "lat": 25.0172,
     "lon": 121.2141
   },
@@ -806,7 +854,9 @@
     "access": "位於觀音區，自行開車最為方便",
     "bestSeason": "天氣晴朗的春、夏、秋季",
     "hours": "4–10 月 09:00–18:00、11–3 月 09:00–17:00；週一不開放，遇假日順延（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/taoyuan-baishajia-lighthouse_0.jpg"
+    ],
     "lat": 25.04133333,
     "lon": 121.07622222
   },
@@ -829,7 +879,9 @@
     "access": "位於新竹市區，自新竹車站步行或搭乘公車可達",
     "bestSeason": "全年皆宜",
     "hours": "全日開放；小吃攤營業時間不一",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-city-god-temple_0.jpg"
+    ],
     "lat": 24.804453,
     "lon": 120.966066
   },
@@ -852,7 +904,9 @@
     "access": "位於新竹市中心，自新竹車站步行可達",
     "bestSeason": "全年皆宜",
     "hours": "戶外空間全天可觀賞；內部開放依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-east-gate_0.jpg"
+    ],
     "lat": 24.80416667,
     "lon": 120.97055556
   },
@@ -875,7 +929,9 @@
     "access": "自新竹車站後站步行約 10 分鐘，可達新竹公園內的 2 號門",
     "bestSeason": "春、秋季較舒適",
     "hours": "週二至週日 09:00–17:00（16:20 停止入園），週一與除夕休園（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-zoo_0.jpg"
+    ],
     "lat": 24.80019444,
     "lon": 120.9795
   },
@@ -898,7 +954,9 @@
     "access": "自台鐵三姓橋站沿中華路五段往 320 巷步行；或自新竹站搭客運至大庄站，亦可開車",
     "bestSeason": "候鳥過境期間；出發前先查潮汐",
     "hours": "戶外濕地；賞蟹步道週一封閉，其他日子依潮汐調整，陣風達 6 級以上關閉，每月時段依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-siangshan-wetland_0.jpg"
+    ],
     "lat": 24.78362,
     "lon": 120.9149797
   },
@@ -921,7 +979,9 @@
     "access": "搭乘台鐵內灣線至內灣站，出站即達老街；豪雨、颱風後可能停駛，行前請查詢台鐵公告",
     "bestSeason": "全年皆宜，平日較不擁擠",
     "hours": "街區全天開放；各店家營業時間不一",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-neiwan-old-street_0.jpg"
+    ],
     "lat": 24.7052,
     "lon": 121.183
   },
@@ -944,7 +1004,9 @@
     "access": "自高鐵新竹站或臺鐵竹北站搭乘台灣好行獅山線（5700）至北埔老街，或開車前往",
     "bestSeason": "秋季可遇柿餅產季",
     "hours": "街區全天開放；天水堂仍有住家，不開放入內，其他古蹟與店家依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-beipu-old-street_0.jpg"
+    ],
     "lat": 24.70075,
     "lon": 121.05782
   },
@@ -967,7 +1029,9 @@
     "access": "自竹東開車約需兩個半小時；產業道路實施上下山時段管制，行前請確認公告",
     "bestSeason": "春、秋季；雨後與颱風後請先確認路況",
     "hours": "2026 年 12 月聯外道路 4.8 公里處多次坍方，26 日搶通後部落恢復接待，但仍有落石風險與交通管制；行前請確認部落與路況公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-smangus_0.jpg"
+    ],
     "lat": 24.5776,
     "lon": 121.3326
   },
@@ -990,7 +1054,9 @@
     "access": "自臺鐵中壢站轉乘 5653 路公車約 50 分鐘；週末及國定假日另有高鐵新竹站發車的觀光 2 號公車",
     "bestSeason": "春、秋季；夏季適合玩水",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-leofoo-village_0.jpg"
+    ],
     "lat": 24.823555,
     "lon": 121.183527
   },
@@ -1013,7 +1079,9 @@
     "access": "自湖口車站轉乘 5612、5613 路公車至湖鏡村站，或開車前往",
     "bestSeason": "全年皆宜",
     "hours": "街區全天開放；店家與館舍依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hsinchu-hukou-old-street_0.jpg"
+    ],
     "lat": 24.8765745,
     "lon": 121.0551933
   },
@@ -1036,7 +1104,9 @@
     "access": "臺鐵羅東車站轉乘綠21、241或621公車至國立傳統藝術中心站",
     "bestSeason": "全年皆宜",
     "hours": "09:00–18:00，除夕休園；延長時段依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-national-center-for-traditional-arts_0.jpg"
+    ],
     "lat": 24.696,
     "lon": 121.824
   },
@@ -1059,7 +1129,9 @@
     "access": "臺鐵頭城車站步行約20分鐘，或搭131、1766公車至「蘭陽博物館」站",
     "bestSeason": "全年皆宜",
     "hours": "09:00–17:00，每週三休館（遇國定假日照常開放）",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-lanyang-museum_0.jpg"
+    ],
     "lat": 24.86861,
     "lon": 121.8325
   },
@@ -1082,7 +1154,9 @@
     "access": "頭城烏石港搭船，登島須事先申請",
     "bestSeason": "春末至夏季",
     "hours": "每年3月1日至11月30日09:00–17:00開放登島，冬季封島；星期三不開放一般遊客，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-guishan-island_0.jpg"
+    ],
     "lat": 24.84194,
     "lon": 121.95167
   },
@@ -1105,7 +1179,9 @@
     "access": "宜蘭或羅東轉運站搭國光客運太平山專車，或自行開車經宜專1線；班次與道路管制依官方公告",
     "bestSeason": "秋季賞黃葉，冬季觀霧淞",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-taipingshan_0.jpg"
+    ],
     "lat": 24.49772,
     "lon": 121.53503
   },
@@ -1128,7 +1204,9 @@
     "access": "臺鐵礁溪車站步行可達",
     "bestSeason": "秋季至春季",
     "hours": "各旅館與浴場時間不同",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-jiaoxi-hot-springs_0.jpg"
+    ],
     "lat": 24.82967,
     "lon": 121.7732
   },
@@ -1151,7 +1229,9 @@
     "access": "臺鐵羅東車站前站步行約10分鐘",
     "bestSeason": "全年皆宜",
     "hours": "約15:00–24:00，傍晚後攤位較齊；各攤時間不同",
-    "images": [],
+    "images": [
+      "/assets/images/yilan-luodong-night-market_0.jpg"
+    ],
     "lat": 24.67685,
     "lon": 121.76964
   },
@@ -1174,7 +1254,9 @@
     "access": "自三義車站轉乘計程車或開車前往",
     "bestSeason": "全年皆宜；春季可留意油桐花期",
     "hours": "依官方公告；站房整體修復工程籌備中，鐵道自行車建議事先預約",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-shengxing-station_0.jpg"
+    ],
     "lat": 24.3875,
     "lon": 120.78194444
   },
@@ -1197,7 +1279,9 @@
     "access": "位於三義鄉龍騰村，自三義車站轉乘計程車或開車前往",
     "bestSeason": "全年皆宜；春季山區綠意盎然",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-longteng-bridge_0.jpg"
+    ],
     "lat": 24.35844444,
     "lon": 120.77383333
   },
@@ -1220,7 +1304,9 @@
     "access": "自臺鐵竹南站搭乘台灣好行南庄線（5805A），或開車前往",
     "bestSeason": "全年皆宜，平日較不擁擠",
     "hours": "街區全天開放；各店家營業時間不一",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-nanzhuang-old-street_0.jpg"
+    ],
     "lat": 24.59936111,
     "lon": 120.99930556
   },
@@ -1243,7 +1329,9 @@
     "access": "位於泰安鄉錦水村，建議自行開車，或洽住宿業者詢問接駁",
     "bestSeason": "秋、冬季最適合泡湯",
     "hours": "各溫泉業者營業時間不一，請事先洽詢",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-taian-hot-springs_0.jpg"
+    ],
     "lat": 24.471944,
     "lon": 120.9769444
   },
@@ -1266,7 +1354,9 @@
     "access": "自台鐵白沙屯站步行可達",
     "bestSeason": "全年皆宜；進香日期每年由廟方公布",
     "hours": "全日開放（以廟方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-baishatun-gongtian-temple_0.jpg"
+    ],
     "lat": 24.571483,
     "lon": 120.709122
   },
@@ -1289,7 +1379,9 @@
     "access": "位於高鐵苗栗站特定區，自高鐵苗栗站步行可達",
     "bestSeason": "全年皆宜",
     "hours": "2026 年 7 月 1 日起因內部整修等因素暫停開放，重新開放日期尚未公布，請依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/miaoli-hakka-round-house_0.jpg"
+    ],
     "lat": 24.603428,
     "lon": 120.823371
   },
@@ -1452,7 +1544,9 @@
     "access": "臺鐵大甲站步行可達",
     "bestSeason": "農曆三月前後（遶境日期每年擲筊決定）",
     "hours": "每日 03:30–22:30（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/taichung-dajia-jenn-lann-temple_0.jpg"
+    ],
     "lat": 24.34522222,
     "lon": 120.62358333
   },
@@ -1475,7 +1569,9 @@
     "access": "由臺中市區搭乘往霧峰的公車前往",
     "bestSeason": "四季皆宜（10–4 月較涼爽）",
     "hours": "宮保第園區每日 09:00–17:00（中午可能休息）；其他區域與最新時段依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taichung-wufeng-lin-family-mansion_0.jpg"
+    ],
     "lat": 24.064209,
     "lon": 120.700438
   },
@@ -1498,7 +1594,9 @@
     "access": "臺鐵后里站轉乘公車或計程車",
     "bestSeason": "夏季玩水；春秋適合陸上設施",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taichung-lihpao-land_0.jpg"
+    ],
     "lat": 24.3225,
     "lon": 120.69555556
   },
@@ -1521,7 +1619,9 @@
     "access": "由宜蘭搭乘國光客運 1764 路，或自駕經台 7 甲線；班次少，請先確認",
     "bestSeason": "2 月賞櫻、11–12 月賞楓",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taichung-wuling-farm_0.jpg"
+    ],
     "lat": 24.36461111,
     "lon": 121.31035
   },
@@ -1544,7 +1644,9 @@
     "access": "臺鐵彰化站轉乘公車或計程車",
     "bestSeason": "四季皆宜（傍晚視野最佳）",
     "hours": "戶外景區全天開放；室內空間與服務設施依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/changhua-baguashan-great-buddha_0.jpg"
+    ],
     "lat": 24.07851389,
     "lon": 120.54923333
   },
@@ -1567,7 +1669,9 @@
     "access": "位於臺鐵彰化站北側，步行可達",
     "bestSeason": "四季皆宜",
     "hours": "週二至週五 13:00–16:00，週六、日及例假日 10:00–16:00，週一休館（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/changhua-roundhouse_0.jpg"
+    ],
     "lat": 24.0861106,
     "lon": 120.5402021
   },
@@ -1590,7 +1694,9 @@
     "access": "搭乘台灣好行鹿港祈福線（6936），或自臺鐵彰化站、高鐵臺中站轉乘往鹿港的客運",
     "bestSeason": "四季皆宜（端午前後節慶氣氛濃厚）",
     "hours": "每日 07:00–20:00（以官方公告為準）；寺內修復計畫進行中，部分區域可能受影響",
-    "images": [],
+    "images": [
+      "/assets/images/changhua-lukang-longshan-temple_0.jpg"
+    ],
     "lat": 24.0504,
     "lon": 120.435
   },
@@ -1636,7 +1742,9 @@
     "access": "自駕經台 17 線或台 61 線較方便",
     "bestSeason": "9–11 月（冬季東北季風強勁）",
     "hours": "依官方公告；芳苑燈塔已於 2026 年 11 月整修後重新開放，漁港附屬市場自 2026 年 7 月起重建中",
-    "images": [],
+    "images": [
+      "/assets/images/changhua-wanggong-fishing-port_0.jpg"
+    ],
     "lat": 23.96802,
     "lon": 120.32499
   },
@@ -1659,7 +1767,9 @@
     "access": "高鐵臺中站或臺鐵臺中站搭乘台灣好行日月潭線至水社",
     "bestSeason": "四季皆宜（秋冬晴朗、清晨常有薄霧）",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-sun-moon-lake_0.jpg"
+    ],
     "lat": 23.8655,
     "lon": 120.9105
   },
@@ -1682,7 +1792,9 @@
     "access": "由日月潭搭纜車，或自高鐵、臺鐵臺中站搭乘台灣好行日月潭線（6670A）至九族文化村",
     "bestSeason": "2–3 月櫻花季",
     "hours": "平日 09:30–17:00，週末及國定假日 09:30–17:30（以官方公告為準）；纜車另有保養停駛日",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-formosan-aboriginal-culture-village_0.jpg"
+    ],
     "lat": 23.86805556,
     "lon": 120.94777778
   },
@@ -1705,7 +1817,9 @@
     "access": "由埔里搭乘台灣好行清境線；自駕走台 14 甲線",
     "bestSeason": "四季皆宜（夏季避暑、春季賞花）",
     "hours": "每日 08:00–17:00（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-cingjing-farm_0.jpg"
+    ],
     "lat": 24.05861111,
     "lon": 121.16388889
   },
@@ -1728,7 +1842,9 @@
     "access": "自駕經台 14 甲線；出發前請確認路況與管制",
     "bestSeason": "5–6 月賞杜鵑、12–2 月有機會見雪",
     "hours": "山區道路視天候管制；2027 年 1 月 1 日至 3 月 1 日為雪季交管期，結冰時夜間封閉並須加掛雪鏈，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-hehuanshan_0.jpg"
+    ],
     "lat": 24.1425,
     "lon": 121.27111111
   },
@@ -1751,7 +1867,9 @@
     "access": "高鐵臺中站或臺中市區搭乘台灣好行溪頭線",
     "bestSeason": "四季皆宜（夏季避暑、秋末賞銀杏）",
     "hours": "07:00 起開放入園，17:00 後停止入園；大學池竹橋 2026 年秋季進行更新，現況依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-xitou-nature-education-area_0.jpg"
+    ],
     "lat": 23.67477778,
     "lon": 120.79683333
   },
@@ -1774,7 +1892,9 @@
     "access": "臺鐵二水站轉乘集集線至集集站",
     "bestSeason": "四季皆宜（秋冬涼爽適合騎車）",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-jiji-station_0.jpg"
+    ],
     "lat": 23.8272,
     "lon": 120.783
   },
@@ -1797,7 +1917,9 @@
     "access": "臺鐵集集線至車埕站",
     "bestSeason": "四季皆宜（1–2 月梅花與早櫻、秋冬氣候宜人）",
     "hours": "遊憩區 09:00–17:00；林班道商圈週二公休，各館與店家依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-checheng_0.jpg"
+    ],
     "lat": 23.8324,
     "lon": 120.866
   },
@@ -1820,7 +1942,9 @@
     "access": "由埔里市區轉乘客運或計程車",
     "bestSeason": "四季皆宜",
     "hours": "每日 08:00–17:00（以官方公告為準）",
-    "images": [],
+    "images": [
+      "/assets/images/nantou-chung-tai-chan-monastery_0.jpg"
+    ],
     "lat": 24.009104,
     "lon": 120.944614
   },
@@ -1866,7 +1990,9 @@
     "access": "北港鎮中山路178號；可由高鐵嘉義站或臺鐵斗六站轉乘公車至北港，再步行前往",
     "bestSeason": "全年皆宜，農曆三月媽祖誕辰前後最熱鬧",
     "hours": "05:00–24:00（特殊情況依廟方公告）",
-    "images": [],
+    "images": [
+      "/assets/images/yunlin-beigang-chaotian-temple_0.jpg"
+    ],
     "lat": 23.567717,
     "lon": 120.304627
   },
@@ -1889,7 +2015,9 @@
     "access": "橋南端位於西螺鎮，可開車或搭公車至西螺市區；封橋期間車輛改走台1線溪州大橋",
     "bestSeason": "秋冬至春季較涼爽，晨昏光線佳",
     "hours": "維修補強工程全橋封閉中，公告工期至2027年1月4日；恢復通行依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yunlin-xiluo-bridge_0.jpg"
+    ],
     "lat": 23.811304,
     "lon": 120.460638
   },
@@ -1912,7 +2040,9 @@
     "access": "臺鐵斗六站轉乘公車或計程車；搭高鐵可由雲林站先轉往斗六",
     "bestSeason": "秋季至春季較舒適",
     "hours": "2026年秋冬時段平日09:20–17:30、假日09:20–18:00，各項設施時間不同；連假與其他季節依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yunlin-janfusun-fancyworld_0.jpg"
+    ],
     "lat": 23.62008333,
     "lon": 120.57789444
   },
@@ -1935,7 +2065,9 @@
     "access": "虎尾鎮林森路一段498號；搭台西客運至虎尾站，步行約1分鐘",
     "bestSeason": "全年皆宜，可留意偶戲節期間",
     "hours": "週三至週日及國定假日10:00–18:00，週一、週二休館；開放日依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/yunlin-hand-puppet-museum_0.jpg"
+    ],
     "lat": 23.709443,
     "lon": 120.433515
   },
@@ -1959,7 +2091,10 @@
     "bestSeason": "全年皆宜，秋冬散步較舒適",
     "hours": "每日10:00–18:00；營林俱樂部內部整修，暫停開放",
     "images": [
-      "/assets/images/chiayi-hinoki-village_0.jpg"
+      "/assets/images/chiayi-hinoki-village_0.jpg",
+      "/assets/images/chiayi-hinoki-village_1.jpg",
+      "/assets/images/chiayi-hinoki-village_2.jpg",
+      "/assets/images/chiayi-hinoki-village_3.jpg"
     ],
     "lat": 23.48619444,
     "lon": 120.45411111
@@ -1984,7 +2119,10 @@
     "bestSeason": "全年皆宜，春秋散步舒適",
     "hours": "射日塔：週三至週五09:00–17:00，週六、週日與國定假日09:00–21:00，週一、週二休息；依官方公告",
     "images": [
-      "/assets/images/chiayi-park_0.jpg"
+      "/assets/images/chiayi-park_0.jpg",
+      "/assets/images/chiayi-park_1.jpg",
+      "/assets/images/chiayi-park_2.jpg",
+      "/assets/images/chiayi-park_3.jpg"
     ],
     "lat": 23.48277778,
     "lon": 120.46361111
@@ -2009,7 +2147,10 @@
     "bestSeason": "全年皆宜",
     "hours": "週二至週日09:00–17:00（最後入場16:40）；週一、春節、清明、端午及中秋休館",
     "images": [
-      "/assets/images/chiayi-old-prison_0.jpg"
+      "/assets/images/chiayi-old-prison_0.jpg",
+      "/assets/images/chiayi-old-prison_1.jpg",
+      "/assets/images/chiayi-old-prison_2.jpg",
+      "/assets/images/chiayi-old-prison_3.jpg"
     ],
     "lat": 23.4862,
     "lon": 120.459
@@ -2034,7 +2175,10 @@
     "bestSeason": "全年皆宜，傍晚後最熱鬧",
     "hours": "各攤位營業時間不同；中正路至民族路段徒步管制：平日19:00–23:00、假日18:00–23:00",
     "images": [
-      "/assets/images/chiayi-wenhua-road-night-market_0.jpg"
+      "/assets/images/chiayi-wenhua-road-night-market_0.jpg",
+      "/assets/images/chiayi-wenhua-road-night-market_1.jpg",
+      "/assets/images/chiayi-wenhua-road-night-market_2.jpg",
+      "/assets/images/chiayi-wenhua-road-night-market_3.jpg"
     ],
     "lat": 23.47922222,
     "lon": 120.44969444
@@ -2059,7 +2203,10 @@
     "bestSeason": "全年皆宜，春季賞花，秋冬常見雲海",
     "hours": "全天開放；園內設施與林鐵班次依官方公告",
     "images": [
-      "/assets/images/chiayi-alishan-forest_0.jpg"
+      "/assets/images/chiayi-alishan-forest_0.jpg",
+      "/assets/images/chiayi-alishan-forest_1.jpg",
+      "/assets/images/chiayi-alishan-forest_2.jpg",
+      "/assets/images/chiayi-alishan-forest_3.jpg"
     ],
     "lat": 23.51666667,
     "lon": 120.8
@@ -2084,7 +2231,10 @@
     "bestSeason": "全年皆宜，秋冬適合戶外散步",
     "hours": "週二至週五09:00–17:00，週六、週日及國定假日09:00–18:00，週一休館；戶外園區05:00–24:00",
     "images": [
-      "/assets/images/chiayi-npm-southern-branch_0.jpg"
+      "/assets/images/chiayi-npm-southern-branch_0.jpg",
+      "/assets/images/chiayi-npm-southern-branch_1.jpg",
+      "/assets/images/chiayi-npm-southern-branch_2.jpg",
+      "/assets/images/chiayi-npm-southern-branch_3.jpg"
     ],
     "lat": 23.47277778,
     "lon": 120.29277778
@@ -2109,7 +2259,10 @@
     "bestSeason": "全年皆宜，山區早晚較涼",
     "hours": "老街各店營業時間不同；車庫開放時間依官方公告",
     "images": [
-      "/assets/images/chiayi-fenqihu_0.jpg"
+      "/assets/images/chiayi-fenqihu_0.jpg",
+      "/assets/images/chiayi-fenqihu_1.jpg",
+      "/assets/images/chiayi-fenqihu_2.jpg",
+      "/assets/images/chiayi-fenqihu_3.jpg"
     ],
     "lat": 23.50508333,
     "lon": 120.69483333
@@ -2134,7 +2287,10 @@
     "bestSeason": "秋季至春季較舒適，夏季請注意防曬",
     "hours": "戶外園區全天開放；夜間點燈18:00–21:00，活動期間依官方公告",
     "images": [
-      "/assets/images/chiayi-high-heel-church_0.jpg"
+      "/assets/images/chiayi-high-heel-church_0.jpg",
+      "/assets/images/chiayi-high-heel-church_1.jpg",
+      "/assets/images/chiayi-high-heel-church_2.jpg",
+      "/assets/images/chiayi-high-heel-church_3.jpg"
     ],
     "lat": 23.37786111,
     "lon": 120.14875
@@ -2159,7 +2315,10 @@
     "bestSeason": "11月至翌年3月，候鳥較多",
     "hours": "生態展示館與觀海樓：週二至週日09:00–16:30，週一及農曆除夕休館",
     "images": [
-      "/assets/images/chiayi-aogu-wetland_0.jpg"
+      "/assets/images/chiayi-aogu-wetland_0.jpg",
+      "/assets/images/chiayi-aogu-wetland_1.jpg",
+      "/assets/images/chiayi-aogu-wetland_2.jpg",
+      "/assets/images/chiayi-aogu-wetland_3.jpg"
     ],
     "lat": 23.505083333333,
     "lon": 120.13730555556
@@ -2184,7 +2343,10 @@
     "bestSeason": "全年皆宜，秋冬較涼爽",
     "hours": "每日08:30–21:30（售票至21:00）",
     "images": [
-      "/assets/images/tainan-chihkan-tower_0.jpg"
+      "/assets/images/tainan-chihkan-tower_0.jpg",
+      "/assets/images/tainan-chihkan-tower_1.jpg",
+      "/assets/images/tainan-chihkan-tower_2.jpg",
+      "/assets/images/tainan-chihkan-tower_3.jpg"
     ],
     "lat": 22.9975,
     "lon": 120.20281111
@@ -2209,7 +2371,10 @@
     "bestSeason": "全年皆宜，秋冬較涼爽",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/tainan-anping-old-fort_0.jpg"
+      "/assets/images/tainan-anping-old-fort_0.jpg",
+      "/assets/images/tainan-anping-old-fort_1.jpg",
+      "/assets/images/tainan-anping-old-fort_2.jpg",
+      "/assets/images/tainan-anping-old-fort_3.jpg"
     ],
     "lat": 23.001108,
     "lon": 120.160536
@@ -2234,7 +2399,10 @@
     "bestSeason": "全年皆宜",
     "hours": "09:30–17:30，週三及農曆除夕休館；其他休館日依官方公告",
     "images": [
-      "/assets/images/tainan-chimei-museum_0.jpg"
+      "/assets/images/tainan-chimei-museum_0.jpg",
+      "/assets/images/tainan-chimei-museum_1.jpg",
+      "/assets/images/tainan-chimei-museum_2.jpg",
+      "/assets/images/tainan-chimei-museum_3.jpg"
     ],
     "lat": 22.934752,
     "lon": 120.226059
@@ -2259,7 +2427,10 @@
     "bestSeason": "秋季至春季較舒適，出發前請留意天候",
     "hours": "每日08:00–16:00；開船班次依現場公告",
     "images": [
-      "/assets/images/tainan-sicao-green-tunnel_0.jpg"
+      "/assets/images/tainan-sicao-green-tunnel_0.jpg",
+      "/assets/images/tainan-sicao-green-tunnel_1.jpg",
+      "/assets/images/tainan-sicao-green-tunnel_2.jpg",
+      "/assets/images/tainan-sicao-green-tunnel_3.jpg"
     ],
     "lat": 23.0197839,
     "lon": 120.1351658
@@ -2284,7 +2455,10 @@
     "bestSeason": "秋冬較涼爽，晴天請注意防曬",
     "hours": "3月至10月09:00–18:00，11月至2月08:30–17:30；小年夜、除夕及颱風假休園",
     "images": [
-      "/assets/images/tainan-qigu-salt-mountain_0.jpg"
+      "/assets/images/tainan-qigu-salt-mountain_0.jpg",
+      "/assets/images/tainan-qigu-salt-mountain_1.jpg",
+      "/assets/images/tainan-qigu-salt-mountain_2.jpg",
+      "/assets/images/tainan-qigu-salt-mountain_3.jpg"
     ],
     "lat": 23.155276,
     "lon": 120.10535
@@ -2309,7 +2483,10 @@
     "bestSeason": "秋季至春季較舒適",
     "hours": "每日08:00–17:30",
     "images": [
-      "/assets/images/tainan-wushantou-reservoir_0.jpg"
+      "/assets/images/tainan-wushantou-reservoir_0.jpg",
+      "/assets/images/tainan-wushantou-reservoir_1.jpg",
+      "/assets/images/tainan-wushantou-reservoir_2.jpg",
+      "/assets/images/tainan-wushantou-reservoir_3.jpg"
     ],
     "lat": 23.2022,
     "lon": 120.368
@@ -2334,7 +2511,10 @@
     "bestSeason": "秋冬最適合泡湯",
     "hours": "各溫泉業者營業時間不同，依官方公告",
     "images": [
-      "/assets/images/tainan-guanziling-hot-spring_0.jpg"
+      "/assets/images/tainan-guanziling-hot-spring_0.jpg",
+      "/assets/images/tainan-guanziling-hot-spring_1.jpg",
+      "/assets/images/tainan-guanziling-hot-spring_2.jpg",
+      "/assets/images/tainan-guanziling-hot-spring_3.jpg"
     ],
     "lat": 23.3398839,
     "lon": 120.5047249
@@ -2359,7 +2539,10 @@
     "bestSeason": "全年皆宜，農曆四月下旬王爺祭典最熱鬧",
     "hours": "每日約07:30–21:00，依廟方公告",
     "images": [
-      "/assets/images/tainan-nankunshen-temple_0.jpg"
+      "/assets/images/tainan-nankunshen-temple_0.jpg",
+      "/assets/images/tainan-nankunshen-temple_1.jpg",
+      "/assets/images/tainan-nankunshen-temple_2.jpg",
+      "/assets/images/tainan-nankunshen-temple_3.jpg"
     ],
     "lat": 23.28613189,
     "lon": 120.14308584
@@ -2384,7 +2567,10 @@
     "bestSeason": "全年皆宜，雨天也適合",
     "hours": "週二至週日09:00–17:00（最後入場16:30）；週一休館，遇國定假日開館、隔日休館；除夕及初一休館",
     "images": [
-      "/assets/images/tainan-national-museum-taiwan-history_0.jpg"
+      "/assets/images/tainan-national-museum-taiwan-history_0.jpg",
+      "/assets/images/tainan-national-museum-taiwan-history_1.jpg",
+      "/assets/images/tainan-national-museum-taiwan-history_2.jpg",
+      "/assets/images/tainan-national-museum-taiwan-history_3.jpg"
     ],
     "lat": 23.05841667,
     "lon": 120.23486111
@@ -2409,7 +2595,10 @@
     "bestSeason": "10月至4月，天氣較涼爽",
     "hours": "週一至週四10:00–18:00，週五至週日及國定假日10:00–20:00，除夕休館；各展覽依官方公告",
     "images": [
-      "/assets/images/kaohsiung-pier-2-art-center_0.jpg"
+      "/assets/images/kaohsiung-pier-2-art-center_0.jpg",
+      "/assets/images/kaohsiung-pier-2-art-center_1.jpg",
+      "/assets/images/kaohsiung-pier-2-art-center_2.jpg",
+      "/assets/images/kaohsiung-pier-2-art-center_3.jpg"
     ],
     "lat": 22.61988889,
     "lon": 120.28172222
@@ -2434,7 +2623,10 @@
     "bestSeason": "夏季賞蓮，秋冬適合散步",
     "hours": "湖畔全天開放；龍虎塔與各廟宇依官方公告",
     "images": [
-      "/assets/images/kaohsiung-lotus-pond_0.jpg"
+      "/assets/images/kaohsiung-lotus-pond_0.jpg",
+      "/assets/images/kaohsiung-lotus-pond_1.jpg",
+      "/assets/images/kaohsiung-lotus-pond_2.jpg",
+      "/assets/images/kaohsiung-lotus-pond_3.jpg"
     ],
     "lat": 22.68458333,
     "lon": 120.29694444
@@ -2459,7 +2651,10 @@
     "bestSeason": "11月至3月，日曬較溫和",
     "hours": "週一、週三至週五09:00–18:00，週六、週日09:00–19:00，週二休館；特殊開館日依官方公告",
     "images": [
-      "/assets/images/kaohsiung-fo-guang-shan-buddha-museum_0.jpg"
+      "/assets/images/kaohsiung-fo-guang-shan-buddha-museum_0.jpg",
+      "/assets/images/kaohsiung-fo-guang-shan-buddha-museum_1.jpg",
+      "/assets/images/kaohsiung-fo-guang-shan-buddha-museum_2.jpg",
+      "/assets/images/kaohsiung-fo-guang-shan-buddha-museum_3.jpg"
     ],
     "lat": 22.75708,
     "lon": 120.44135
@@ -2484,7 +2679,10 @@
     "bestSeason": "10月至4月，傍晚景色尤佳",
     "hours": "每日10:00–21:00；異動依官方公告",
     "images": [
-      "/assets/images/kaohsiung-cihou-lighthouse_0.jpg"
+      "/assets/images/kaohsiung-cihou-lighthouse_0.jpg",
+      "/assets/images/kaohsiung-cihou-lighthouse_1.jpg",
+      "/assets/images/kaohsiung-cihou-lighthouse_2.jpg",
+      "/assets/images/kaohsiung-cihou-lighthouse_3.jpg"
     ],
     "lat": 22.615395,
     "lon": 120.264958
@@ -2509,7 +2707,10 @@
     "bestSeason": "10月至4月的傍晚",
     "hours": "平日10:00–19:00，週六、週日及國定假日09:00–19:00（最後入園18:30）；週三休園，遇國定假日照常開放",
     "images": [
-      "/assets/images/kaohsiung-former-british-consulate_0.jpg"
+      "/assets/images/kaohsiung-former-british-consulate_0.jpg",
+      "/assets/images/kaohsiung-former-british-consulate_1.jpg",
+      "/assets/images/kaohsiung-former-british-consulate_2.jpg",
+      "/assets/images/kaohsiung-former-british-consulate_3.jpg"
     ],
     "lat": 22.6188486,
     "lon": 120.2669477
@@ -2534,7 +2735,10 @@
     "bestSeason": "全年皆宜，雨天也適合",
     "hours": "每日05:55–翌日00:25；燈光展演自2026年1月7日起暫停，恢復時間依官方公告",
     "images": [
-      "/assets/images/kaohsiung-formosa-boulevard-station_0.jpg"
+      "/assets/images/kaohsiung-formosa-boulevard-station_0.jpg",
+      "/assets/images/kaohsiung-formosa-boulevard-station_1.jpg",
+      "/assets/images/kaohsiung-formosa-boulevard-station_2.jpg",
+      "/assets/images/kaohsiung-formosa-boulevard-station_3.jpg"
     ],
     "lat": 22.63144444,
     "lon": 120.30197222
@@ -2559,7 +2763,10 @@
     "bestSeason": "10月至4月；週末人潮較多",
     "hours": "老街各店營業時間不同；旗山車站（糖鐵故事館）平日10:00–18:00、假日10:00–19:00，週二休館",
     "images": [
-      "/assets/images/kaohsiung-qishan-old-street_0.jpg"
+      "/assets/images/kaohsiung-qishan-old-street_0.jpg",
+      "/assets/images/kaohsiung-qishan-old-street_1.jpg",
+      "/assets/images/kaohsiung-qishan-old-street_2.jpg",
+      "/assets/images/kaohsiung-qishan-old-street_3.jpg"
     ],
     "lat": 22.8854479,
     "lon": 120.4819467
@@ -2584,7 +2791,10 @@
     "bestSeason": "全年皆宜，傍晚最舒適",
     "hours": "每日11:00開館，閉館時間依官方公告",
     "images": [
-      "/assets/images/kaohsiung-weiwuying_0.jpg"
+      "/assets/images/kaohsiung-weiwuying_0.jpg",
+      "/assets/images/kaohsiung-weiwuying_1.jpg",
+      "/assets/images/kaohsiung-weiwuying_2.jpg",
+      "/assets/images/kaohsiung-weiwuying_3.jpg"
     ],
     "lat": 22.62111111,
     "lon": 120.3394444
@@ -2609,7 +2819,10 @@
     "bestSeason": "10月至4月的平日",
     "hours": "每日09:00–17:30；延長營業與異動依官方公告",
     "images": [
-      "/assets/images/kaohsiung-eda-theme-park_0.jpg"
+      "/assets/images/kaohsiung-eda-theme-park_0.jpg",
+      "/assets/images/kaohsiung-eda-theme-park_1.jpg",
+      "/assets/images/kaohsiung-eda-theme-park_2.jpg",
+      "/assets/images/kaohsiung-eda-theme-park_3.jpg"
     ],
     "lat": 22.728611,
     "lon": 120.406667
@@ -2634,7 +2847,10 @@
     "bestSeason": "4月至6月、9月至11月",
     "hours": "園區內各景點開放時間不同，依官方公告",
     "images": [
-      "/assets/images/pingtung-kenting-national-park_0.jpg"
+      "/assets/images/pingtung-kenting-national-park_0.jpg",
+      "/assets/images/pingtung-kenting-national-park_1.jpg",
+      "/assets/images/pingtung-kenting-national-park_2.jpg",
+      "/assets/images/pingtung-kenting-national-park_3.jpg"
     ],
     "lat": 21.98,
     "lon": 120.797
@@ -2659,7 +2875,10 @@
     "bestSeason": "10月至5月；冬季注意強風",
     "hours": "燈塔：4月至10月09:00–18:00，11月至3月09:00–17:00；週一不開放，遇國定假日或連假改為收假次日",
     "images": [
-      "/assets/images/pingtung-eluanbi-lighthouse_0.jpg"
+      "/assets/images/pingtung-eluanbi-lighthouse_0.jpg",
+      "/assets/images/pingtung-eluanbi-lighthouse_1.jpg",
+      "/assets/images/pingtung-eluanbi-lighthouse_2.jpg",
+      "/assets/images/pingtung-eluanbi-lighthouse_3.jpg"
     ],
     "lat": 21.9022,
     "lon": 120.8528
@@ -2684,7 +2903,10 @@
     "bestSeason": "全年皆宜，暑假人潮較多",
     "hours": "09:00–17:00，週二休館；寒暑假、春節及部分展館開放情形依官方公告",
     "images": [
-      "/assets/images/pingtung-national-museum-marine-biology_0.jpg"
+      "/assets/images/pingtung-national-museum-marine-biology_0.jpg",
+      "/assets/images/pingtung-national-museum-marine-biology_1.jpg",
+      "/assets/images/pingtung-national-museum-marine-biology_2.jpg",
+      "/assets/images/pingtung-national-museum-marine-biology_3.jpg"
     ],
     "lat": 22.0467,
     "lon": 120.6975
@@ -2709,7 +2931,10 @@
     "bestSeason": "4月至10月，出發前留意海況",
     "hours": "船班與各景點開放時間依官方公告",
     "images": [
-      "/assets/images/pingtung-xiaoliuqiu_0.jpg"
+      "/assets/images/pingtung-xiaoliuqiu_0.jpg",
+      "/assets/images/pingtung-xiaoliuqiu_1.jpg",
+      "/assets/images/pingtung-xiaoliuqiu_2.jpg",
+      "/assets/images/pingtung-xiaoliuqiu_3.jpg"
     ],
     "lat": 22.33864444,
     "lon": 120.36981667
@@ -2734,7 +2959,10 @@
     "bestSeason": "10月至5月；冬季落山風較強",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/pingtung-hengchun-old-town_0.jpg"
+      "/assets/images/pingtung-hengchun-old-town_0.jpg",
+      "/assets/images/pingtung-hengchun-old-town_1.jpg",
+      "/assets/images/pingtung-hengchun-old-town_2.jpg",
+      "/assets/images/pingtung-hengchun-old-town_3.jpg"
     ],
     "lat": 22.00804,
     "lon": 120.74797
@@ -2759,7 +2987,10 @@
     "bestSeason": "11月至3月",
     "hours": "各溫泉業者營業時間不同，依官方公告",
     "images": [
-      "/assets/images/pingtung-sichongxi-hot-spring_0.jpg"
+      "/assets/images/pingtung-sichongxi-hot-spring_0.jpg",
+      "/assets/images/pingtung-sichongxi-hot-spring_1.jpg",
+      "/assets/images/pingtung-sichongxi-hot-spring_2.jpg",
+      "/assets/images/pingtung-sichongxi-hot-spring_3.jpg"
     ],
     "lat": 22.0952585,
     "lon": 120.7457938
@@ -2784,7 +3015,10 @@
     "bestSeason": "10月至4月，傍晚尤佳",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/pingtung-dapeng-bay_0.jpg"
+      "/assets/images/pingtung-dapeng-bay_0.jpg",
+      "/assets/images/pingtung-dapeng-bay_1.jpg",
+      "/assets/images/pingtung-dapeng-bay_2.jpg",
+      "/assets/images/pingtung-dapeng-bay_3.jpg"
     ],
     "lat": 22.4564183,
     "lon": 120.4788072
@@ -2831,7 +3065,9 @@
     "access": "自花蓮市區沿台9線北上，由崇德隧道北口旁的崇德步道可達觀景平台；匯德步道震後封閉，台9丁線和仁至大清水段已廢止，請勿進入",
     "bestSeason": "天氣晴朗、海象穩定的日子，上午光線較佳",
     "hours": "部分開放；崇德步道目前開放至第2觀景平台，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-qingshui-cliff_0.jpg"
+    ],
     "lat": 24.21667,
     "lon": 121.68333
   },
@@ -2854,7 +3090,9 @@
     "access": "自花蓮車站搭台灣好行太魯閣線至「七星潭」站，或搭計程車、開車前往；最近的車站為台鐵北埔站",
     "bestSeason": "全年皆宜，清晨可看日出；颱風與長浪期間勿靠近海邊",
     "hours": "海岸依官方公告；遊客中心10:00–17:00",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-qixingtan_0.jpg"
+    ],
     "lat": 24.0329,
     "lon": 121.628
   },
@@ -2877,7 +3115,9 @@
     "access": "位於花蓮市松園街65號，自花蓮車站搭計程車或開車前往",
     "bestSeason": "全年皆宜，午後松影最美",
     "hours": "09:00–18:00（最後入園17:30）；每月第二個週二與除夕休館，暑假等例外依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-pine-garden_0.jpg"
+    ],
     "lat": 23.98261,
     "lon": 121.61546
   },
@@ -2900,7 +3140,9 @@
     "access": "自花蓮車站旁的花蓮轉運站搭303、303B、303C路公車至「鯉魚潭潭北遊客中心」站，或沿台9丙線開車前往",
     "bestSeason": "春秋氣候舒適，清晨湖面較平靜",
     "hours": "湖區全天開放；遊客中心08:30–17:30",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-liyu-lake_0.jpg"
+    ],
     "lat": 23.92833,
     "lon": 121.51028
   },
@@ -2923,7 +3165,9 @@
     "access": "自花蓮車站搭花蓮客運1140、1145路至「石梯坪遊憩區」站，或沿台11線開車前往",
     "bestSeason": "春秋晴朗、退潮且風浪小時",
     "hours": "全天開放",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-shitiping_0.jpg"
+    ],
     "lat": 23.49093,
     "lon": 121.50792
   },
@@ -2946,7 +3190,9 @@
     "access": "最近的車站為台鐵東竹站；大眾運輸多在富里站或玉里站轉搭計程車上山。山路狹窄，花季常有單向通行等交通管制",
     "bestSeason": "8月至9月金針花季",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/hualien-liushidan-mountain_0.jpg"
+    ],
     "lat": 23.21861,
     "lon": 121.31778
   },
@@ -2969,7 +3215,9 @@
     "access": "位於成功市區東北約3公里，沿台11線前往",
     "bestSeason": "全年皆宜，清晨適合看日出；風浪大時勿靠近海邊",
     "hours": "園區全天開放，八拱橋封閉至2027年底（預計）；遊客中心08:30–17:00，除夕休館",
-    "images": [],
+    "images": [
+      "/assets/images/taitung-sanxiantai_0.jpg"
+    ],
     "lat": 23.12477,
     "lon": 121.41652
   },
@@ -2992,7 +3240,9 @@
     "access": "自台鐵池上站一帶租自行車前往；伯朗大道僅開放自行車與步行，禁止汽機車進入",
     "bestSeason": "稻穗金黃的時節最美，約在5月至6月、10月底至11月初",
     "hours": "全天開放",
-    "images": [],
+    "images": [
+      "/assets/images/taitung-mr-brown-avenue_0.jpg"
+    ],
     "lat": 23.09735,
     "lon": 121.20444
   },
@@ -3015,7 +3265,9 @@
     "access": "自台鐵鹿野站轉乘台灣好行縱谷鹿野線至「鹿野高台」站，或搭計程車、開車前往；活動期間接駁與交管依主辦單位公告",
     "bestSeason": "夏季熱氣球活動期間；春秋適合散步",
     "hours": "全天開放；遊客中心08:30–17:30",
-    "images": [],
+    "images": [
+      "/assets/images/taitung-luye-highland_0.jpg"
+    ],
     "lat": 22.91289,
     "lon": 121.11946
   },
@@ -3038,7 +3290,9 @@
     "access": "自台鐵知本站轉乘公車或計程車，至外溫泉區約5至6公里",
     "bestSeason": "秋冬最適合泡湯",
     "hours": "各溫泉旅館時間不同，依業者公告",
-    "images": [],
+    "images": [
+      "/assets/images/taitung-zhiben-hot-spring_0.jpg"
+    ],
     "lat": 22.69771,
     "lon": 121.02509
   },
@@ -3061,7 +3315,9 @@
     "access": "距台鐵康樂站約500公尺，亦可自臺東車站搭計程車前往",
     "bestSeason": "全年皆宜，適合雨天與夏日午後",
     "hours": "週二至週日09:00–17:00（售票至16:30）；週一休館（逢國定假日開放），小年夜、除夕、初一休館，其他休館日依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taitung-museum-of-prehistory_0.jpg"
+    ],
     "lat": 22.76028,
     "lon": 121.09167
   },
@@ -3084,7 +3340,9 @@
     "access": "自臺東富岡漁港搭船至綠島南寮漁港，再騎車或搭車前往；船班依海象調整",
     "bestSeason": "春末至初秋船班較多；冬季東北季風強，航程顛簸",
     "hours": "5月至9月每日09:00–17:00；10月至4月週二至週日09:00–17:00，週一休園（逢國定假日開放）。除夕至初二休園。綠洲山莊修復期間仍可參觀，出入口有異動",
-    "images": [],
+    "images": [
+      "/assets/images/ludao-white-terror-memorial-park_0.jpg"
+    ],
     "lat": 22.67486,
     "lon": 121.49866
   },
@@ -3130,7 +3388,9 @@
     "access": "馬公搭船（部分船班僅旺季行駛）或搭飛機至七美，亦有高雄航班；島上可租機車前往",
     "bestSeason": "4月至9月，配合退潮時段",
     "hours": "全天開放；請先查詢當日退潮時間",
-    "images": [],
+    "images": [
+      "/assets/images/penghu-double-heart-stone-weir_0.jpg"
+    ],
     "lat": 23.220223,
     "lon": 119.44698
   },
@@ -3153,7 +3413,9 @@
     "access": "馬公市正義街，可由馬公港步行前往",
     "bestSeason": "全年皆宜，春秋較舒適",
     "hours": "每日07:00起開放，關閉時間依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/penghu-tianhou-temple_0.jpg"
+    ],
     "lat": 23.564832,
     "lon": 119.563924
   },
@@ -3199,7 +3461,9 @@
     "access": "由馬公開車或騎機車，經澎湖跨海大橋至西嶼",
     "bestSeason": "4月至9月",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一不開放，遇國定假日或連假改為收假次日",
-    "images": [],
+    "images": [
+      "/assets/images/penghu-yuwengdao-lighthouse_0.jpg"
+    ],
     "lat": 23.5627,
     "lon": 119.46883611
   },
@@ -3222,7 +3486,9 @@
     "access": "馬公南海遊艇碼頭搭船約40分鐘至望安，再租機車前往中社村",
     "bestSeason": "4月至9月，出發前確認船班",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/penghu-wangan-huazhai_0.jpg"
+    ],
     "lat": 23.371281,
     "lon": 119.495289
   },
@@ -3245,7 +3511,9 @@
     "access": "自金門尚義機場或水頭碼頭開車、騎車或搭計程車前往，位於金城鎮古崗湖東南方",
     "bestSeason": "全年皆宜，夏日坑內較涼爽",
     "hours": "每日08:30–17:00；除夕及音樂節等活動期間可能暫停開放，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/kinmen-zhaishan-tunnel_0.jpg"
+    ],
     "lat": 24.39031,
     "lon": 118.32078
   },
@@ -3268,7 +3536,9 @@
     "access": "自金門尚義機場或水頭碼頭開車、騎車或搭計程車前往，位於金寧鄉古寧頭地區",
     "bestSeason": "全年皆宜，秋季氣候舒適",
     "hours": "每日08:30–17:00；除夕等休館日依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/kinmen-guningtou-battle-museum_0.jpg"
+    ],
     "lat": 24.48303,
     "lon": 118.32108
   },
@@ -3291,7 +3561,9 @@
     "access": "自山外車站搭25路公車或台灣好行C線（獅山民俗村線）至山后，或開車、騎車、搭計程車前往",
     "bestSeason": "全年皆宜，上午光線柔和",
     "hours": "每日08:30–17:00（觀光署網站載為08:00起）；異動依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/kinmen-folk-culture-village_0.jpg"
+    ],
     "lat": 24.50342,
     "lon": 118.44106
   },
@@ -3314,7 +3586,9 @@
     "access": "自金門尚義機場或水頭碼頭開車、騎車或搭計程車前往，位於金湖鎮成功聚落",
     "bestSeason": "全年皆宜，午後適合拍照",
     "hours": "每日08:30–17:30；異動依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/kinmen-chen-jinglan-mansion_0.jpg"
+    ],
     "lat": 24.43728,
     "lon": 118.39011
   },
@@ -3337,7 +3611,9 @@
     "access": "經金門大橋由大金門開車或騎車至烈嶼，位於九井路與八青路交會圓環",
     "bestSeason": "秋季涼爽，適合騎車環島",
     "hours": "戶外可全天觀賞；內部開放依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/kinmen-bada-tower_0.jpg"
+    ],
     "lat": 24.43,
     "lon": 118.24575
   },
@@ -3360,7 +3636,9 @@
     "access": "搭機至北竿機場，或自南竿搭船至北竿，再轉乘連江縣公車至「芹壁」站，或騎車、搭計程車前往",
     "bestSeason": "5月至9月天氣較穩定；春季易有濃霧影響航班",
     "hours": "聚落全天開放；店家與民宿依各業者公告",
-    "images": [],
+    "images": [
+      "/assets/images/matsu-qinbi-village_0.jpg"
+    ],
     "lat": 26.22283,
     "lon": 119.98142
   },
@@ -3383,7 +3661,9 @@
     "access": "自南竿機場或福澳港騎車、搭計程車前往，位於南竿仁愛村",
     "bestSeason": "4月至9月較有機會看到藍眼淚，以4月至6月最多",
     "hours": "內部步道至2027年3月31日暫停開放；平時依潮汐開放。整修期間搖櫓船等活動請洽馬祖國家風景區管理處",
-    "images": [],
+    "images": [
+      "/assets/images/matsu-beihai-tunnel_0.jpg"
+    ],
     "lat": 26.14307,
     "lon": 119.92913
   },
@@ -3406,7 +3686,9 @@
     "access": "自基隆或南竿搭船至東引中柱港，再騎車或搭計程車；船班依海象調整",
     "bestSeason": "5月至9月海況較穩定",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一休館，遇國定假日或連假調整，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/matsu-dongyong-lighthouse_0.jpg"
+    ],
     "lat": 26.36578,
     "lon": 120.51056
   },
@@ -3429,7 +3711,9 @@
     "access": "自南竿福澳港搭船至東莒猛澳港，再步行、騎車前往；船班依海象調整",
     "bestSeason": "5月至9月海況較穩定，天氣適合步行",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一休館，遇國定假日或連假調整，依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/matsu-dongju-lighthouse_0.jpg"
+    ],
     "lat": 25.96769,
     "lon": 119.98575
   }
