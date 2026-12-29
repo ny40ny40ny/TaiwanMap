@@ -1055,7 +1055,10 @@
     "bestSeason": "候鳥過境期間；出發前先查潮汐",
     "hours": "戶外濕地；賞蟹步道週一封閉，其他日子依潮汐調整，陣風達 6 級以上關閉，每月時段依官方公告",
     "images": [
-      "/assets/images/hsinchu-siangshan-wetland_0.jpg"
+      "/assets/images/hsinchu-siangshan-wetland_0.jpg",
+      "/assets/images/hsinchu-siangshan-wetland_1.jpg",
+      "/assets/images/hsinchu-siangshan-wetland_2.jpg",
+      "/assets/images/hsinchu-siangshan-wetland_3.jpg"
     ],
     "lat": 24.78362,
     "lon": 120.9149797
@@ -1082,7 +1085,8 @@
     "images": [
       "/assets/images/hsinchu-neiwan-old-street_0.jpg",
       "/assets/images/hsinchu-neiwan-old-street_1.jpg",
-      "/assets/images/hsinchu-neiwan-old-street_2.jpg"
+      "/assets/images/hsinchu-neiwan-old-street_2.jpg",
+      "/assets/images/hsinchu-neiwan-old-street_3.jpg"
     ],
     "lat": 24.7052,
     "lon": 121.183
@@ -1108,7 +1112,9 @@
     "hours": "街區全天開放；天水堂仍有住家，不開放入內，其他古蹟與店家依官方公告",
     "images": [
       "/assets/images/hsinchu-beipu-old-street_0.jpg",
-      "/assets/images/hsinchu-beipu-old-street_1.jpg"
+      "/assets/images/hsinchu-beipu-old-street_1.jpg",
+      "/assets/images/hsinchu-beipu-old-street_2.jpg",
+      "/assets/images/hsinchu-beipu-old-street_3.jpg"
     ],
     "lat": 24.70075,
     "lon": 121.05782
@@ -1133,7 +1139,10 @@
     "bestSeason": "春、秋季；雨後與颱風後請先確認路況",
     "hours": "2026 年 12 月聯外道路 4.8 公里處多次坍方，26 日搶通後部落恢復接待，但仍有落石風險與交通管制；行前請確認部落與路況公告",
     "images": [
-      "/assets/images/hsinchu-smangus_0.jpg"
+      "/assets/images/hsinchu-smangus_0.jpg",
+      "/assets/images/hsinchu-smangus_1.jpg",
+      "/assets/images/hsinchu-smangus_2.jpg",
+      "/assets/images/hsinchu-smangus_3.jpg"
     ],
     "lat": 24.5776,
     "lon": 121.3326
@@ -1158,7 +1167,10 @@
     "bestSeason": "春、秋季；夏季適合玩水",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/hsinchu-leofoo-village_0.jpg"
+      "/assets/images/hsinchu-leofoo-village_0.jpg",
+      "/assets/images/hsinchu-leofoo-village_1.jpg",
+      "/assets/images/hsinchu-leofoo-village_2.jpg",
+      "/assets/images/hsinchu-leofoo-village_3.jpg"
     ],
     "lat": 24.823555,
     "lon": 121.183527
@@ -1183,7 +1195,10 @@
     "bestSeason": "全年皆宜",
     "hours": "街區全天開放；店家與館舍依官方公告",
     "images": [
-      "/assets/images/hsinchu-hukou-old-street_0.jpg"
+      "/assets/images/hsinchu-hukou-old-street_0.jpg",
+      "/assets/images/hsinchu-hukou-old-street_1.jpg",
+      "/assets/images/hsinchu-hukou-old-street_2.jpg",
+      "/assets/images/hsinchu-hukou-old-street_3.jpg"
     ],
     "lat": 24.8765745,
     "lon": 121.0551933
@@ -1376,7 +1391,10 @@
     "bestSeason": "全年皆宜；春季可留意油桐花期",
     "hours": "依官方公告；站房整體修復工程籌備中，鐵道自行車建議事先預約",
     "images": [
-      "/assets/images/miaoli-shengxing-station_0.jpg"
+      "/assets/images/miaoli-shengxing-station_0.jpg",
+      "/assets/images/miaoli-shengxing-station_1.jpg",
+      "/assets/images/miaoli-shengxing-station_2.jpg",
+      "/assets/images/miaoli-shengxing-station_3.jpg"
     ],
     "lat": 24.3875,
     "lon": 120.78194444
@@ -1401,7 +1419,10 @@
     "bestSeason": "全年皆宜；春季山區綠意盎然",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/miaoli-longteng-bridge_0.jpg"
+      "/assets/images/miaoli-longteng-bridge_0.jpg",
+      "/assets/images/miaoli-longteng-bridge_1.jpg",
+      "/assets/images/miaoli-longteng-bridge_2.jpg",
+      "/assets/images/miaoli-longteng-bridge_3.jpg"
     ],
     "lat": 24.35844444,
     "lon": 120.77383333
@@ -1426,7 +1447,10 @@
     "bestSeason": "全年皆宜，平日較不擁擠",
     "hours": "街區全天開放；各店家營業時間不一",
     "images": [
-      "/assets/images/miaoli-nanzhuang-old-street_0.jpg"
+      "/assets/images/miaoli-nanzhuang-old-street_0.jpg",
+      "/assets/images/miaoli-nanzhuang-old-street_1.jpg",
+      "/assets/images/miaoli-nanzhuang-old-street_2.jpg",
+      "/assets/images/miaoli-nanzhuang-old-street_3.jpg"
     ],
     "lat": 24.59936111,
     "lon": 120.99930556
@@ -1451,7 +1475,10 @@
     "bestSeason": "秋、冬季最適合泡湯",
     "hours": "各溫泉業者營業時間不一，請事先洽詢",
     "images": [
-      "/assets/images/miaoli-taian-hot-springs_0.jpg"
+      "/assets/images/miaoli-taian-hot-springs_0.jpg",
+      "/assets/images/miaoli-taian-hot-springs_1.jpg",
+      "/assets/images/miaoli-taian-hot-springs_2.jpg",
+      "/assets/images/miaoli-taian-hot-springs_3.jpg"
     ],
     "lat": 24.471944,
     "lon": 120.9769444
@@ -1476,7 +1503,10 @@
     "bestSeason": "全年皆宜；進香日期每年由廟方公布",
     "hours": "全日開放（以廟方公告為準）",
     "images": [
-      "/assets/images/miaoli-baishatun-gongtian-temple_0.jpg"
+      "/assets/images/miaoli-baishatun-gongtian-temple_0.jpg",
+      "/assets/images/miaoli-baishatun-gongtian-temple_1.jpg",
+      "/assets/images/miaoli-baishatun-gongtian-temple_2.jpg",
+      "/assets/images/miaoli-baishatun-gongtian-temple_3.jpg"
     ],
     "lat": 24.571483,
     "lon": 120.709122
@@ -1501,7 +1531,10 @@
     "bestSeason": "全年皆宜",
     "hours": "2026 年 7 月 1 日起因內部整修等因素暫停開放，重新開放日期尚未公布，請依官方公告",
     "images": [
-      "/assets/images/miaoli-hakka-round-house_0.jpg"
+      "/assets/images/miaoli-hakka-round-house_0.jpg",
+      "/assets/images/miaoli-hakka-round-house_1.jpg",
+      "/assets/images/miaoli-hakka-round-house_2.jpg",
+      "/assets/images/miaoli-hakka-round-house_3.jpg"
     ],
     "lat": 24.603428,
     "lon": 120.823371
@@ -1666,7 +1699,10 @@
     "bestSeason": "農曆三月前後（遶境日期每年擲筊決定）",
     "hours": "每日 03:30–22:30（以官方公告為準）",
     "images": [
-      "/assets/images/taichung-dajia-jenn-lann-temple_0.jpg"
+      "/assets/images/taichung-dajia-jenn-lann-temple_0.jpg",
+      "/assets/images/taichung-dajia-jenn-lann-temple_1.jpg",
+      "/assets/images/taichung-dajia-jenn-lann-temple_2.jpg",
+      "/assets/images/taichung-dajia-jenn-lann-temple_3.jpg"
     ],
     "lat": 24.34522222,
     "lon": 120.62358333
@@ -1691,7 +1727,10 @@
     "bestSeason": "四季皆宜（10–4 月較涼爽）",
     "hours": "宮保第園區每日 09:00–17:00（中午可能休息）；其他區域與最新時段依官方公告",
     "images": [
-      "/assets/images/taichung-wufeng-lin-family-mansion_0.jpg"
+      "/assets/images/taichung-wufeng-lin-family-mansion_0.jpg",
+      "/assets/images/taichung-wufeng-lin-family-mansion_1.jpg",
+      "/assets/images/taichung-wufeng-lin-family-mansion_2.jpg",
+      "/assets/images/taichung-wufeng-lin-family-mansion_3.jpg"
     ],
     "lat": 24.064209,
     "lon": 120.700438
@@ -1716,7 +1755,10 @@
     "bestSeason": "夏季玩水；春秋適合陸上設施",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taichung-lihpao-land_0.jpg"
+      "/assets/images/taichung-lihpao-land_0.jpg",
+      "/assets/images/taichung-lihpao-land_1.jpg",
+      "/assets/images/taichung-lihpao-land_2.jpg",
+      "/assets/images/taichung-lihpao-land_3.jpg"
     ],
     "lat": 24.3225,
     "lon": 120.69555556
@@ -1741,7 +1783,10 @@
     "bestSeason": "2 月賞櫻、11–12 月賞楓",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/taichung-wuling-farm_0.jpg"
+      "/assets/images/taichung-wuling-farm_0.jpg",
+      "/assets/images/taichung-wuling-farm_1.jpg",
+      "/assets/images/taichung-wuling-farm_2.jpg",
+      "/assets/images/taichung-wuling-farm_3.jpg"
     ],
     "lat": 24.36461111,
     "lon": 121.31035
@@ -1766,7 +1811,10 @@
     "bestSeason": "四季皆宜（傍晚視野最佳）",
     "hours": "戶外景區全天開放；室內空間與服務設施依官方公告",
     "images": [
-      "/assets/images/changhua-baguashan-great-buddha_0.jpg"
+      "/assets/images/changhua-baguashan-great-buddha_0.jpg",
+      "/assets/images/changhua-baguashan-great-buddha_1.jpg",
+      "/assets/images/changhua-baguashan-great-buddha_2.jpg",
+      "/assets/images/changhua-baguashan-great-buddha_3.jpg"
     ],
     "lat": 24.07851389,
     "lon": 120.54923333
@@ -1791,7 +1839,10 @@
     "bestSeason": "四季皆宜",
     "hours": "週二至週五 13:00–16:00，週六、日及例假日 10:00–16:00，週一休館（以官方公告為準）",
     "images": [
-      "/assets/images/changhua-roundhouse_0.jpg"
+      "/assets/images/changhua-roundhouse_0.jpg",
+      "/assets/images/changhua-roundhouse_1.jpg",
+      "/assets/images/changhua-roundhouse_2.jpg",
+      "/assets/images/changhua-roundhouse_3.jpg"
     ],
     "lat": 24.0861106,
     "lon": 120.5402021
@@ -1816,7 +1867,10 @@
     "bestSeason": "四季皆宜（端午前後節慶氣氛濃厚）",
     "hours": "每日 07:00–20:00（以官方公告為準）；寺內修復計畫進行中，部分區域可能受影響",
     "images": [
-      "/assets/images/changhua-lukang-longshan-temple_0.jpg"
+      "/assets/images/changhua-lukang-longshan-temple_0.jpg",
+      "/assets/images/changhua-lukang-longshan-temple_1.jpg",
+      "/assets/images/changhua-lukang-longshan-temple_2.jpg",
+      "/assets/images/changhua-lukang-longshan-temple_3.jpg"
     ],
     "lat": 24.0504,
     "lon": 120.435
@@ -1864,7 +1918,10 @@
     "bestSeason": "9–11 月（冬季東北季風強勁）",
     "hours": "依官方公告；芳苑燈塔已於 2026 年 11 月整修後重新開放，漁港附屬市場自 2026 年 7 月起重建中",
     "images": [
-      "/assets/images/changhua-wanggong-fishing-port_0.jpg"
+      "/assets/images/changhua-wanggong-fishing-port_0.jpg",
+      "/assets/images/changhua-wanggong-fishing-port_1.jpg",
+      "/assets/images/changhua-wanggong-fishing-port_2.jpg",
+      "/assets/images/changhua-wanggong-fishing-port_3.jpg"
     ],
     "lat": 23.96802,
     "lon": 120.32499
@@ -1889,7 +1946,10 @@
     "bestSeason": "四季皆宜（秋冬晴朗、清晨常有薄霧）",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/nantou-sun-moon-lake_0.jpg"
+      "/assets/images/nantou-sun-moon-lake_0.jpg",
+      "/assets/images/nantou-sun-moon-lake_1.jpg",
+      "/assets/images/nantou-sun-moon-lake_2.jpg",
+      "/assets/images/nantou-sun-moon-lake_3.jpg"
     ],
     "lat": 23.8655,
     "lon": 120.9105
@@ -1914,7 +1974,10 @@
     "bestSeason": "2–3 月櫻花季",
     "hours": "平日 09:30–17:00，週末及國定假日 09:30–17:30（以官方公告為準）；纜車另有保養停駛日",
     "images": [
-      "/assets/images/nantou-formosan-aboriginal-culture-village_0.jpg"
+      "/assets/images/nantou-formosan-aboriginal-culture-village_0.jpg",
+      "/assets/images/nantou-formosan-aboriginal-culture-village_1.jpg",
+      "/assets/images/nantou-formosan-aboriginal-culture-village_2.jpg",
+      "/assets/images/nantou-formosan-aboriginal-culture-village_3.jpg"
     ],
     "lat": 23.86805556,
     "lon": 120.94777778
@@ -1939,7 +2002,10 @@
     "bestSeason": "四季皆宜（夏季避暑、春季賞花）",
     "hours": "每日 08:00–17:00（以官方公告為準）",
     "images": [
-      "/assets/images/nantou-cingjing-farm_0.jpg"
+      "/assets/images/nantou-cingjing-farm_0.jpg",
+      "/assets/images/nantou-cingjing-farm_1.jpg",
+      "/assets/images/nantou-cingjing-farm_2.jpg",
+      "/assets/images/nantou-cingjing-farm_3.jpg"
     ],
     "lat": 24.05861111,
     "lon": 121.16388889
@@ -1964,7 +2030,10 @@
     "bestSeason": "5–6 月賞杜鵑、12–2 月有機會見雪",
     "hours": "山區道路視天候管制；2027 年 1 月 1 日至 3 月 1 日為雪季交管期，結冰時夜間封閉並須加掛雪鏈，依官方公告",
     "images": [
-      "/assets/images/nantou-hehuanshan_0.jpg"
+      "/assets/images/nantou-hehuanshan_0.jpg",
+      "/assets/images/nantou-hehuanshan_1.jpg",
+      "/assets/images/nantou-hehuanshan_2.jpg",
+      "/assets/images/nantou-hehuanshan_3.jpg"
     ],
     "lat": 24.1425,
     "lon": 121.27111111
@@ -1989,7 +2058,10 @@
     "bestSeason": "四季皆宜（夏季避暑、秋末賞銀杏）",
     "hours": "07:00 起開放入園，17:00 後停止入園；大學池竹橋 2026 年秋季進行更新，現況依官方公告",
     "images": [
-      "/assets/images/nantou-xitou-nature-education-area_0.jpg"
+      "/assets/images/nantou-xitou-nature-education-area_0.jpg",
+      "/assets/images/nantou-xitou-nature-education-area_1.jpg",
+      "/assets/images/nantou-xitou-nature-education-area_2.jpg",
+      "/assets/images/nantou-xitou-nature-education-area_3.jpg"
     ],
     "lat": 23.67477778,
     "lon": 120.79683333
@@ -2014,7 +2086,10 @@
     "bestSeason": "四季皆宜（秋冬涼爽適合騎車）",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/nantou-jiji-station_0.jpg"
+      "/assets/images/nantou-jiji-station_0.jpg",
+      "/assets/images/nantou-jiji-station_1.jpg",
+      "/assets/images/nantou-jiji-station_2.jpg",
+      "/assets/images/nantou-jiji-station_3.jpg"
     ],
     "lat": 23.8272,
     "lon": 120.783
@@ -2039,7 +2114,10 @@
     "bestSeason": "四季皆宜（1–2 月梅花與早櫻、秋冬氣候宜人）",
     "hours": "遊憩區 09:00–17:00；林班道商圈週二公休，各館與店家依官方公告",
     "images": [
-      "/assets/images/nantou-checheng_0.jpg"
+      "/assets/images/nantou-checheng_0.jpg",
+      "/assets/images/nantou-checheng_1.jpg",
+      "/assets/images/nantou-checheng_2.jpg",
+      "/assets/images/nantou-checheng_3.jpg"
     ],
     "lat": 23.8324,
     "lon": 120.866
@@ -2064,7 +2142,10 @@
     "bestSeason": "四季皆宜",
     "hours": "每日 08:00–17:00（以官方公告為準）",
     "images": [
-      "/assets/images/nantou-chung-tai-chan-monastery_0.jpg"
+      "/assets/images/nantou-chung-tai-chan-monastery_0.jpg",
+      "/assets/images/nantou-chung-tai-chan-monastery_1.jpg",
+      "/assets/images/nantou-chung-tai-chan-monastery_2.jpg",
+      "/assets/images/nantou-chung-tai-chan-monastery_3.jpg"
     ],
     "lat": 24.009104,
     "lon": 120.944614
@@ -2089,7 +2170,10 @@
     "bestSeason": "10–3 月泡湯最舒適（避開颱風豪雨）",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/nantou-dongpu-hot-spring_0.jpg"
+      "/assets/images/nantou-dongpu-hot-spring_0.jpg",
+      "/assets/images/nantou-dongpu-hot-spring_1.jpg",
+      "/assets/images/nantou-dongpu-hot-spring_2.jpg",
+      "/assets/images/nantou-dongpu-hot-spring_3.jpg"
     ],
     "lat": 23.5633329,
     "lon": 120.9305556
@@ -2114,7 +2198,10 @@
     "bestSeason": "全年皆宜，農曆三月媽祖誕辰前後最熱鬧",
     "hours": "05:00–24:00（特殊情況依廟方公告）",
     "images": [
-      "/assets/images/yunlin-beigang-chaotian-temple_0.jpg"
+      "/assets/images/yunlin-beigang-chaotian-temple_0.jpg",
+      "/assets/images/yunlin-beigang-chaotian-temple_1.jpg",
+      "/assets/images/yunlin-beigang-chaotian-temple_2.jpg",
+      "/assets/images/yunlin-beigang-chaotian-temple_3.jpg"
     ],
     "lat": 23.567717,
     "lon": 120.304627
@@ -2139,7 +2226,10 @@
     "bestSeason": "秋冬至春季較涼爽，晨昏光線佳",
     "hours": "維修補強工程全橋封閉中，公告工期至2027年1月4日；恢復通行依官方公告",
     "images": [
-      "/assets/images/yunlin-xiluo-bridge_0.jpg"
+      "/assets/images/yunlin-xiluo-bridge_0.jpg",
+      "/assets/images/yunlin-xiluo-bridge_1.jpg",
+      "/assets/images/yunlin-xiluo-bridge_2.jpg",
+      "/assets/images/yunlin-xiluo-bridge_3.jpg"
     ],
     "lat": 23.811304,
     "lon": 120.460638
@@ -2164,7 +2254,10 @@
     "bestSeason": "秋季至春季較舒適",
     "hours": "2026年秋冬時段平日09:20–17:30、假日09:20–18:00，各項設施時間不同；連假與其他季節依官方公告",
     "images": [
-      "/assets/images/yunlin-janfusun-fancyworld_0.jpg"
+      "/assets/images/yunlin-janfusun-fancyworld_0.jpg",
+      "/assets/images/yunlin-janfusun-fancyworld_1.jpg",
+      "/assets/images/yunlin-janfusun-fancyworld_2.jpg",
+      "/assets/images/yunlin-janfusun-fancyworld_3.jpg"
     ],
     "lat": 23.62008333,
     "lon": 120.57789444
@@ -2189,7 +2282,10 @@
     "bestSeason": "全年皆宜，可留意偶戲節期間",
     "hours": "週三至週日及國定假日10:00–18:00，週一、週二休館；開放日依官方公告",
     "images": [
-      "/assets/images/yunlin-hand-puppet-museum_0.jpg"
+      "/assets/images/yunlin-hand-puppet-museum_0.jpg",
+      "/assets/images/yunlin-hand-puppet-museum_1.jpg",
+      "/assets/images/yunlin-hand-puppet-museum_2.jpg",
+      "/assets/images/yunlin-hand-puppet-museum_3.jpg"
     ],
     "lat": 23.709443,
     "lon": 120.433515
@@ -3166,7 +3262,10 @@
     "bestSeason": "秋冬較少颱風豪雨；雨後與地震後應避免入山",
     "hours": "部分區域開放。台8線天祥至太魯閣口白天分5次放行，18:30至翌日06:30封閉（2026年12月措施，每月調整）；步道開放依太魯閣國家公園管理處公告",
     "images": [
-      "/assets/images/hualien-taroko_0.jpg"
+      "/assets/images/hualien-taroko_0.jpg",
+      "/assets/images/hualien-taroko_1.jpg",
+      "/assets/images/hualien-taroko_2.jpg",
+      "/assets/images/hualien-taroko_3.jpg"
     ],
     "lat": 24.15771,
     "lon": 121.62235
@@ -3191,7 +3290,10 @@
     "bestSeason": "天氣晴朗、海象穩定的日子，上午光線較佳",
     "hours": "部分開放；崇德步道目前開放至第2觀景平台，依官方公告",
     "images": [
-      "/assets/images/hualien-qingshui-cliff_0.jpg"
+      "/assets/images/hualien-qingshui-cliff_0.jpg",
+      "/assets/images/hualien-qingshui-cliff_1.jpg",
+      "/assets/images/hualien-qingshui-cliff_2.jpg",
+      "/assets/images/hualien-qingshui-cliff_3.jpg"
     ],
     "lat": 24.21667,
     "lon": 121.68333
@@ -3216,7 +3318,10 @@
     "bestSeason": "全年皆宜，清晨可看日出；颱風與長浪期間勿靠近海邊",
     "hours": "海岸依官方公告；遊客中心10:00–17:00",
     "images": [
-      "/assets/images/hualien-qixingtan_0.jpg"
+      "/assets/images/hualien-qixingtan_0.jpg",
+      "/assets/images/hualien-qixingtan_1.jpg",
+      "/assets/images/hualien-qixingtan_2.jpg",
+      "/assets/images/hualien-qixingtan_3.jpg"
     ],
     "lat": 24.0329,
     "lon": 121.628
@@ -3241,7 +3346,10 @@
     "bestSeason": "全年皆宜，午後松影最美",
     "hours": "09:00–18:00（最後入園17:30）；每月第二個週二與除夕休館，暑假等例外依官方公告",
     "images": [
-      "/assets/images/hualien-pine-garden_0.jpg"
+      "/assets/images/hualien-pine-garden_0.jpg",
+      "/assets/images/hualien-pine-garden_1.jpg",
+      "/assets/images/hualien-pine-garden_2.jpg",
+      "/assets/images/hualien-pine-garden_3.jpg"
     ],
     "lat": 23.98261,
     "lon": 121.61546
@@ -3266,7 +3374,10 @@
     "bestSeason": "春秋氣候舒適，清晨湖面較平靜",
     "hours": "湖區全天開放；遊客中心08:30–17:30",
     "images": [
-      "/assets/images/hualien-liyu-lake_0.jpg"
+      "/assets/images/hualien-liyu-lake_0.jpg",
+      "/assets/images/hualien-liyu-lake_1.jpg",
+      "/assets/images/hualien-liyu-lake_2.jpg",
+      "/assets/images/hualien-liyu-lake_3.jpg"
     ],
     "lat": 23.92833,
     "lon": 121.51028
@@ -3291,7 +3402,10 @@
     "bestSeason": "春秋晴朗、退潮且風浪小時",
     "hours": "全天開放",
     "images": [
-      "/assets/images/hualien-shitiping_0.jpg"
+      "/assets/images/hualien-shitiping_0.jpg",
+      "/assets/images/hualien-shitiping_1.jpg",
+      "/assets/images/hualien-shitiping_2.jpg",
+      "/assets/images/hualien-shitiping_3.jpg"
     ],
     "lat": 23.49093,
     "lon": 121.50792
@@ -3316,7 +3430,10 @@
     "bestSeason": "8月至9月金針花季",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/hualien-liushidan-mountain_0.jpg"
+      "/assets/images/hualien-liushidan-mountain_0.jpg",
+      "/assets/images/hualien-liushidan-mountain_1.jpg",
+      "/assets/images/hualien-liushidan-mountain_2.jpg",
+      "/assets/images/hualien-liushidan-mountain_3.jpg"
     ],
     "lat": 23.21861,
     "lon": 121.31778
@@ -3341,7 +3458,10 @@
     "bestSeason": "全年皆宜，清晨適合看日出；風浪大時勿靠近海邊",
     "hours": "園區全天開放，八拱橋封閉至2027年底（預計）；遊客中心08:30–17:00，除夕休館",
     "images": [
-      "/assets/images/taitung-sanxiantai_0.jpg"
+      "/assets/images/taitung-sanxiantai_0.jpg",
+      "/assets/images/taitung-sanxiantai_1.jpg",
+      "/assets/images/taitung-sanxiantai_2.jpg",
+      "/assets/images/taitung-sanxiantai_3.jpg"
     ],
     "lat": 23.12477,
     "lon": 121.41652
@@ -3366,7 +3486,10 @@
     "bestSeason": "稻穗金黃的時節最美，約在5月至6月、10月底至11月初",
     "hours": "全天開放",
     "images": [
-      "/assets/images/taitung-mr-brown-avenue_0.jpg"
+      "/assets/images/taitung-mr-brown-avenue_0.jpg",
+      "/assets/images/taitung-mr-brown-avenue_1.jpg",
+      "/assets/images/taitung-mr-brown-avenue_2.jpg",
+      "/assets/images/taitung-mr-brown-avenue_3.jpg"
     ],
     "lat": 23.09735,
     "lon": 121.20444
@@ -3391,7 +3514,10 @@
     "bestSeason": "夏季熱氣球活動期間；春秋適合散步",
     "hours": "全天開放；遊客中心08:30–17:30",
     "images": [
-      "/assets/images/taitung-luye-highland_0.jpg"
+      "/assets/images/taitung-luye-highland_0.jpg",
+      "/assets/images/taitung-luye-highland_1.jpg",
+      "/assets/images/taitung-luye-highland_2.jpg",
+      "/assets/images/taitung-luye-highland_3.jpg"
     ],
     "lat": 22.91289,
     "lon": 121.11946
@@ -3416,7 +3542,10 @@
     "bestSeason": "秋冬最適合泡湯",
     "hours": "各溫泉旅館時間不同，依業者公告",
     "images": [
-      "/assets/images/taitung-zhiben-hot-spring_0.jpg"
+      "/assets/images/taitung-zhiben-hot-spring_0.jpg",
+      "/assets/images/taitung-zhiben-hot-spring_1.jpg",
+      "/assets/images/taitung-zhiben-hot-spring_2.jpg",
+      "/assets/images/taitung-zhiben-hot-spring_3.jpg"
     ],
     "lat": 22.69771,
     "lon": 121.02509
@@ -3441,7 +3570,10 @@
     "bestSeason": "全年皆宜，適合雨天與夏日午後",
     "hours": "週二至週日09:00–17:00（售票至16:30）；週一休館（逢國定假日開放），小年夜、除夕、初一休館，其他休館日依官方公告",
     "images": [
-      "/assets/images/taitung-museum-of-prehistory_0.jpg"
+      "/assets/images/taitung-museum-of-prehistory_0.jpg",
+      "/assets/images/taitung-museum-of-prehistory_1.jpg",
+      "/assets/images/taitung-museum-of-prehistory_2.jpg",
+      "/assets/images/taitung-museum-of-prehistory_3.jpg"
     ],
     "lat": 22.76028,
     "lon": 121.09167
@@ -3466,7 +3598,10 @@
     "bestSeason": "春末至初秋船班較多；冬季東北季風強，航程顛簸",
     "hours": "5月至9月每日09:00–17:00；10月至4月週二至週日09:00–17:00，週一休園（逢國定假日開放）。除夕至初二休園。綠洲山莊修復期間仍可參觀，出入口有異動",
     "images": [
-      "/assets/images/ludao-white-terror-memorial-park_0.jpg"
+      "/assets/images/ludao-white-terror-memorial-park_0.jpg",
+      "/assets/images/ludao-white-terror-memorial-park_1.jpg",
+      "/assets/images/ludao-white-terror-memorial-park_2.jpg",
+      "/assets/images/ludao-white-terror-memorial-park_3.jpg"
     ],
     "lat": 22.67486,
     "lon": 121.49866
@@ -3491,7 +3626,10 @@
     "bestSeason": "4月至9月海況較佳；約2月至6月為飛魚季，請遵守部落規範",
     "hours": "島嶼全天開放；部落與店家依當地規範",
     "images": [
-      "/assets/images/lanyu-orchid-island_0.jpg"
+      "/assets/images/lanyu-orchid-island_0.jpg",
+      "/assets/images/lanyu-orchid-island_1.jpg",
+      "/assets/images/lanyu-orchid-island_2.jpg",
+      "/assets/images/lanyu-orchid-island_3.jpg"
     ],
     "lat": 22.05674,
     "lon": 121.53247
@@ -3516,7 +3654,10 @@
     "bestSeason": "4月至9月，配合退潮時段",
     "hours": "全天開放；請先查詢當日退潮時間",
     "images": [
-      "/assets/images/penghu-double-heart-stone-weir_0.jpg"
+      "/assets/images/penghu-double-heart-stone-weir_0.jpg",
+      "/assets/images/penghu-double-heart-stone-weir_1.jpg",
+      "/assets/images/penghu-double-heart-stone-weir_2.jpg",
+      "/assets/images/penghu-double-heart-stone-weir_3.jpg"
     ],
     "lat": 23.220223,
     "lon": 119.44698
@@ -3541,7 +3682,10 @@
     "bestSeason": "全年皆宜，春秋較舒適",
     "hours": "每日07:00起開放，關閉時間依官方公告",
     "images": [
-      "/assets/images/penghu-tianhou-temple_0.jpg"
+      "/assets/images/penghu-tianhou-temple_0.jpg",
+      "/assets/images/penghu-tianhou-temple_1.jpg",
+      "/assets/images/penghu-tianhou-temple_2.jpg",
+      "/assets/images/penghu-tianhou-temple_3.jpg"
     ],
     "lat": 23.564832,
     "lon": 119.563924
@@ -3566,7 +3710,10 @@
     "bestSeason": "4月至9月；冬季東北季風強勁",
     "hours": "船班與水上活動依官方公告",
     "images": [
-      "/assets/images/penghu-jibei-island_0.jpg"
+      "/assets/images/penghu-jibei-island_0.jpg",
+      "/assets/images/penghu-jibei-island_1.jpg",
+      "/assets/images/penghu-jibei-island_2.jpg",
+      "/assets/images/penghu-jibei-island_3.jpg"
     ],
     "lat": 23.743569,
     "lon": 119.60917
@@ -3591,7 +3738,10 @@
     "bestSeason": "4月至9月",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一不開放，遇國定假日或連假改為收假次日",
     "images": [
-      "/assets/images/penghu-yuwengdao-lighthouse_0.jpg"
+      "/assets/images/penghu-yuwengdao-lighthouse_0.jpg",
+      "/assets/images/penghu-yuwengdao-lighthouse_1.jpg",
+      "/assets/images/penghu-yuwengdao-lighthouse_2.jpg",
+      "/assets/images/penghu-yuwengdao-lighthouse_3.jpg"
     ],
     "lat": 23.5627,
     "lon": 119.46883611
@@ -3616,7 +3766,10 @@
     "bestSeason": "4月至9月，出發前確認船班",
     "hours": "依官方公告",
     "images": [
-      "/assets/images/penghu-wangan-huazhai_0.jpg"
+      "/assets/images/penghu-wangan-huazhai_0.jpg",
+      "/assets/images/penghu-wangan-huazhai_1.jpg",
+      "/assets/images/penghu-wangan-huazhai_2.jpg",
+      "/assets/images/penghu-wangan-huazhai_3.jpg"
     ],
     "lat": 23.371281,
     "lon": 119.495289
@@ -3641,7 +3794,10 @@
     "bestSeason": "全年皆宜，夏日坑內較涼爽",
     "hours": "每日08:30–17:00；除夕及音樂節等活動期間可能暫停開放，依官方公告",
     "images": [
-      "/assets/images/kinmen-zhaishan-tunnel_0.jpg"
+      "/assets/images/kinmen-zhaishan-tunnel_0.jpg",
+      "/assets/images/kinmen-zhaishan-tunnel_1.jpg",
+      "/assets/images/kinmen-zhaishan-tunnel_2.jpg",
+      "/assets/images/kinmen-zhaishan-tunnel_3.jpg"
     ],
     "lat": 24.39031,
     "lon": 118.32078
@@ -3666,7 +3822,10 @@
     "bestSeason": "全年皆宜，秋季氣候舒適",
     "hours": "每日08:30–17:00；除夕等休館日依官方公告",
     "images": [
-      "/assets/images/kinmen-guningtou-battle-museum_0.jpg"
+      "/assets/images/kinmen-guningtou-battle-museum_0.jpg",
+      "/assets/images/kinmen-guningtou-battle-museum_1.jpg",
+      "/assets/images/kinmen-guningtou-battle-museum_2.jpg",
+      "/assets/images/kinmen-guningtou-battle-museum_3.jpg"
     ],
     "lat": 24.48303,
     "lon": 118.32108
@@ -3691,7 +3850,10 @@
     "bestSeason": "全年皆宜，上午光線柔和",
     "hours": "每日08:30–17:00（觀光署網站載為08:00起）；異動依官方公告",
     "images": [
-      "/assets/images/kinmen-folk-culture-village_0.jpg"
+      "/assets/images/kinmen-folk-culture-village_0.jpg",
+      "/assets/images/kinmen-folk-culture-village_1.jpg",
+      "/assets/images/kinmen-folk-culture-village_2.jpg",
+      "/assets/images/kinmen-folk-culture-village_3.jpg"
     ],
     "lat": 24.50342,
     "lon": 118.44106
@@ -3716,7 +3878,10 @@
     "bestSeason": "全年皆宜，午後適合拍照",
     "hours": "每日08:30–17:30；異動依官方公告",
     "images": [
-      "/assets/images/kinmen-chen-jinglan-mansion_0.jpg"
+      "/assets/images/kinmen-chen-jinglan-mansion_0.jpg",
+      "/assets/images/kinmen-chen-jinglan-mansion_1.jpg",
+      "/assets/images/kinmen-chen-jinglan-mansion_2.jpg",
+      "/assets/images/kinmen-chen-jinglan-mansion_3.jpg"
     ],
     "lat": 24.43728,
     "lon": 118.39011
@@ -3741,7 +3906,8 @@
     "bestSeason": "秋季涼爽，適合騎車環島",
     "hours": "戶外可全天觀賞；內部開放依官方公告",
     "images": [
-      "/assets/images/kinmen-bada-tower_0.jpg"
+      "/assets/images/kinmen-bada-tower_0.jpg",
+      "/assets/images/kinmen-bada-tower_1.jpg"
     ],
     "lat": 24.43,
     "lon": 118.24575
@@ -3766,7 +3932,10 @@
     "bestSeason": "5月至9月天氣較穩定；春季易有濃霧影響航班",
     "hours": "聚落全天開放；店家與民宿依各業者公告",
     "images": [
-      "/assets/images/matsu-qinbi-village_0.jpg"
+      "/assets/images/matsu-qinbi-village_0.jpg",
+      "/assets/images/matsu-qinbi-village_1.jpg",
+      "/assets/images/matsu-qinbi-village_2.jpg",
+      "/assets/images/matsu-qinbi-village_3.jpg"
     ],
     "lat": 26.22283,
     "lon": 119.98142
@@ -3791,7 +3960,10 @@
     "bestSeason": "4月至9月較有機會看到藍眼淚，以4月至6月最多",
     "hours": "內部步道至2027年3月31日暫停開放；平時依潮汐開放。整修期間搖櫓船等活動請洽馬祖國家風景區管理處",
     "images": [
-      "/assets/images/matsu-beihai-tunnel_0.jpg"
+      "/assets/images/matsu-beihai-tunnel_0.jpg",
+      "/assets/images/matsu-beihai-tunnel_1.jpg",
+      "/assets/images/matsu-beihai-tunnel_2.jpg",
+      "/assets/images/matsu-beihai-tunnel_3.jpg"
     ],
     "lat": 26.14307,
     "lon": 119.92913
@@ -3816,7 +3988,10 @@
     "bestSeason": "5月至9月海況較穩定",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一休館，遇國定假日或連假調整，依官方公告",
     "images": [
-      "/assets/images/matsu-dongyong-lighthouse_0.jpg"
+      "/assets/images/matsu-dongyong-lighthouse_0.jpg",
+      "/assets/images/matsu-dongyong-lighthouse_1.jpg",
+      "/assets/images/matsu-dongyong-lighthouse_2.jpg",
+      "/assets/images/matsu-dongyong-lighthouse_3.jpg"
     ],
     "lat": 26.36578,
     "lon": 120.51056
@@ -3841,7 +4016,10 @@
     "bestSeason": "5月至9月海況較穩定，天氣適合步行",
     "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一休館，遇國定假日或連假調整，依官方公告",
     "images": [
-      "/assets/images/matsu-dongju-lighthouse_0.jpg"
+      "/assets/images/matsu-dongju-lighthouse_0.jpg",
+      "/assets/images/matsu-dongju-lighthouse_1.jpg",
+      "/assets/images/matsu-dongju-lighthouse_2.jpg",
+      "/assets/images/matsu-dongju-lighthouse_3.jpg"
     ],
     "lat": 25.96769,
     "lon": 119.98575
