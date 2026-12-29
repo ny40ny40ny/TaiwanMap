@@ -213,6 +213,7 @@
         signedInAs: "已登入",
         syncing: "雲端同步中…",
         synced: "已雲端同步",
+        savedLocally: "儲存在此瀏覽器",
       },
       groups: {
         btnLabel: "群組",
@@ -740,6 +741,7 @@
         signedInAs: "Signed in",
         syncing: "Syncing…",
         synced: "Synced to cloud",
+        savedLocally: "Saved in this browser",
       },
       groups: {
         btnLabel: "Groups",
@@ -1267,6 +1269,7 @@
         signedInAs: "ログイン中",
         syncing: "同期中…",
         synced: "クラウド同期済み",
+        savedLocally: "このブラウザに保存",
       },
       groups: {
         btnLabel: "グループ",

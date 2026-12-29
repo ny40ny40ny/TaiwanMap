@@ -827,8 +827,13 @@
     return compilePolygons(feature.geometry, projInset).path2d;
   }
 
-  // Chiayi County surrounds Chiayi City, so its own centre would put both labels on one spot
-  const PREF_LABEL_LONLAT = { 14: [120.67, 23.4] };
+  // Counties whose own centre would put the label on top of a neighbour's
+  const PREF_LABEL_LONLAT = {
+    "02": [121.6, 24.9],
+    "03": [121.82, 25.2],
+    "05": [120.86, 24.82],
+    "14": [120.67, 23.4],
+  };
 
   function compileAllPrefectures() {
     state.prefItems = [];
@@ -2084,12 +2089,12 @@
     ctx.textBaseline = "alphabetic";
     ctx.font = `700 ${compact ? 11 : 12.5}px ${titleFont}`;
     ctx.fillStyle = "#24476e";
-    ctx.fillText(prefName(pref), box.x + (compact ? 8 : 12), box.y + (compact ? 17 : 22));
+    ctx.fillText(prefName(pref), box.x + (compact ? 8 : 12), box.y + (compact ? 17 : 22), box.w - 16);
 
     ctx.font = `500 ${compact ? 9.5 : 10.5}px ${bodyFont}`;
     ctx.fillStyle = "#5b6d82";
     const subTxt = isRailMode && !compact ? t("rail.insetSub") : t(compact ? "map.insetSubCompact" : "map.insetSub", { n: cnt });
-    ctx.fillText(subTxt, box.x + (compact ? 8 : 12), box.y + (compact ? 29 : 37));
+    ctx.fillText(subTxt, box.x + (compact ? 8 : 12), box.y + (compact ? 29 : 37), box.w - 16);
 
     const path = state.insetPaths.get(code);
     if (path) {
@@ -5628,9 +5633,13 @@
     }
   }
 
+  function isLocalStore() {
+    return Boolean(window.FirebaseClient && window.FirebaseClient.isLocal);
+  }
+
   /* Without a cloud backend, groups and spots live in this browser: hide what needs an account */
   function applyLocalModeUI() {
-    if (!window.FirebaseClient || !window.FirebaseClient.isLocal) return;
+    if (!isLocalStore()) return;
     if (el.authWrap) el.authWrap.classList.add("hidden");
     if (el.btnSettingsFeedback) el.btnSettingsFeedback.classList.add("hidden");
     const notice = document.querySelector(".comm-submit-notice");
@@ -6508,7 +6517,7 @@
     }
 
     // Groups List View
-    el.drawerKicker.textContent = t("auth.synced");
+    el.drawerKicker.textContent = t(isLocalStore() ? "auth.savedLocally" : "auth.synced");
     el.drawerTitle.textContent = t("groups.drawerTitle");
     el.drawerSubtitle.textContent = t("groups.drawerSubtitle");
 
@@ -6879,7 +6888,7 @@
         if (!el.authDdSync) return;
         const syncing = status === "syncing";
         el.authDdSync.classList.toggle("syncing", syncing);
-        el.authDdSync.textContent = syncing ? t("auth.syncing") : t("auth.synced");
+        el.authDdSync.textContent = syncing ? t("auth.syncing") : t(isLocalStore() ? "auth.savedLocally" : "auth.synced");
       });
     };
 
@@ -8145,7 +8154,7 @@
     };
 
     // Spatial-grid viewport station rendering (ONLY visits visible grid cells!)
-    if (state.showRailsLayer && k >= 1.6 && state.railStationGrid) {
+    if (state.showRailsLayer && k >= 2 && state.railStationGrid) {
       const showAllStns = k >= 4;
       const catBitMap = { hsr: 1, tra: 2, metro: 4, lrt: 8, forest: 16, cable: 32 };
       const reqBit = activeCat === "all" ? 0 : (catBitMap[activeCat] || 0);
@@ -8175,7 +8184,7 @@
             ctx.strokeStyle = isHub ? "#1b2d42" : "#5b6d82";
             ctx.stroke();
 
-            if (!fast && (isHub || k >= 5) && getStationHoverT("railStation", s.idx) <= 0.01) {
+            if (!fast && (isHub ? k >= 3 : k >= 5) && getStationHoverT("railStation", s.idx) <= 0.01) {
               tryLabel(s.name, sx, sy, isHub ? "#1b2d42" : "#44566a", isHub, false, { type: "railStation", idx: s.idx, code: `s-${s.idx}` });
             }
           }
@@ -8567,7 +8576,7 @@
         if (bestIdx !== -1) return { type: "railStation", idx: bestIdx, code: `s-${bestIdx}` };
       }
 
-      if (k >= 1.6 && state.railStationGrid) {
+      if (k >= 2 && state.railStationGrid) {
         const showAllStns = k >= 4;
         const cgx = Math.floor(mx / RAIL_STN_CELL);
         const cgy = Math.floor(my / RAIL_STN_CELL);

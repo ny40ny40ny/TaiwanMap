@@ -1,0 +1,270 @@
+{
+  "en": {
+    "01": {
+      "name": "Taipei",
+      "region": "Northern",
+      "capital": "Xinyi District",
+      "tagline": "Skyscrapers, century-old temples and Beitou hot springs"
+    },
+    "02": {
+      "name": "New Taipei",
+      "region": "Northern",
+      "capital": "Banqiao District",
+      "tagline": "Hillside Jiufen, Tamsui sunsets and Yehliu's strange rocks"
+    },
+    "03": {
+      "name": "Keelung",
+      "region": "Northern",
+      "capital": "Zhongzheng District",
+      "tagline": "Rainy harbour, Miaokou night market and coastal forts"
+    },
+    "04": {
+      "name": "Taoyuan",
+      "region": "Northern",
+      "capital": "Taoyuan District",
+      "tagline": "Taiwan's gateway, Daxi Old Street and a land of ponds"
+    },
+    "05": {
+      "name": "Hsinchu City",
+      "region": "Northern",
+      "capital": "North District",
+      "tagline": "The Windy City: old gates, temple snacks and a 17 km coast"
+    },
+    "06": {
+      "name": "Hsinchu County",
+      "region": "Northern",
+      "capital": "Zhubei City",
+      "tagline": "Neiwan Old Street, Hakka culture and misty mountains"
+    },
+    "07": {
+      "name": "Yilan",
+      "region": "Northern",
+      "capital": "Yilan City",
+      "tagline": "Lanyang Plain, Jiaoxi hot springs and Guishan Island views"
+    },
+    "08": {
+      "name": "Miaoli",
+      "region": "Central",
+      "capital": "Miaoli City",
+      "tagline": "Old mountain railway, tung blossoms and Hakka flavours"
+    },
+    "09": {
+      "name": "Taichung",
+      "region": "Central",
+      "capital": "Xitun District",
+      "tagline": "Gaomei Wetlands sunsets, the opera house and Fengjia night market"
+    },
+    "10": {
+      "name": "Changhua",
+      "region": "Central",
+      "capital": "Changhua City",
+      "tagline": "Baguashan Buddha, historic Lukang and a railway roundhouse"
+    },
+    "11": {
+      "name": "Nantou",
+      "region": "Central",
+      "capital": "Nantou City",
+      "tagline": "Sun Moon Lake, Cingjing pastures and the Hehuan peaks"
+    },
+    "12": {
+      "name": "Yunlin",
+      "region": "Central",
+      "capital": "Douliu City",
+      "tagline": "Beigang's Mazu temple, glove puppetry and Gukeng coffee"
+    },
+    "13": {
+      "name": "Chiayi City",
+      "region": "Southern",
+      "capital": "East District",
+      "tagline": "Forest railway gateway, timber houses and turkey rice"
+    },
+    "14": {
+      "name": "Chiayi County",
+      "region": "Southern",
+      "capital": "Taibao City",
+      "tagline": "Alishan sunrises, seas of clouds and high-mountain tea"
+    },
+    "15": {
+      "name": "Tainan",
+      "region": "Southern",
+      "capital": "Anping District",
+      "tagline": "Old-capital landmarks, Anping's lanes and classic street food"
+    },
+    "16": {
+      "name": "Kaohsiung",
+      "region": "Southern",
+      "capital": "Lingya District",
+      "tagline": "Harbour waterfront, Fo Guang Shan and breezy Cijin"
+    },
+    "17": {
+      "name": "Pingtung",
+      "region": "Southern",
+      "capital": "Pingtung City",
+      "tagline": "Kenting's blue seas and the sea turtles of Xiaoliuqiu"
+    },
+    "18": {
+      "name": "Hualien",
+      "region": "Eastern",
+      "capital": "Hualien City",
+      "tagline": "Pacific shores, gorges and the fields of the Rift Valley"
+    },
+    "19": {
+      "name": "Taitung",
+      "region": "Eastern",
+      "capital": "Taitung City",
+      "tagline": "Hot-air balloons, Chishang rice fields, Green Island and Lanyu"
+    },
+    "20": {
+      "name": "Penghu",
+      "region": "Outlying Islands",
+      "capital": "Magong City",
+      "tagline": "Basalt isles, the Twin-Heart Stone Weir and summer fireworks"
+    },
+    "21": {
+      "name": "Kinmen",
+      "region": "Outlying Islands",
+      "capital": "Jincheng Township",
+      "tagline": "Minnan villages, wartime tunnels and kaoliang liquor"
+    },
+    "22": {
+      "name": "Lienchiang (Matsu)",
+      "region": "Outlying Islands",
+      "capital": "Nangan Township",
+      "tagline": "Blue Tears, stone villages and island fortifications"
+    }
+  },
+  "ja": {
+    "01": {
+      "name": "台北市",
+      "region": "北部",
+      "capital": "信義区",
+      "tagline": "超高層ビルと百年の古廟、北投温泉の都"
+    },
+    "02": {
+      "name": "新北市",
+      "region": "北部",
+      "capital": "板橋区",
+      "tagline": "九份の坂道、淡水の夕日と野柳の奇岩"
+    },
+    "03": {
+      "name": "基隆市",
+      "region": "北部",
+      "capital": "中正区",
+      "tagline": "雨の港町、廟口夜市と海辺の砲台跡"
+    },
+    "04": {
+      "name": "桃園市",
+      "region": "北部",
+      "capital": "桃園区",
+      "tagline": "台湾の空の玄関口、大渓老街とため池の風景"
+    },
+    "05": {
+      "name": "新竹市",
+      "region": "北部",
+      "capital": "北区",
+      "tagline": "風の街の史跡、城隍廟グルメと17キロの海岸線"
+    },
+    "06": {
+      "name": "新竹県",
+      "region": "北部",
+      "capital": "竹北市",
+      "tagline": "内湾老街、客家文化と霧に包まれる山里"
+    },
+    "07": {
+      "name": "宜蘭県",
+      "region": "北部",
+      "capital": "宜蘭市",
+      "tagline": "蘭陽平原、礁渓温泉と亀山島を望む海"
+    },
+    "08": {
+      "name": "苗栗県",
+      "region": "中部",
+      "capital": "苗栗市",
+      "tagline": "旧山線の鉄道遺産、桐の花と客家の味"
+    },
+    "09": {
+      "name": "台中市",
+      "region": "中部",
+      "capital": "西屯区",
+      "tagline": "高美湿地の夕日、歌劇院と逢甲夜市"
+    },
+    "10": {
+      "name": "彰化県",
+      "region": "中部",
+      "capital": "彰化市",
+      "tagline": "八卦山大仏、古都鹿港と扇形車庫"
+    },
+    "11": {
+      "name": "南投県",
+      "region": "中部",
+      "capital": "南投市",
+      "tagline": "日月潭の湖景、清境の草原と合歓山の峰々"
+    },
+    "12": {
+      "name": "雲林県",
+      "region": "中部",
+      "capital": "斗六市",
+      "tagline": "北港の媽祖信仰、布袋戯と古坑コーヒー"
+    },
+    "13": {
+      "name": "嘉義市",
+      "region": "南部",
+      "capital": "東区",
+      "tagline": "森林鉄道の起点、木造家屋と七面鳥ご飯"
+    },
+    "14": {
+      "name": "嘉義県",
+      "region": "南部",
+      "capital": "太保市",
+      "tagline": "阿里山の日の出と雲海、高山茶の香り"
+    },
+    "15": {
+      "name": "台南市",
+      "region": "南部",
+      "capital": "安平区",
+      "tagline": "古都の史跡、安平老街と本場の小吃"
+    },
+    "16": {
+      "name": "高雄市",
+      "region": "南部",
+      "capital": "苓雅区",
+      "tagline": "港町のウォーターフロント、仏光山と旗津の海風"
+    },
+    "17": {
+      "name": "屏東県",
+      "region": "南部",
+      "capital": "屏東市",
+      "tagline": "墾丁の青い海、台湾最南端と小琉球のウミガメ"
+    },
+    "18": {
+      "name": "花蓮県",
+      "region": "東部",
+      "capital": "花蓮市",
+      "tagline": "太平洋の海岸、峡谷の山々と縦谷の田園"
+    },
+    "19": {
+      "name": "台東県",
+      "region": "東部",
+      "capital": "台東市",
+      "tagline": "熱気球、池上の稲穂と緑島・蘭嶼"
+    },
+    "20": {
+      "name": "澎湖県",
+      "region": "離島",
+      "capital": "馬公市",
+      "tagline": "玄武岩の島々、双心石滬と夏の花火"
+    },
+    "21": {
+      "name": "金門県",
+      "region": "離島",
+      "capital": "金城鎮",
+      "tagline": "閩南集落、戦地の坑道と高粱酒の香り"
+    },
+    "22": {
+      "name": "連江県（馬祖）",
+      "region": "離島",
+      "capital": "南竿郷",
+      "tagline": "青の涙、石造り集落と海の要塞"
+    }
+  }
+}
