@@ -7896,8 +7896,8 @@
     if (state.railRegionFilter !== "all" && !l.regs.includes(state.railRegionFilter)) return false;
     if (state.railOpFilter !== "all" && l.op !== state.railOpFilter) return false;
     if (state.railOnlyWithAtts && !(l.nearAtts && l.nearAtts.length)) return false;
-    const q = (state.railFilterText || "").trim().toLowerCase();
-    if (q && !l.name.toLowerCase().includes(q) && !l.op.toLowerCase().includes(q)) return false;
+    const q = searchKey(state.railFilterText).trim();
+    if (q && !searchKey(l.name).includes(q) && !searchKey(l.op).includes(q)) return false;
     if (viewBbox) {
       const b = l.bbox;
       if (b[2] < viewBbox[0] || b[0] > viewBbox[2] || b[3] < viewBbox[1] || b[1] > viewBbox[3]) return false;
@@ -8959,13 +8959,13 @@
       const ac = document.getElementById(acId);
       if (!inp || !ac) return;
       const updateList = () => {
-        const q = inp.value.trim().toLowerCase();
+        const q = searchKey(inp.value.trim());
         if (!q) { ac.classList.add("hidden"); return; }
         const hits = state.railCompiledStations
-          .filter((s) => s.name.toLowerCase().includes(q))
+          .filter((s) => searchKey(s.name).includes(q))
           .sort((a, b) => {
-            const aExact = a.name.toLowerCase() === q ? 1 : 0;
-            const bExact = b.name.toLowerCase() === q ? 1 : 0;
+            const aExact = searchKey(a.name) === q ? 1 : 0;
+            const bExact = searchKey(b.name) === q ? 1 : 0;
             if (aExact !== bExact) return bExact - aExact;
             return b.lines.length - a.lines.length;
           })
@@ -9973,11 +9973,21 @@
   }
 
   /* -------------------- Search -------------------- */
+  /* People type 台 for the official 臺, so both match */
+  function searchKey(value) {
+    return String(value || "").toLowerCase().replace(/台/g, "臺");
+  }
+
+  /* Tells apart stations that share a name, e.g. the two 新埔 */
+  function stationLineNames(s) {
+    return s.lines.map((id) => state.railCompiledById.get(id)).filter(Boolean).map((l) => l.name).join("、");
+  }
+
   /* 0 = exact, 1 = starts with, 2 = contains — so exact matches list first */
   function searchRank(q, ...names) {
     let best = 2;
     for (const n of names) {
-      const s = String(n || "").toLowerCase();
+      const s = searchKey(n);
       if (s === q) return 0;
       if (s.startsWith(q)) best = 1;
     }
@@ -9985,7 +9995,7 @@
   }
 
   function renderSearchDropdown(rawQuery) {
-    const q = rawQuery.trim().toLowerCase();
+    const q = searchKey(rawQuery.trim());
     el.searchClear.classList.toggle("hidden", !q);
     if (!q) {
       el.searchDropdown.classList.add("hidden");
@@ -9996,18 +10006,18 @@
       const airportHits = state.compiledAirports
         .filter(
           (a) =>
-            a.iata.toLowerCase().includes(q) ||
-            a.icao.toLowerCase().includes(q) ||
-            a.nameZh.toLowerCase().includes(q) ||
-            a.nameJa.toLowerCase().includes(q) ||
-            a.nameEn.toLowerCase().includes(q)
+            searchKey(a.iata).includes(q) ||
+            searchKey(a.icao).includes(q) ||
+            searchKey(a.nameZh).includes(q) ||
+            searchKey(a.nameJa).includes(q) ||
+            searchKey(a.nameEn).includes(q)
         )
         .slice(0, 5);
       const lineHits = state.railCompiledLines
-        .filter((l) => l.name.toLowerCase().includes(q) || l.op.toLowerCase().includes(q))
+        .filter((l) => searchKey(l.name).includes(q) || searchKey(l.op).includes(q))
         .slice(0, 7);
       const stnHits = state.railCompiledStations
-        .filter((s) => s.name.toLowerCase().includes(q))
+        .filter((s) => searchKey(s.name).includes(q))
         .sort((a, b) => searchRank(q, a.name) - searchRank(q, b.name) || b.lines.length - a.lines.length)
         .slice(0, 8);
 
@@ -10055,7 +10065,7 @@
               <div class="search-badge-pref">🚉</div>
               <div class="search-item-info">
                 <div class="search-item-title">${escapeHtml(s.name)}</div>
-                <div class="search-item-sub">${escapeHtml(t("rail.transfersCount", { n: s.lines.length }))}</div>
+                <div class="search-item-sub">${escapeHtml(stationLineNames(s))}</div>
               </div>
             </button>
           `);
@@ -10094,23 +10104,23 @@
     const airportHits = state.compiledAirports
       .filter(
         (a) =>
-          a.iata.toLowerCase().includes(q) ||
-          a.icao.toLowerCase().includes(q) ||
-          a.nameZh.toLowerCase().includes(q) ||
-          a.nameJa.toLowerCase().includes(q) ||
-          a.nameEn.toLowerCase().includes(q)
+          searchKey(a.iata).includes(q) ||
+          searchKey(a.icao).includes(q) ||
+          searchKey(a.nameZh).includes(q) ||
+          searchKey(a.nameJa).includes(q) ||
+          searchKey(a.nameEn).includes(q)
       )
       .slice(0, 5);
 
     const prefHits = state.prefectures
       .filter(
         (p) =>
-          p.nameZh.toLowerCase().includes(q) ||
-          p.nameEn.toLowerCase().includes(q) ||
-          p.romaji.toLowerCase().includes(q) ||
-          p.region.toLowerCase().includes(q) ||
-          prefName(p).toLowerCase().includes(q) ||
-          prefRegion(p).toLowerCase().includes(q)
+          searchKey(p.nameZh).includes(q) ||
+          searchKey(p.nameEn).includes(q) ||
+          searchKey(p.romaji).includes(q) ||
+          searchKey(p.region).includes(q) ||
+          searchKey(prefName(p)).includes(q) ||
+          searchKey(prefRegion(p)).includes(q)
       )
       .sort((a, b) => searchRank(q, a.nameZh, a.nameEn, a.romaji, prefName(a)) - searchRank(q, b.nameZh, b.nameEn, b.romaji, prefName(b)))
       .slice(0, 5);
@@ -10118,15 +10128,15 @@
     const attHits = allAttractions()
       .filter(
         (a) =>
-          a.name.toLowerCase().includes(q) ||
-          a.nameEn.toLowerCase().includes(q) ||
-          a.municipalityName.toLowerCase().includes(q) ||
-          a.category.toLowerCase().includes(q) ||
-          a.tagline.toLowerCase().includes(q) ||
-          attrName(a).toLowerCase().includes(q) ||
-          attrMuni(a).toLowerCase().includes(q) ||
-          attrCategory(a.category).toLowerCase().includes(q) ||
-          attrTagline(a).toLowerCase().includes(q)
+          searchKey(a.name).includes(q) ||
+          searchKey(a.nameEn).includes(q) ||
+          searchKey(a.municipalityName).includes(q) ||
+          searchKey(a.category).includes(q) ||
+          searchKey(a.tagline).includes(q) ||
+          searchKey(attrName(a)).includes(q) ||
+          searchKey(attrMuni(a)).includes(q) ||
+          searchKey(attrCategory(a.category)).includes(q) ||
+          searchKey(attrTagline(a)).includes(q)
       )
       .slice(0, 8);
 

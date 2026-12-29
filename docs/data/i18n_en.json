@@ -1604,6 +1604,160 @@
       "bestSeason": "Late afternoons from October to April",
       "hours": "Check official notice"
     },
+    "kaohsiung-formosa-boulevard-station": {
+      "name": "Formosa Boulevard Station – Dome of Light",
+      "municipalityName": "Sinsing District",
+      "tagline": "A stained-glass sky inside a metro station",
+      "description": "Beneath the Dagangpu roundabout, where Zhongshan and Zhongzheng Roads meet, this station links Kaohsiung's Red and Orange Lines. In its concourse, the vast Dome of Light spreads overhead, turning a commuter space into an underground gallery.\n\nLook up to study the details of the glass, then walk the short distance to Liuhe Night Market. It works well as a hub: explore the city by metro in the day and return in the evening for photos and food.",
+      "highlights": [
+        "Dome of Light glass artwork",
+        "Red and Orange Line interchange",
+        "Close to Liuhe Night Market"
+      ],
+      "access": "Formosa Boulevard Station, Kaohsiung MRT Red and Orange Lines",
+      "bestSeason": "Year-round, including rainy days",
+      "hours": "Check official notice"
+    },
+    "kaohsiung-qishan-old-street": {
+      "name": "Qishan Old Street",
+      "municipalityName": "Qishan District",
+      "tagline": "Baroque façades in Taiwan's banana town",
+      "description": "The old street is Zhongshan Road, laid out in the Japanese era as the town's main avenue. It keeps its Baroque-style shopfronts and a listed row of stone-arched walkways, whose decorated gables recall years of prosperity.\n\nBeside it stands Qishan Station, once a stop on the Qiwei sugar railway line and now a restored landmark. The town is known for bananas, so try a banana snack or ice dessert before exploring the lanes.",
+      "highlights": [
+        "Baroque-style shopfronts",
+        "Stone-arched arcades",
+        "Restored Qishan Station"
+      ],
+      "access": "Take a bus from HSR Zuoying Station to Qishan, then walk",
+      "bestSeason": "October to April; weekends are busy",
+      "hours": "Check official notice"
+    },
+    "kaohsiung-weiwuying": {
+      "name": "National Kaohsiung Center for the Arts (Weiwuying)",
+      "municipalityName": "Fengshan District",
+      "tagline": "One sweeping roof for the performing arts",
+      "description": "Set at the north-eastern edge of a metropolitan park, Weiwuying was designed by Dutch architect Francine Houben. A single undulating roof covers its opera house, concert hall, playhouse and recital hall, making it southern Taiwan's first national-level performing arts venue.\n\nEven without a ticket, the open space beneath the roof is worth visiting for its curves, light and breeze. An outdoor theatre joins the lawns to the south, where locals come to unwind in the evening.",
+      "highlights": [
+        "Undulating single roof",
+        "Four indoor performance halls",
+        "Outdoor theatre and park lawns"
+      ],
+      "access": "Walk from Weiwuying Station on the Kaohsiung MRT Orange Line",
+      "bestSeason": "Year-round; most pleasant towards evening",
+      "hours": "Check official notice"
+    },
+    "kaohsiung-eda-theme-park": {
+      "name": "E-DA Theme Park",
+      "municipalityName": "Dashu District",
+      "tagline": "Ancient Greek adventures in southern Taiwan",
+      "description": "Part of the E-DA World complex in Dashu, this park officially opened at the end of 2010. Its theme is ancient Greece, with buildings and streetscapes that create a Mediterranean mood from the moment you enter.\n\nThrill rides share the park with attractions for families, so different ages can find their own pace. Shopping and hotels are close by for a full day out. Come early on a weekday to avoid the longest queues.",
+      "highlights": [
+        "Ancient Greek streetscapes",
+        "Thrill rides and family attractions",
+        "Shopping and hotels nearby"
+      ],
+      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "bestSeason": "Weekdays from October to April",
+      "hours": "Check official notice"
+    },
+    "pingtung-kenting-national-park": {
+      "name": "Kenting National Park",
+      "municipalityName": "Hengchun Township",
+      "tagline": "Taiwan's southern tip, where forest meets reef",
+      "description": "Established in 1982 as Taiwan's first post-war national park, Kenting covers land and sea around the Hengchun Peninsula. Tropical forest, limestone landforms, coral reefs and beaches lie close together, so the scenery changes constantly.\n\nFollow the coast road from beach to headland, or enter the forest to see uplifted coral formations. Street stalls enliven Kenting Street after dark. Strong downslope winds blow in winter, so check conditions before any water activity.",
+      "highlights": [
+        "Coral coast and beaches",
+        "Tropical forest and limestone landforms",
+        "Kenting Street after dark"
+      ],
+      "access": "Take the Kenting Express bus from HSR Zuoying Station",
+      "bestSeason": "April to June and September to November",
+      "hours": "Check official notice"
+    },
+    "pingtung-eluanbi-lighthouse": {
+      "name": "Eluanbi Lighthouse",
+      "municipalityName": "Hengchun Township",
+      "tagline": "The white tower facing the Bashi Channel",
+      "description": "First completed in 1883 as part of a modern coastal lighthouse network, Eluanbi was destroyed in 1895 and rebuilt in 1898. Repaired several times since, it became a national monument in 2024 and remains the emblem of Taiwan's far south.\n\nThe white tower stands out against lawns and blue sky, with the Bashi Channel beyond. Walk among coral rocks and coastal plants, then continue to the nearby marker for Taiwan's southernmost point.",
+      "highlights": [
+        "National monument lighthouse",
+        "Bashi Channel views",
+        "Trails among coral rocks"
+      ],
+      "access": "Take a bus from Hengchun or Kenting to Eluanbi",
+      "bestSeason": "October to May; expect strong winds in winter",
+      "hours": "Check official notice"
+    },
+    "pingtung-national-museum-marine-biology": {
+      "name": "National Museum of Marine Biology and Aquarium",
+      "municipalityName": "Checheng Township",
+      "tagline": "Walk beneath the sea at Taiwan's marine museum",
+      "description": "Opened in 2000 on the coast below Guishan, this national museum combines display, education and research. Its exhibits lead visitors through marine life, from the waters of Taiwan to the world of coral.\n\nIn the underwater tunnel, fish glide overhead and alongside, a memorable moment for children and adults alike. Allow half a day for the large site; it is also a handy indoor choice on hot or rainy days.",
+      "highlights": [
+        "Underwater tunnel",
+        "Exhibits on Taiwan's waters",
+        "Family-friendly marine education"
+      ],
+      "access": "Take a bus from Hengchun, or drive",
+      "bestSeason": "Year-round; summer holidays are busy",
+      "hours": "Check official notice"
+    },
+    "pingtung-xiaoliuqiu": {
+      "name": "Xiaoliuqiu (Liuqiu Island)",
+      "municipalityName": "Liuqiu Township",
+      "tagline": "A coral island of sea turtles and Vase Rock",
+      "description": "About 15 kilometres south-west of Donggang, this coral limestone island covers less than seven square kilometres. Caves and curious rocks mark its shore, above all Vase Rock, a sea stack that is wider at the top than at its base.\n\nGreen turtles are often seen in the clear water; keep your distance and never touch or chase them. The island is quick to circle, taking in caves, fishing villages and sunsets, and an overnight stay reveals its quieter side.",
+      "highlights": [
+        "Vase Rock",
+        "Clear water with sea turtles",
+        "Coral limestone caves"
+      ],
+      "access": "Take a boat from Donggang harbour",
+      "bestSeason": "April to October; check sea conditions first",
+      "hours": "Check official notice"
+    },
+    "pingtung-hengchun-old-town": {
+      "name": "Hengchun Old Town",
+      "municipalityName": "Hengchun Township",
+      "tagline": "A Qing walled town with all its gates",
+      "description": "After the Mudan Incident, the Qing court created Hengchun County and began its walls in 1875, finishing in 1879. It is the only surviving walled city in Taiwan to keep all of its gates, and is now a national monument.\n\nThe four gates stand among the streets of the small town and can be linked on foot or by bicycle. Old walls and everyday traffic share the scene; finish with local snacks in the old streets.",
+      "highlights": [
+        "All four original gates",
+        "Qing-era wall remains",
+        "Snacks and small-town strolls"
+      ],
+      "access": "Take a bus from HSR Zuoying Station to Hengchun Bus Station, then walk",
+      "bestSeason": "October to May; winter winds can be strong",
+      "hours": "Check official notice"
+    },
+    "pingtung-sichongxi-hot-spring": {
+      "name": "Sichongxi Hot Springs",
+      "municipalityName": "Checheng Township",
+      "tagline": "A long-loved spa village in the hills of Hengchun",
+      "description": "Sichongxi in Checheng is a sedimentary-rock hot spring and a rare spa area on the Hengchun Peninsula. The village follows a stream valley, at a pace quite unlike the busy Kenting coast.\n\nSeveral hot spring inns offer different ways to bathe. Spend the day at the marine museum or Hengchun's old town, then soak away the fatigue here in the evening. Drink water beforehand and avoid staying in too long.",
+      "highlights": [
+        "Sedimentary-rock hot spring",
+        "Inns along the valley",
+        "Easy to pair with Hengchun"
+      ],
+      "access": "Take a bus from Hengchun or Checheng, or drive",
+      "bestSeason": "November to March",
+      "hours": "Check official notice"
+    },
+    "pingtung-dapeng-bay": {
+      "name": "Dapeng Bay National Scenic Area",
+      "municipalityName": "Donggang Township",
+      "tagline": "The largest lagoon on Taiwan's south-west coast",
+      "description": "Dapeng Bay is the largest lagoon on the south-west coast of Taiwan's main island. The scenic area was created in 1997 and took in Xiaoliuqiu in 2000. Calm water, wetlands and broad skies contrast with the surf outside.\n\nA cycle route around the bay passes lagoon views, wetlands and the striking Dapeng Bay Bridge. Watch the sunset, then try the seafood in nearby Donggang, or continue by boat to Xiaoliuqiu.",
+      "highlights": [
+        "Lagoon and wetland scenery",
+        "Bayside cycling route",
+        "Sunset by Dapeng Bay Bridge"
+      ],
+      "access": "Take a bus or taxi from central Donggang, or drive",
+      "bestSeason": "October to April, especially towards evening",
+      "hours": "Check official notice"
+    },
     "hualien-taroko": {
       "name": "Taroko National Park",
       "municipalityName": "Xiulin Township",
@@ -1799,6 +1953,76 @@
       "access": "Small plane or ferry from Taitung, with summer ferries from Houbihu in Pingtung; services depend heavily on weather",
       "bestSeason": "April to September for calmer seas; flying-fish season runs roughly February to June, so follow village rules",
       "hours": "Island open at all times; follow local rules for villages and shops"
+    },
+    "penghu-double-heart-stone-weir": {
+      "name": "Twin-Heart Stone Weir",
+      "municipalityName": "Qimei Township",
+      "tagline": "Two stone hearts revealed by the tide",
+      "description": "Below the sea cliffs of Donghu Village, this is the only stone weir on Qimei, famous for its two linked heart-shaped enclosures. Such weirs use the rise and fall of the tide to trap fish. Penghu County listed it as a cultural landscape in 2006.\n\nFrom the cliff, the walls trace a romantic outline in blue water. The tide decides how much is visible, so check the tables first. Stay in the viewing area and off the stones to help preserve this traditional craft.",
+      "highlights": [
+        "Twin-heart stone weir",
+        "Clifftop sea views",
+        "Traditional tidal fishing"
+      ],
+      "access": "Take a boat or flight from Magong to Qimei, then rent a vehicle",
+      "bestSeason": "April to September, around low tide",
+      "hours": "Check official notice"
+    },
+    "penghu-tianhou-temple": {
+      "name": "Penghu Tianhou Temple",
+      "municipalityName": "Magong City",
+      "tagline": "A Mazu temple shaped by four centuries of sea wind",
+      "description": "Dedicated to the sea goddess Mazu, the temple has no certain founding date. A stone tablet unearthed here, recording Shen Yourong's order for the Dutch to withdraw, shows that it existed before 1604, and it is regarded as Taiwan's oldest temple.\n\nThe city's name, Magong, comes from an older name meaning Mazu's Palace, a sign of how closely faith and town grew together. Study the wood and stone carving, then wander the old lanes nearby.",
+      "highlights": [
+        "Regarded as Taiwan's oldest temple",
+        "The Shen Yourong tablet",
+        "Fine wood and stone carving"
+      ],
+      "access": "In central Magong, within walking distance of the harbour",
+      "bestSeason": "Year-round; spring and autumn are comfortable",
+      "hours": "Check official notice"
+    },
+    "penghu-jibei-island": {
+      "name": "Jibei Island",
+      "municipalityName": "Baisha Township",
+      "tagline": "Golden sand and water sports in the North Sea",
+      "description": "Jibei is the largest island in Penghu's North Sea area and belongs to Baisha Township. Its name comes from an older one likening the island to a shell afloat on the sea. The sand spit reaching out from the south is its favourite sight.\n\nSummer brings beach walks, swimming and water sports; use sun protection and choose licensed operators. Away from the sand, look for the traditional stone weirs that show how islanders lived by the tides.",
+      "highlights": [
+        "Jibei sand spit",
+        "Summer water sports",
+        "Traditional stone weirs"
+      ],
+      "access": "Take a boat from Chikan Pier in Baisha Township",
+      "bestSeason": "April to September; winter monsoon winds are strong",
+      "hours": "Check official notice"
+    },
+    "penghu-yuwengdao-lighthouse": {
+      "name": "Yuwengdao Lighthouse",
+      "municipalityName": "Xiyu Township",
+      "tagline": "An ancient beacon at the end of Xiyu",
+      "description": "Standing at the south-western tip of Wai'an Village and once known as the Xiyu tower light, this is one of Taiwan's oldest lighthouses. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
+      "highlights": [
+        "One of Taiwan's oldest lighthouses",
+        "Grassland and sea cliffs",
+        "Nearby Wai'an fishing village"
+      ],
+      "access": "Drive or ride a scooter from Magong across the Penghu Great Bridge to Xiyu",
+      "bestSeason": "April to September",
+      "hours": "Check official notice"
+    },
+    "penghu-wangan-huazhai": {
+      "name": "Wang'an Huazhai Historic Settlement",
+      "municipalityName": "Wang'an Township",
+      "tagline": "An island village built of coral stone",
+      "description": "In Zhongshe Village on the western side of Wang'an Island, Huazhai is one of the few traditional Han settlements in Taiwan to survive largely intact. In 2010 it became the first site listed nationally as an important settlement complex.\n\nIts lanes run between old houses and walls of coral stone and rock, some restored and others still showing their age. People live here, so keep your voice low and do not enter private homes uninvited.",
+      "highlights": [
+        "Traditional coral-stone houses",
+        "First nationally listed important settlement",
+        "Quiet island lanes"
+      ],
+      "access": "Take a boat from Magong to Wang'an, then rent a scooter to Zhongshe Village",
+      "bestSeason": "April to September; confirm boat times first",
+      "hours": "Check official notice"
     },
     "kinmen-zhaishan-tunnel": {
       "name": "Zhaishan Tunnel",

@@ -42,7 +42,7 @@ def L(name, op, cat, rc, col, rels, stns, km, **kw):
 
 
 LINES = [
-    L("台灣高速鐵路", HSR, "hsr", "11", "#ca4f0f", [4500371], "南港 台北 板橋 桃園 新竹 苗栗 台中 彰化 雲林 嘉義 台南 左營", 350),
+    L("台灣高速鐵路", HSR, "hsr", "11", "#c35617", [4500371], "南港 台北 板橋 桃園 新竹 苗栗 台中 彰化 雲林 嘉義 台南 左營", 350),
     L("縱貫線北段", TRA, "tra", "12", TRA_BLUE, [5867234, 5867233],
       "基隆 三坑 八堵 七堵 百福 五堵 汐止 汐科 南港 松山 臺北 萬華 板橋 浮洲 樹林 南樹林 山佳 鶯歌 鳳鳴 桃園 內壢 中壢 平鎮 埔心 "
       "楊梅 富岡 新富 北湖 湖口 新豐 竹北 北新竹 新竹 三姓橋 香山 崎頂 竹南", 125.4),
@@ -89,10 +89,10 @@ LINES = [
     L("高雄捷運橘線", KRT, "metro", "14", "#faa73f", [6825570], None, 14.4),
 
     L("淡海輕軌綠山線", NTM, "lrt", "21", "#e5554f", [9154524], None, 7.3),
-    L("淡海輕軌藍海線", NTM, "lrt", "21", "#f08a86", [5990742, 9154524],
+    L("淡海輕軌藍海線", NTM, "lrt", "21", "#e5554f", [5990742, 9154524],
       "紅樹林 竿蓁林 淡金鄧公 淡江大學 淡金北新 新市一路 淡水行政中心 濱海義山 濱海沙崙 臺北海洋大學 沙崙 淡水漁人碼頭", 9.0),
     L("安坑輕軌", NTM, "lrt", "21", "#c3b091", [15443526], None, 7.5),
-    L("高雄環狀輕軌", KRT, "lrt", "21", "#7cbd52", [6826886], None, 22.1, loop=True),
+    L("高雄環狀輕軌", KRT, "lrt", "21", "#81c03a", [6826886], None, 22.1, loop=True),
 
     L("阿里山線（本線）", AFR, "forest", "22", "#b5332e", [5570989],
       "嘉義 北門 鹿麻產 竹崎 木屐寮 樟腦寮 獨立山 梨園寮 交力坪 水社寮 奮起湖 多林 十字路 二萬平 神木 阿里山", 71.4),
@@ -111,8 +111,8 @@ LINES = [
     L("蒜頭糖廠五分車", TSC, "forest", "22", "#8c6d3f", [], "故宮南院 蒜頭車站 五分車高鐵站", 5.0, way_names=["蒜頭蔗埕文化園區五分車"]),
     L("橋頭糖廠五分車", TSC, "forest", "22", "#8c6d3f", [], "捷運橋頭糖廠站 高雄花卉農園中心站", 1.5, way_names=["高雄花卉農園中心五分車"]),
 
-    L("貓空纜車", TPE, "cable", "13", "#5aa469", [17787820], "動物園 動物園南 指南宮 貓空", 4.0),
-    L("日月潭纜車", "日月潭纜車公司", "cable", "13", "#3d8fb3", [], "日月潭端車站 九族端車站", 1.9, way_names=["日月潭纜車"]),
+    L("貓空纜車", TPE, "cable", "13", "#00afe2", [17787820], "動物園 動物園南 指南宮 貓空", 4.0),
+    L("日月潭纜車", "日月潭纜車公司", "cable", "13", "#96d2f3", [], "日月潭端車站 九族端車站", 1.9, way_names=["日月潭纜車"]),
 ]
 
 # Alternative spellings in OSM -> name used here
@@ -439,16 +439,20 @@ def train_types(lines):
     chukuang = T("莒光號", "Chu-Kuang Express", "exp", 1)
     west = [puyuma, taroko, tc3000, tzechiang, chukuang, rapid, local]
     south = [puyuma, tc3000, tzechiang, chukuang, rapid, local]
+    # checked against the TRA open-data timetable (ods.trc.com.tw) for 2026-12-30, 2027-01-02 and 2027-01-03
+    mountain, coast = [puyuma, tc3000, tzechiang, rapid, local], south
+    taitung = [puyuma, tc3000, chukuang, rapid, local]
     allstop = [T("各站停車", "All Stops")]
     forest = T("阿里山林鐵列車", "Alishan Forest Railway Train", "sight", 1)
     table = {
         "台灣高速鐵路": [T("直達車（1字頭）", "Express (100 series)", "shink", 1),
                     T("半直達車（2・3・6字頭）", "Semi-Express (200/300/600 series)", "ltd", 1),
-                    T("各站停車（5・8字頭）", "All Stops (500/800 series)", "exp", 1)],
-        "縱貫線北段": west, "縱貫線南段": south, "臺中線（山線）": west,
-        "海岸線（海線）": [tzechiang, chukuang, rapid, local],
-        "屏東線": south, "南迴線": [T("藍皮解憂號", "Breezy Blue", "sight", 1), puyuma, tc3000, tzechiang, chukuang, local],
-        "臺東線": south, "北迴線": west, "宜蘭線": west,
+                    T("各站停車（8字頭）", "All Stops (800 series)", "exp", 1)],
+        "縱貫線北段": west, "縱貫線南段": south, "臺中線（山線）": mountain,
+        "海岸線（海線）": coast,
+        "屏東線": south, "南迴線": [T("藍皮解憂號", "Breezy Blue", "sight", 1), *taitung],
+        "臺東線": taitung, "北迴線": west, "宜蘭線": west,
+        "集集線": [rapid, local], "沙崙線": [rapid, local],
         "桃園機場捷運": [T("直達車", "Express", "exp"), T("普通車", "Commuter", "local")],
         "祝山線": [T("祝山觀日列車", "Zhushan Sunrise Train", "sight", 1)],
         "太平山蹦蹦車": [T("蹦蹦車", "Bong-Bong Train", "sight", 1)],

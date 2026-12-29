@@ -102,7 +102,10 @@
     "access": "臺北捷運龍山寺站附近",
     "bestSeason": "全年皆宜，農曆元宵前後別具氣氛",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-longshan-temple_0.jpg",
+      "/assets/images/taipei-longshan-temple_1.jpg"
+    ],
     "lat": 25.037347,
     "lon": 121.499893
   },
@@ -125,7 +128,10 @@
     "access": "位於臺北市大同區大稻埕，交通方式依官方公告",
     "bestSeason": "全年皆宜，農曆春節前最熱鬧",
     "hours": "依官方公告",
-    "images": [],
+    "images": [
+      "/assets/images/taipei-dihua-street_0.jpg",
+      "/assets/images/taipei-dihua-street_1.jpg"
+    ],
     "lat": 25.054418,
     "lon": 121.510162
   },
@@ -1412,7 +1418,9 @@
     "hours": "依官方公告",
     "images": [
       "/assets/images/taichung-miyahara_0.jpg",
-      "/assets/images/taichung-miyahara_1.jpg"
+      "/assets/images/taichung-miyahara_1.jpg",
+      "/assets/images/taichung-miyahara_2.jpg",
+      "/assets/images/taichung-miyahara_3.jpg"
     ],
     "lat": 24.13783333,
     "lon": 120.68352778
@@ -2453,6 +2461,259 @@
     "lon": 120.2669477
   },
   {
+    "id": "kaohsiung-formosa-boulevard-station",
+    "prefCode": "16",
+    "municipalityCode": "64000060",
+    "municipalityName": "新興區",
+    "name": "美麗島站光之穹頂",
+    "nameEn": "Formosa Boulevard Station – Dome of Light",
+    "nameJa": "美麗島駅「光の穹頂」",
+    "category": "城市地標",
+    "tagline": "捷運站裡抬頭就見的彩色玻璃穹頂",
+    "description": "美麗島站位在中山路與中正路交會的大港埔圓環下方，是高雄捷運紅線與橘線的轉乘站。走進大廳，巨大的「光之穹頂」玻璃藝術在頭頂展開，色彩與光影把通勤空間變成地下美術館。\n\n不必出站遠行，抬頭就能欣賞作品細節；出站後步行不遠即是六合夜市。白天可搭捷運串聯市區景點，傍晚再回到這裡拍照、覓食，行程安排相當順路。",
+    "highlights": [
+      "光之穹頂玻璃藝術",
+      "紅橘兩線轉乘樞紐",
+      "鄰近六合夜市"
+    ],
+    "access": "高雄捷運紅線、橘線美麗島站",
+    "bestSeason": "全年皆宜，雨天也適合",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.63144444,
+    "lon": 120.30197222
+  },
+  {
+    "id": "kaohsiung-qishan-old-street",
+    "prefCode": "16",
+    "municipalityCode": "64000300",
+    "municipalityName": "旗山區",
+    "name": "旗山老街",
+    "nameEn": "Qishan Old Street",
+    "nameJa": "旗山老街",
+    "category": "歷史文化",
+    "tagline": "巴洛克街屋與香蕉小鎮的甜味",
+    "description": "旗山老街指的是日治時期開闢的中山路，當時稱為「本通」。街上保留巴洛克式街屋立面，以及登錄為歷史建築的石拱圈亭仔腳，細看山牆紋飾，仍能想像小鎮昔日的繁榮。\n\n老街旁的旗山車站原是糖業鐵路旗尾線的車站，停駛後修復為熱門景點。旗山以香蕉聞名，逛累了不妨來份香蕉點心或冰品，再繞進巷弄尋找老建築。",
+    "highlights": [
+      "巴洛克式街屋立面",
+      "石拱圈亭仔腳",
+      "修復後的旗山車站"
+    ],
+    "access": "可由高鐵左營站搭乘客運至旗山，再步行前往",
+    "bestSeason": "10月至4月；週末人潮較多",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.8854479,
+    "lon": 120.4819467
+  },
+  {
+    "id": "kaohsiung-weiwuying",
+    "prefCode": "16",
+    "municipalityCode": "64000120",
+    "municipalityName": "鳳山區",
+    "name": "衛武營國家藝術文化中心",
+    "nameEn": "National Kaohsiung Center for the Arts (Weiwuying)",
+    "nameJa": "衛武営国家芸術文化センター",
+    "category": "城市地標",
+    "tagline": "一片流線屋頂下的南方藝術殿堂",
+    "description": "衛武營位於都會公園東北側，由荷蘭建築師法蘭馨．侯班設計，以連綿的單一大屋頂覆蓋歌劇院、音樂廳、戲劇院與表演廳，是南臺灣第一座國家級表演藝術場館。\n\n即使沒有購票看戲，也值得走進屋頂下方的開放空間，感受曲面、光影與微風。南側戶外劇場與公園草坪相連，傍晚常有人散步休憩，讓藝術自然融入城市日常。",
+    "highlights": [
+      "流線型單一大屋頂",
+      "四座室內表演廳院",
+      "戶外劇場與公園草坪"
+    ],
+    "access": "高雄捷運橘線衛武營站步行可達",
+    "bestSeason": "全年皆宜，傍晚最舒適",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.62111111,
+    "lon": 120.3394444
+  },
+  {
+    "id": "kaohsiung-eda-theme-park",
+    "prefCode": "16",
+    "municipalityCode": "64000150",
+    "municipalityName": "大樹區",
+    "name": "義大遊樂世界",
+    "nameEn": "E-DA Theme Park",
+    "nameJa": "義大遊楽世界（E-DAテーマパーク）",
+    "category": "主題樂園",
+    "tagline": "古希臘風情的南臺灣主題樂園",
+    "description": "義大遊樂世界位於大樹區，是義大世界的一部分，2010年底正式開幕。園區以古希臘為主題，建築與街景營造出地中海般的異國氛圍，讓遊客一入園就像展開一場海上冒險。\n\n園內兼有刺激遊具與適合家庭同樂的設施，不同年齡層都能找到玩法。樂園周邊還有購物與住宿設施，可以安排一整天；想避開排隊人潮，建議選擇平日並提早入園。",
+    "highlights": [
+      "古希臘主題街景",
+      "刺激與親子設施兼備",
+      "鄰近購物與住宿設施"
+    ],
+    "access": "可由高鐵左營站轉乘公車前往，班次請查詢官方資訊",
+    "bestSeason": "10月至4月的平日",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.728611,
+    "lon": 120.406667
+  },
+  {
+    "id": "pingtung-kenting-national-park",
+    "prefCode": "17",
+    "municipalityCode": "10013040",
+    "municipalityName": "恆春鎮",
+    "name": "墾丁國家公園",
+    "nameEn": "Kenting National Park",
+    "nameJa": "墾丁国家公園",
+    "category": "自然風景",
+    "tagline": "山海相連的臺灣南端國家公園",
+    "description": "墾丁國家公園成立於1982年，是臺灣戰後第一座國家公園，範圍涵蓋恆春半島的陸域與周邊海域。熱帶林、石灰岩地形、珊瑚礁與沙灘集中於此，山海景色變化豐富。\n\n可以沿海岸公路一路停靠沙灘與海岬，也能走進森林認識隆起珊瑚礁地形。入夜後，墾丁大街常有熱鬧攤販。冬季落山風強勁，從事水上活動前務必留意天候與海況。",
+    "highlights": [
+      "珊瑚礁海岸與沙灘",
+      "熱帶林與石灰岩地形",
+      "墾丁大街夜間市集"
+    ],
+    "access": "可由高鐵左營站搭墾丁快線前往",
+    "bestSeason": "4月至6月、9月至11月",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 21.98,
+    "lon": 120.797
+  },
+  {
+    "id": "pingtung-eluanbi-lighthouse",
+    "prefCode": "17",
+    "municipalityCode": "10013040",
+    "municipalityName": "恆春鎮",
+    "name": "鵝鑾鼻燈塔",
+    "nameEn": "Eluanbi Lighthouse",
+    "nameJa": "鵝鑾鼻灯台",
+    "category": "城市地標",
+    "tagline": "守望巴士海峽的南端白塔",
+    "description": "鵝鑾鼻燈塔最初完工於1883年，是清末沿海現代燈塔網的一環。它在1895年遭毀、1898年重建，歷經多次整修，2024年登錄為國定古蹟，是臺灣南端最具代表性的身影。\n\n白色塔身襯著草地與藍天，前方便是巴士海峽。參觀後可在周圍步道看珊瑚礁岩與海岸植物，再前往不遠的臺灣最南點地標，實際感受島嶼盡頭的遼闊。",
+    "highlights": [
+      "國定古蹟白色燈塔",
+      "巴士海峽海景",
+      "珊瑚礁岩步道"
+    ],
+    "access": "可由恆春或墾丁搭公車至鵝鑾鼻",
+    "bestSeason": "10月至5月；冬季注意強風",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 21.9022,
+    "lon": 120.8528
+  },
+  {
+    "id": "pingtung-national-museum-marine-biology",
+    "prefCode": "17",
+    "municipalityCode": "10013230",
+    "municipalityName": "車城鄉",
+    "name": "國立海洋生物博物館",
+    "nameEn": "National Museum of Marine Biology and Aquarium",
+    "nameJa": "国立海洋生物博物館",
+    "category": "主題樂園",
+    "tagline": "走進海底隧道認識臺灣海洋",
+    "description": "國立海洋生物博物館簡稱海生館，2000年正式開放，座落於龜山山麓的海濱。館方以海洋生物為主題，兼具展示、教育與研究功能，帶領遊客從臺灣水域一路認識珊瑚世界。\n\n走在海底隧道裡，魚群從頭頂與身旁游過，是大人小孩都難忘的體驗。館區面積大，建議預留半天慢慢參觀，天氣炎熱或下雨時，也是恆春半島很實用的室內行程。",
+    "highlights": [
+      "海底隧道",
+      "臺灣水域生態展示",
+      "親子海洋教育"
+    ],
+    "access": "可由恆春搭公車前往，或自行開車",
+    "bestSeason": "全年皆宜，暑假人潮較多",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.0467,
+    "lon": 120.6975
+  },
+  {
+    "id": "pingtung-xiaoliuqiu",
+    "prefCode": "17",
+    "municipalityCode": "10013220",
+    "municipalityName": "琉球鄉",
+    "name": "小琉球",
+    "nameEn": "Xiaoliuqiu (Liuqiu Island)",
+    "nameJa": "小琉球",
+    "category": "海島秘境",
+    "tagline": "珊瑚礁小島上的花瓶岩與海龜",
+    "description": "小琉球位於東港西南方約15公里，面積不到7平方公里，是由珊瑚礁石灰岩構成的島嶼。海岸有許多岩洞與奇石，其中上寬下窄的花瓶岩，是全島最知名的地標。\n\n清澈海域常有機會見到海龜，浮潛時請保持距離，不觸摸也不追逐。環島路程不長，可以走訪岩洞、漁村與夕陽景點；若能住上一晚，更能感受遊客散去後的寧靜。",
+    "highlights": [
+      "花瓶岩",
+      "與海龜共游的清澈海域",
+      "珊瑚礁岩洞"
+    ],
+    "access": "由東港碼頭搭船前往",
+    "bestSeason": "4月至10月，出發前留意海況",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.33864444,
+    "lon": 120.36981667
+  },
+  {
+    "id": "pingtung-hengchun-old-town",
+    "prefCode": "17",
+    "municipalityCode": "10013040",
+    "municipalityName": "恆春鎮",
+    "name": "恆春古城",
+    "nameEn": "Hengchun Old Town",
+    "nameJa": "恒春古城",
+    "category": "歷史文化",
+    "tagline": "四座城門俱在的清代縣城",
+    "description": "牡丹社事件之後，清廷設置恆春縣，並於1875年動工築城、1879年落成。如今它是臺灣現存城池中，唯一保有所有城門的一座，也是國定古蹟，見證南疆防務的歷史。\n\n東、西、南、北四座城門散布在小鎮街道之間，步行或騎車就能串連。古老城牆與日常車流並存，逛完城門再鑽進老街品嚐小吃，正是認識恆春生活的好方法。",
+    "highlights": [
+      "完整保留的四座城門",
+      "清代城牆遺跡",
+      "老街小吃與小鎮散步"
+    ],
+    "access": "由高鐵左營站搭客運至恆春轉運站，再步行前往",
+    "bestSeason": "10月至5月；冬季落山風較強",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.00804,
+    "lon": 120.74797
+  },
+  {
+    "id": "pingtung-sichongxi-hot-spring",
+    "prefCode": "17",
+    "municipalityCode": "10013230",
+    "municipalityName": "車城鄉",
+    "name": "四重溪溫泉",
+    "nameEn": "Sichongxi Hot Springs",
+    "nameJa": "四重渓温泉",
+    "category": "溫泉療癒",
+    "tagline": "恆春半島山谷裡的老牌溫泉鄉",
+    "description": "四重溪溫泉位在屏東車城鄉，屬沉積岩溫泉，是恆春半島少見的溫泉鄉。聚落沿著溪谷展開，步調和熱鬧的墾丁海岸截然不同，適合想放慢腳步的旅人。\n\n當地有多家溫泉旅館，可以依喜好選擇泡湯方式。白天遊覽海生館或恆春古城，傍晚再到這裡洗去疲憊，山海行程便有了溫暖的收尾。入浴前記得補充水分，避免久泡。",
+    "highlights": [
+      "沉積岩溫泉",
+      "溪谷間的溫泉旅館",
+      "可串連海生館與恆春"
+    ],
+    "access": "由恆春或車城轉乘公車，或自行開車",
+    "bestSeason": "11月至3月",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.0952585,
+    "lon": 120.7457938
+  },
+  {
+    "id": "pingtung-dapeng-bay",
+    "prefCode": "17",
+    "municipalityCode": "10013030",
+    "municipalityName": "東港鎮",
+    "name": "大鵬灣國家風景區",
+    "nameEn": "Dapeng Bay National Scenic Area",
+    "nameJa": "大鵬湾国家風景区",
+    "category": "自然風景",
+    "tagline": "臺灣本島西南岸最大的潟湖",
+    "description": "大鵬灣是臺灣本島西南海岸最大的潟湖，國家風景區於1997年設立，2000年又納入小琉球。平靜水域、濕地與開闊天空相互映照，和外海的浪濤形成鮮明對比。\n\n環灣自行車道適合慢慢騎乘，沿途可看潟湖、濕地與造型醒目的大鵬灣橋。傍晚欣賞夕陽之後，再到鄰近的東港品嚐海鮮；想繼續跳島，也可以安排前往小琉球。",
+    "highlights": [
+      "潟湖與濕地風光",
+      "環灣自行車道",
+      "大鵬灣橋夕照"
+    ],
+    "access": "由東港市區轉乘公車或計程車，亦可開車前往",
+    "bestSeason": "10月至4月，傍晚尤佳",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 22.4564183,
+    "lon": 120.4788072
+  },
+  {
     "id": "hualien-taroko",
     "prefCode": "18",
     "municipalityCode": "10015110",
@@ -2773,6 +3034,121 @@
     "images": [],
     "lat": 22.05674,
     "lon": 121.53247
+  },
+  {
+    "id": "penghu-double-heart-stone-weir",
+    "prefCode": "20",
+    "municipalityCode": "10016060",
+    "municipalityName": "七美鄉",
+    "name": "七美雙心石滬",
+    "nameEn": "Twin-Heart Stone Weir",
+    "nameJa": "七美双心石滬",
+    "category": "海島秘境",
+    "tagline": "潮水退去後浮現的兩顆心",
+    "description": "雙心石滬位於七美嶼東湖村的海崖下，是島上唯一的石滬，因兩個滬房形似相連的愛心而聞名。石滬利用潮汐漲落捕魚，2006年登錄為澎湖縣文化景觀。\n\n從崖上俯瞰，石堤在碧藍海水中勾勒出浪漫線條；潮位會影響石滬露出的程度，出發前最好先查潮汐。請留在觀景範圍欣賞，不要踩踏石堤，讓先民智慧長久保存。",
+    "highlights": [
+      "雙心造型石滬",
+      "崖上俯瞰碧海",
+      "傳統潮汐漁法"
+    ],
+    "access": "由馬公搭船或飛機至七美，再租車前往",
+    "bestSeason": "4月至9月，配合退潮時段",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 23.220223,
+    "lon": 119.44698
+  },
+  {
+    "id": "penghu-tianhou-temple",
+    "prefCode": "20",
+    "municipalityCode": "10016010",
+    "municipalityName": "馬公市",
+    "name": "澎湖天后宮",
+    "nameEn": "Penghu Tianhou Temple",
+    "nameJa": "澎湖天后宮",
+    "category": "歷史文化",
+    "tagline": "四百年海風中的媽祖古廟",
+    "description": "澎湖天后宮主祀媽祖，確切創建年代不詳，但廟中出土的「沈有容諭退紅毛番韋麻郎等」石碑，顯示1604年以前便已立廟，被視為臺灣歷史最悠久的廟宇。\n\n「馬公」地名也與舊稱「媽宮」相關，可見信仰與聚落的深厚淵源。走進殿內，不妨細看木雕與石雕，再到周邊老街巷弄散步，感受島上居民世代與海共處的生活。",
+    "highlights": [
+      "臺灣歷史最悠久的媽祖廟",
+      "沈有容石碑的歷史",
+      "精緻木雕與石雕"
+    ],
+    "access": "位於馬公市區，可由馬公港步行前往",
+    "bestSeason": "全年皆宜，春秋較舒適",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 23.564832,
+    "lon": 119.563924
+  },
+  {
+    "id": "penghu-jibei-island",
+    "prefCode": "20",
+    "municipalityCode": "10016030",
+    "municipalityName": "白沙鄉",
+    "name": "吉貝嶼",
+    "nameEn": "Jibei Island",
+    "nameJa": "吉貝嶼",
+    "category": "海島秘境",
+    "tagline": "北海金色沙灘與水上活動天堂",
+    "description": "吉貝嶼是澎湖群島北海地區最大的島嶼，行政上屬白沙鄉。島名源自舊稱「嘉貝嶼」，形容島形宛如漂浮海面的螺貝；南端伸入海中的沙尾，是最受歡迎的景觀。\n\n夏季可以踩沙、戲水，也能參加各式水上活動，記得做好防曬並選擇合格業者。離開沙灘後，不妨到村落與海岸看看傳統石滬，認識島民依循潮汐生活的智慧。",
+    "highlights": [
+      "吉貝沙尾",
+      "夏季水上活動",
+      "傳統石滬文化"
+    ],
+    "access": "由白沙鄉赤崁碼頭搭船前往",
+    "bestSeason": "4月至9月；冬季東北季風強勁",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 23.743569,
+    "lon": 119.60917
+  },
+  {
+    "id": "penghu-yuwengdao-lighthouse",
+    "prefCode": "20",
+    "municipalityCode": "10016040",
+    "municipalityName": "西嶼鄉",
+    "name": "漁翁島燈塔",
+    "nameEn": "Yuwengdao Lighthouse",
+    "nameJa": "漁翁島灯台",
+    "category": "城市地標",
+    "tagline": "西嶼盡頭守望海峽的古老燈塔",
+    "description": "漁翁島燈塔位在西嶼鄉外垵村西南端，古稱西嶼塔燈，是臺灣最古老的燈塔之一。白色塔身立於空曠臺地，四周草坡與海崖相連，景色簡潔而遼闊。\n\n前往途中會經過依山面海的外垵漁村，可以順道停留，看層層房舍與港口漁船。燈塔一帶遮蔭很少、風勢常強，白天記得防曬，靠近崖邊時也要注意安全。",
+    "highlights": [
+      "臺灣最古老燈塔之一",
+      "草坡與海崖景觀",
+      "鄰近外垵漁村"
+    ],
+    "access": "由馬公開車或騎機車，經澎湖跨海大橋至西嶼",
+    "bestSeason": "4月至9月",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 23.5627,
+    "lon": 119.46883611
+  },
+  {
+    "id": "penghu-wangan-huazhai",
+    "prefCode": "20",
+    "municipalityCode": "10016050",
+    "municipalityName": "望安鄉",
+    "name": "望安花宅聚落",
+    "nameEn": "Wang'an Huazhai Historic Settlement",
+    "nameJa": "望安花宅集落",
+    "category": "歷史文化",
+    "tagline": "咾咕石牆裡的離島老聚落",
+    "description": "花宅聚落位於望安島西側的中社村，是臺灣少數保存完整的漢人傳統聚落。2010年，它被登錄為全國第一個重要聚落建築群，留下離島居民建屋與生活的珍貴紀錄。\n\n走在巷弄間，可以看見以咾咕石與石材砌成的老屋和圍牆，有些已修復，有些仍留著歲月痕跡。聚落中仍有居民生活，參觀時請放低音量，也不要擅自進入民宅。",
+    "highlights": [
+      "傳統咾咕石民居",
+      "全國首個重要聚落建築群",
+      "寧靜的離島巷弄"
+    ],
+    "access": "由馬公搭船至望安，再租機車前往中社村",
+    "bestSeason": "4月至9月，出發前確認船班",
+    "hours": "依官方公告",
+    "images": [],
+    "lat": 23.371281,
+    "lon": 119.495289
   },
   {
     "id": "kinmen-zhaishan-tunnel",
