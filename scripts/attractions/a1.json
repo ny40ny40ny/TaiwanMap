@@ -1,0 +1,956 @@
+[
+  {
+    "id": "taipei-101",
+    "prefCode": "01",
+    "municipalityName": "信義區",
+    "category": "城市地標",
+    "wikiTitle": "台北101",
+    "wikidata": "Q83101",
+    "commonsCategory": "Taipei 101",
+    "commonsQuery": "Taipei 101 skyline",
+    "lat": 25.033611,
+    "lon": 121.564444,
+    "name": "台北101",
+    "nameEn": "Taipei 101",
+    "nameJa": "台北101",
+    "zh": {
+      "tagline": "曾是世界最高樓的臺北天際線主角",
+      "description": "台北101矗立在信義區信義路五段，2004年至2009年間曾是世界第一高樓，至今仍是臺北最容易辨認的地標。從市區許多角落抬頭，都能看見它層層向上的身影。\n\n搭乘高速電梯可前往88至91樓的觀景台，從高處俯瞰整座臺北盆地；裙樓則是精品與餐飲齊聚的購物中心。若想拍下大樓全貌，附近的象山是經典的眺望點。",
+      "highlights": [
+        "88至91樓觀景台",
+        "高速電梯",
+        "從象山眺望大樓全景"
+      ],
+      "access": "臺北捷運淡水信義線台北101／世貿站4號出口",
+      "bestSeason": "全年皆宜，天氣晴朗時視野最佳",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Xinyi District",
+      "tagline": "Taipei's skyline icon, once the tallest building on Earth",
+      "description": "Taipei 101 rises above Xinyi Road in the Xinyi District. It held the title of world's tallest building from 2004 to 2009 and is still the easiest landmark to pick out from almost anywhere in the city.\n\nHigh-speed elevators carry visitors to the observatory on floors 88 to 91 for views across the Taipei Basin, while the podium houses a mall of luxury brands and restaurants. For a photo of the whole tower, head to nearby Xiangshan (Elephant Mountain).",
+      "highlights": [
+        "Observatory on floors 88–91",
+        "High-speed elevators",
+        "Full view of the tower from Xiangshan"
+      ],
+      "access": "Taipei Metro Tamsui–Xinyi Line, Taipei 101/World Trade Center Station, Exit 4",
+      "bestSeason": "Year-round; clear days give the best views",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "信義区",
+      "tagline": "かつて世界一の高さを誇った台北の象徴",
+      "description": "台北101は信義区の信義路五段にそびえる超高層ビルです。2004年から2009年まで世界一の高さを誇り、今も街のあちこちから見える台北の目印です。\n\n高速エレベーターで88〜91階の展望台へ上がると、台北盆地を一望できます。低層部は高級ブランドや飲食店が集まるショッピングモール。ビル全体を写真に収めるなら、近くの象山からの眺めが定番です。",
+      "highlights": [
+        "88〜91階の展望台",
+        "高速エレベーター",
+        "象山から望むビルの全景"
+      ],
+      "access": "台北メトロ淡水信義線「台北101/世貿駅」4番出口",
+      "bestSeason": "通年。晴れた日は眺望が特におすすめ",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-national-palace-museum",
+    "prefCode": "01",
+    "municipalityName": "士林區",
+    "category": "歷史文化",
+    "wikiTitle": "國立故宮博物院",
+    "wikidata": "Q540668",
+    "commonsCategory": "National Palace Museum",
+    "commonsQuery": "National Palace Museum Taipei",
+    "lat": 25.102222,
+    "lon": 121.548611,
+    "name": "國立故宮博物院",
+    "nameEn": "National Palace Museum",
+    "nameJa": "国立故宮博物院",
+    "zh": {
+      "tagline": "近七十萬件典藏，走進八千年藝術長河",
+      "description": "國立故宮博物院是臺灣最具規模的博物館，1965年在士林現址開幕。近70萬件典藏大多源自清代宮廷舊藏，時間跨度從新石器時代一直延續到現代。\n\n青銅器、書畫、善本古籍與官窯瓷器是館藏精華。展廳依文物類別與年代陳列，書畫等展品會定期輪換，每次造訪都可能遇見不同的作品。嘉義太保另設有南部院區。",
+      "highlights": [
+        "青銅器與長篇銘文",
+        "歷代書畫名品",
+        "官窯瓷器"
+      ],
+      "access": "位於臺北市士林區，交通方式依官方公告",
+      "bestSeason": "全年皆宜，雨天也適合",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Shilin District",
+      "tagline": "Nearly 700,000 works spanning 8,000 years",
+      "description": "The National Palace Museum is Taiwan's largest museum and opened at its present Shilin site in 1965. Most of its nearly 700,000 objects come from the former Qing imperial collections, ranging from the Neolithic period to modern times.\n\nBronzes, painting and calligraphy, rare books and official-kiln porcelain are the core of the collection. Galleries are arranged by type and period, and works such as paintings rotate regularly, so each visit can be different. A Southern Branch stands in Taibao, Chiayi County.",
+      "highlights": [
+        "Bronzes with long inscriptions",
+        "Masterpieces of painting and calligraphy",
+        "Official-kiln porcelain"
+      ],
+      "access": "In Shilin District, Taipei; check official notice for transport",
+      "bestSeason": "Year-round; a good choice on rainy days",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "士林区",
+      "tagline": "約70万点の収蔵品でたどる八千年の美",
+      "description": "国立故宮博物院は台湾最大規模の博物館で、1965年に士林の現在地で開館しました。約70万点の収蔵品の多くは清朝宮廷の旧蔵品で、新石器時代から現代にまで及びます。\n\n青銅器、書画、善本古籍、官窯磁器がコレクションの中核です。展示室は種類と年代ごとに構成され、書画などは定期的に入れ替わるため、訪れるたびに違う作品と出会えます。嘉義県太保市には南部院区もあります。",
+      "highlights": [
+        "長い銘文をもつ青銅器",
+        "歴代の書画の名品",
+        "官窯の磁器"
+      ],
+      "access": "台北市士林区。交通は公式案内をご確認ください",
+      "bestSeason": "通年。雨の日にもおすすめ",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-chiang-kai-shek-memorial-hall",
+    "prefCode": "01",
+    "municipalityName": "中正區",
+    "category": "城市地標",
+    "wikiTitle": "中正紀念堂",
+    "wikidata": "Q540794",
+    "commonsCategory": "Chiang Kai-shek Memorial Hall",
+    "commonsQuery": "Chiang Kai-shek Memorial Hall",
+    "lat": 25.034444,
+    "lon": 121.521667,
+    "name": "中正紀念堂",
+    "nameEn": "Chiang Kai-shek Memorial Hall",
+    "nameJa": "中正紀念堂",
+    "zh": {
+      "tagline": "藍瓦白牆下的自由廣場",
+      "description": "中正紀念堂是為紀念已故總統蔣中正而建的紀念建築，主堂體高70公尺，整個園區占地約25公頃，是臺北市中心少見的開闊空間。\n\n主堂前方是自由廣場，國家戲劇院與國家音樂廳分立兩側，平日有人散步、練舞，也常舉辦大型藝文活動。從寫著「自由廣場」的牌樓一路走向主堂，最能感受園區的對稱與氣勢。",
+      "highlights": [
+        "高70公尺的主堂",
+        "自由廣場牌樓",
+        "國家戲劇院與國家音樂廳"
+      ],
+      "access": "臺北捷運中正紀念堂站",
+      "bestSeason": "全年皆宜",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongzheng District",
+      "tagline": "Blue tiles, white walls and a vast public square",
+      "description": "Chiang Kai-shek Memorial Hall was built in memory of the late president. The main hall stands 70 metres high in grounds of about 25 hectares, a rare open space in central Taipei.\n\nIn front lies Liberty Square, flanked by the National Theater and National Concert Hall. People come to stroll and practise dance, and large cultural events are often held here. Walk from the Liberty Square archway towards the hall to appreciate the symmetry and scale.",
+      "highlights": [
+        "The 70-metre main hall",
+        "Liberty Square archway",
+        "National Theater and National Concert Hall"
+      ],
+      "access": "Taipei Metro, Chiang Kai-shek Memorial Hall Station",
+      "bestSeason": "Year-round",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中正区",
+      "tagline": "青い瓦と白壁、広大な自由広場",
+      "description": "中正紀念堂は故・蔣中正(蔣介石)総統を記念して建てられた建築です。本堂の高さは70メートル、敷地は約25ヘクタールで、台北中心部では貴重な開放的空間です。\n\n正面には自由広場が広がり、両側に国家戯劇院と国家音楽庁が建ちます。散歩やダンスの練習をする人の姿が見られ、大型の文化イベントも開かれます。「自由広場」の門から本堂へ歩くと、左右対称の壮大さを実感できます。",
+      "highlights": [
+        "高さ70メートルの本堂",
+        "自由広場の門",
+        "国家戯劇院と国家音楽庁"
+      ],
+      "access": "台北メトロ「中正紀念堂駅」",
+      "bestSeason": "通年",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-longshan-temple",
+    "prefCode": "01",
+    "municipalityName": "萬華區",
+    "category": "歷史文化",
+    "wikiTitle": "艋舺龍山寺",
+    "wikidata": "Q706761",
+    "commonsCategory": "Bangka Lungshan Temple",
+    "commonsQuery": "Longshan Temple Taipei",
+    "lat": 25.037347,
+    "lon": 121.499893,
+    "name": "艋舺龍山寺",
+    "nameEn": "Bangka Lungshan Temple",
+    "nameJa": "艋舺龍山寺",
+    "zh": {
+      "tagline": "艋舺信仰中心，香火延續近三百年",
+      "description": "艋舺龍山寺由泉州三邑移民興建，1740年落成，主祀觀音菩薩，歷經地震與多次重修，如今是國定古蹟，也是老艋舺的精神中心。\n\n踏進寺內，不妨抬頭細看層層交疊的藻井斗栱，再留意柱頭帶有希臘羅馬風格的龍柱，以及臺灣首創的銅鑄龍柱。參拜的人潮與裊裊香煙，讓古蹟始終保有生活感。",
+      "highlights": [
+        "銅鑄龍柱",
+        "繁複的藻井與斗栱",
+        "轎頂式鐘鼓樓"
+      ],
+      "access": "臺北捷運龍山寺站附近",
+      "bestSeason": "全年皆宜，農曆元宵前後別具氣氛",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Wanhua District",
+      "tagline": "The spiritual heart of old Bangka for nearly three centuries",
+      "description": "Founded by settlers from Quanzhou and completed in 1740, Lungshan Temple is dedicated to Guanyin. It has been rebuilt after an earthquake and other damage, and is now a national monument.\n\nLook up at the intricate bracketed ceilings, then find the dragon columns with Greco-Roman capitals and the cast-bronze pair, the first of their kind in Taiwan. Worshippers and drifting incense keep this historic site very much alive.",
+      "highlights": [
+        "Cast-bronze dragon columns",
+        "Ornate bracketed ceilings",
+        "Sedan-chair-roofed bell and drum towers"
+      ],
+      "access": "Near Longshan Temple Station, Taipei Metro",
+      "bestSeason": "Year-round; especially atmospheric around the Lantern Festival",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "万華区",
+      "tagline": "約三百年、艋舺の信仰を支える古刹",
+      "description": "艋舺龍山寺は福建・泉州からの移民が建立し、1740年に落成しました。観音菩薩を祀り、地震などによる再建を経て、現在は国定古跡に指定されています。\n\n境内では、精緻に組まれた天井の斗栱を見上げてみましょう。ギリシャ・ローマ風の柱頭をもつ龍柱や、台湾で初めて造られた銅製の龍柱も見どころです。参拝者と線香の煙が、今も息づく信仰を伝えます。",
+      "highlights": [
+        "銅製の龍柱",
+        "精緻な天井と斗栱",
+        "輿の屋根形の鐘楼・鼓楼"
+      ],
+      "access": "台北メトロ「龍山寺駅」付近",
+      "bestSeason": "通年。旧暦の元宵節前後は特に趣があります",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-dihua-street",
+    "prefCode": "01",
+    "municipalityName": "大同區",
+    "category": "歷史文化",
+    "wikiTitle": "迪化街",
+    "wikidata": "Q5276412",
+    "commonsCategory": "Dihua Street",
+    "commonsQuery": "Dihua Street Taipei",
+    "lat": 25.054418,
+    "lon": 121.510162,
+    "name": "迪化街",
+    "nameEn": "Dihua Street",
+    "nameJa": "迪化街",
+    "zh": {
+      "tagline": "大稻埕老街裡的南北貨與布香",
+      "description": "迪化街形成於1850年代，是大稻埕最重要的市街。十九世紀末以來，南北貨、茶葉、中藥材與布匹都在這裡集散，至今仍維持批發商業的活力。\n\n這裡也是臺北市保存最完整的老街，適合邊走邊欣賞老屋立面，順道參拜霞海城隍廟。每年農曆春節前，街道會化身熱鬧的年貨大街，採買人潮絡繹不絕。",
+      "highlights": [
+        "保存完整的老街屋",
+        "南北貨、茶葉與中藥行",
+        "農曆年前的年貨大街"
+      ],
+      "access": "位於臺北市大同區大稻埕，交通方式依官方公告",
+      "bestSeason": "全年皆宜，農曆春節前最熱鬧",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Datong District",
+      "tagline": "Dried goods, tea and fabric in old Dadaocheng",
+      "description": "Dihua Street took shape in the 1850s and became the main street of Dadaocheng. Since the late 19th century it has traded in dried goods, tea, Chinese medicine and textiles, and the wholesale business continues today.\n\nIt is also the best-preserved old street in Taipei. Stroll past the historic shopfronts and stop at Xiahai City God Temple. Before Lunar New Year, the street turns into a bustling holiday market.",
+      "highlights": [
+        "Well-preserved historic shophouses",
+        "Dried goods, tea and herbal medicine shops",
+        "Lunar New Year market"
+      ],
+      "access": "In Dadaocheng, Datong District; check official notice for transport",
+      "bestSeason": "Year-round; liveliest just before Lunar New Year",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "大同区",
+      "tagline": "乾物とお茶、布地が並ぶ大稲埕の老街",
+      "description": "迪化街は1850年代に生まれた、大稲埕を代表する通りです。19世紀末から乾物、茶葉、漢方薬材、布地の集散地として栄え、今も問屋街の活気が残ります。\n\n台北市で最もよく保存された古い街並みでもあり、歴史ある建物を眺めながら霞海城隍廟に立ち寄る散策がおすすめです。旧正月前には「年貨大街」が開かれ、買い物客でにぎわいます。",
+      "highlights": [
+        "よく残る歴史的な町家",
+        "乾物・茶葉・漢方薬の店",
+        "旧正月前の年貨大街"
+      ],
+      "access": "台北市大同区の大稲埕。交通は公式案内をご確認ください",
+      "bestSeason": "通年。旧正月前が最もにぎやか",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-beitou-thermal-valley",
+    "prefCode": "01",
+    "municipalityName": "北投區",
+    "category": "溫泉療癒",
+    "wikiTitle": "地熱谷",
+    "wikidata": "Q10928336",
+    "commonsCategory": "Beitou Hell Valley",
+    "commonsQuery": "Beitou Thermal Valley",
+    "lat": 25.137861,
+    "lon": 121.511889,
+    "name": "北投地熱谷",
+    "nameEn": "Beitou Thermal Valley",
+    "nameJa": "北投地熱谷",
+    "zh": {
+      "tagline": "白霧繚繞的青磺泉源頭",
+      "description": "地熱谷是北投溫泉的源頭之一，終年蒸氣瀰漫，湖水清澈微綠如玉。日治時期曾以「磺泉玉霧」之名列入臺灣八景十二勝。\n\n泉水溫度高達攝氏90度且酸性極強，只能沿著步道與欄杆觀賞，切勿觸碰或煮蛋。看完氤氳湖景，可順路走訪附近的北投溫泉博物館，再到周邊溫泉旅館泡湯，感受溫泉鄉的步調。",
+      "highlights": [
+        "如玉般的青磺泉",
+        "繚繞湖面的蒸氣",
+        "環湖步道"
+      ],
+      "access": "位於北投區中山路，交通方式依官方公告",
+      "bestSeason": "秋冬，適合搭配泡湯",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Beitou District",
+      "tagline": "The steaming, jade-green source of Beitou's hot springs",
+      "description": "Thermal Valley is one of the sources of Beitou's hot springs. Steam hangs over its clear, faintly green water all year, a sight celebrated among Taiwan's scenic spots during the Japanese era.\n\nThe water reaches 90°C and is strongly acidic, so stay on the railed path and never touch it or try to cook eggs. Afterwards, visit the nearby Beitou Hot Spring Museum and enjoy a soak at one of the local spa hotels.",
+      "highlights": [
+        "Jade-coloured sulphur spring",
+        "Steam drifting over the pool",
+        "Lakeside walkway"
+      ],
+      "access": "On Zhongshan Road, Beitou District; check official notice for transport",
+      "bestSeason": "Autumn and winter, paired with a hot spring bath",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "北投区",
+      "tagline": "湯けむりに包まれた翡翠色の源泉",
+      "description": "地熱谷は北投温泉の源泉の一つです。一年中湯気が立ちこめ、澄んだ湯は淡い翡翠色。日本統治時代には「磺泉玉霧」と称えられ、台湾八景十二勝に数えられました。\n\n湯温は90度に達し、酸性も非常に強いため、遊歩道の柵の内側から眺めましょう。湯に触れたり卵をゆでたりするのは禁物です。見学後は近くの北投温泉博物館や温泉宿へ。",
+      "highlights": [
+        "翡翠色の青磺泉",
+        "湯気が漂う水面",
+        "池を巡る遊歩道"
+      ],
+      "access": "北投区中山路。交通は公式案内をご確認ください",
+      "bestSeason": "秋から冬。温泉入浴と合わせて",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-qingtiangang",
+    "prefCode": "01",
+    "municipalityName": "士林區",
+    "category": "自然風景",
+    "wikiTitle": "擎天崗",
+    "wikidata": "Q11078643",
+    "commonsCategory": "Qingtiangang",
+    "commonsQuery": "Qingtiangang grassland Yangmingshan",
+    "lat": 25.166443,
+    "lon": 121.574262,
+    "name": "擎天崗",
+    "nameEn": "Qingtiangang",
+    "nameJa": "擎天崗",
+    "zh": {
+      "tagline": "陽明山上的火山草原",
+      "description": "擎天崗位於陽明山國家公園，是竹篙山熔岩向北流動後形成的階地。開闊起伏的草原一路延伸到山稜，與山下的城市宛如兩個世界。\n\n這裡在日治時期設有大嶺峠牧場，戰後也作為寄養牛隻的牧場，如今偶爾仍能見到牛群。牠們並非溫馴的寵物，請保持距離。山上天氣多變，建議攜帶防風與雨具。",
+      "highlights": [
+        "熔岩階地大草原",
+        "偶爾現身的牛群",
+        "陽明山群峰景觀"
+      ],
+      "access": "位於陽明山國家公園內，交通方式依官方公告",
+      "bestSeason": "春、秋兩季，天氣晴朗時",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Shilin District",
+      "tagline": "A volcanic grassland high on Yangmingshan",
+      "description": "Qingtiangang lies in Yangmingshan National Park, on a terrace formed by lava that flowed north from Mt. Zhugao. Its rolling grassland feels a world away from the city below.\n\nA ranch was set up here in the Japanese era, and farmers' cattle were boarded on the pasture after the war. You may still see some today, but keep your distance. Mountain weather changes quickly, so bring wind and rain protection.",
+      "highlights": [
+        "Grassland on a lava terrace",
+        "Occasional grazing cattle",
+        "Views of the Yangmingshan peaks"
+      ],
+      "access": "Inside Yangmingshan National Park; check official notice for transport",
+      "bestSeason": "Spring and autumn, on clear days",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "士林区",
+      "tagline": "陽明山に広がる火山の草原",
+      "description": "擎天崗は陽明山国家公園にあり、竹篙山の溶岩が北へ流れてできた台地です。ゆるやかに起伏する草原が稜線まで続き、麓の都会とは別世界の眺めです。\n\n日本統治時代には大嶺峠牧場が置かれ、戦後も農家の牛を預かる牧場として使われました。今も牛に出会うことがありますが、近づきすぎないようにしましょう。天気が変わりやすいので防風着と雨具があると安心です。",
+      "highlights": [
+        "溶岩台地の大草原",
+        "時折見られる牛",
+        "陽明山の山並み"
+      ],
+      "access": "陽明山国家公園内。交通は公式案内をご確認ください",
+      "bestSeason": "春と秋の晴れた日",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-maokong",
+    "prefCode": "01",
+    "municipalityName": "文山區",
+    "category": "自然風景",
+    "wikiTitle": "貓空",
+    "wikidata": "Q6753633",
+    "commonsCategory": "Maokong",
+    "commonsQuery": "Maokong tea Taipei",
+    "lat": 24.968,
+    "lon": 121.588,
+    "name": "貓空",
+    "nameEn": "Maokong",
+    "nameJa": "猫空",
+    "zh": {
+      "tagline": "搭纜車上山，品茶看夜景",
+      "description": "貓空位在二格山系，是臺北市主要的產茶區之一，以鐵觀音聞名。昔日運茶的古道縱橫山間，如今成為輕鬆健行的好去處。\n\n山坡上的茶莊結合茶藝與餐飲，可以一邊品茶，一邊俯瞰臺北盆地；入夜後萬家燈火更是迷人。從動物園站搭乘貓空纜車上山，沿途風景也是旅程的一部分。",
+      "highlights": [
+        "貓空纜車",
+        "鐵觀音茶與茶莊",
+        "臺北盆地夜景"
+      ],
+      "access": "捷運文湖線動物園站轉乘貓空纜車",
+      "bestSeason": "全年皆宜，晴朗傍晚最佳",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Wenshan District",
+      "tagline": "Ride a gondola up for tea and city lights",
+      "description": "Set in the hills of southern Taipei, Maokong is one of the city's main tea-growing areas and is known for Tieguanyin. Old paths once used to carry tea now make pleasant hiking trails.\n\nTeahouses on the slopes serve tea and meals with views over the Taipei Basin, and the city lights are a highlight after dark. The Maokong Gondola from the zoo makes the journey part of the fun.",
+      "highlights": [
+        "Maokong Gondola",
+        "Tieguanyin tea and hillside teahouses",
+        "Night views of the Taipei Basin"
+      ],
+      "access": "Taipei Metro Wenhu Line to Taipei Zoo Station, then the Maokong Gondola",
+      "bestSeason": "Year-round; clear evenings are best",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "文山区",
+      "tagline": "ロープウェイで登る、お茶と夜景の里",
+      "description": "猫空は二格山系にある台北市有数の茶どころで、鉄観音茶で知られます。かつて茶を運んだ古道が山中に残り、今は気軽なハイキングコースになっています。\n\n斜面に点在する茶館では、台北盆地を見下ろしながらお茶や食事を楽しめます。日が暮れた後の夜景も魅力です。動物園駅から猫空ロープウェイに乗れば、移動中の景色も旅の楽しみになります。",
+      "highlights": [
+        "猫空ロープウェイ",
+        "鉄観音茶と茶館",
+        "台北盆地の夜景"
+      ],
+      "access": "台北メトロ文湖線「動物園駅」から猫空ロープウェイに乗り換え",
+      "bestSeason": "通年。晴れた日の夕方がおすすめ",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-zoo",
+    "prefCode": "01",
+    "municipalityName": "文山區",
+    "category": "主題樂園",
+    "wikiTitle": "臺北市立動物園",
+    "wikidata": "Q591131",
+    "commonsCategory": "Taipei Zoo",
+    "commonsQuery": "Taipei Zoo",
+    "lat": 24.995,
+    "lon": 121.584167,
+    "name": "臺北市立動物園",
+    "nameEn": "Taipei Zoo",
+    "nameJa": "台北市立動物園",
+    "zh": {
+      "tagline": "全臺面積最大的動物園",
+      "description": "臺北市立動物園的歷史始於1914年的圓山，1986年遷至現址，因此也常被稱為「木柵動物園」。園區約165公頃，是全臺占地最廣的動物園。\n\n園內設有多個戶外展示區與室內展示館，四周被次生林環繞，適合安排一整天慢慢走。各館開放狀況可能調整，出發前請先查看官網公告，也可順遊搭纜車可達的貓空。",
+      "highlights": [
+        "臺灣動物區",
+        "非洲動物區",
+        "森林環繞的廣大園區"
+      ],
+      "access": "臺北捷運文湖線動物園站",
+      "bestSeason": "春、秋兩季，氣候較舒適",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Wenshan District",
+      "tagline": "Taiwan's largest zoo",
+      "description": "Taipei Zoo traces its history to 1914 in Yuanshan and moved to its present site in 1986, which is why locals often call it the Muzha Zoo. At about 165 hectares, it is the largest zoo in Taiwan.\n\nOutdoor zones and indoor pavilions are spread through grounds ringed by secondary forest, enough for a full day. Individual exhibits may close, so check the official site first. Maokong is an easy add-on by gondola.",
+      "highlights": [
+        "Formosan Animal Area",
+        "African Animal Area",
+        "Vast grounds surrounded by forest"
+      ],
+      "access": "Taipei Metro Wenhu Line, Taipei Zoo Station",
+      "bestSeason": "Spring and autumn, when the weather is milder",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "文山区",
+      "tagline": "台湾最大の広さを誇る動物園",
+      "description": "台北市立動物園は1914年に円山で始まり、1986年に現在地へ移転しました。「木柵動物園」の名でも親しまれ、約165ヘクタールの敷地は台湾最大です。\n\n屋外展示エリアと屋内展示館が点在し、周囲を二次林が囲む園内は一日かけて楽しめます。展示施設は休止することがあるため、事前に公式サイトをご確認ください。ロープウェイで猫空へ足を延ばすのもおすすめです。",
+      "highlights": [
+        "台湾動物エリア",
+        "アフリカ動物エリア",
+        "森に囲まれた広大な園内"
+      ],
+      "access": "台北メトロ文湖線「動物園駅」",
+      "bestSeason": "気候の穏やかな春と秋",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-raohe-night-market",
+    "prefCode": "01",
+    "municipalityName": "松山區",
+    "category": "美食街區",
+    "wikiTitle": "饒河街觀光夜市",
+    "wikidata": "Q707622",
+    "commonsCategory": "Raohe Street Night Market",
+    "commonsQuery": "Raohe Street Night Market",
+    "lat": 25.050167,
+    "lon": 121.572639,
+    "name": "饒河街觀光夜市",
+    "nameEn": "Raohe Street Night Market",
+    "nameJa": "饒河街観光夜市",
+    "zh": {
+      "tagline": "老錫口的夜晚，從一條小吃街開始",
+      "description": "饒河街一帶舊稱錫口，過去靠著基隆河水運繁榮。水運衰退後，1987年在此成立觀光夜市，讓老街重新熱鬧起來，是臺北市第二條觀光夜市。\n\n夜市沿著一條街展開，動線單純，從小吃一路逛到生活雜貨，很適合初次體驗夜市的旅人。旁邊的松山慈祐宮燈火輝煌，逛街前後都值得停下腳步。",
+      "highlights": [
+        "一路吃到底的小吃攤",
+        "松山慈祐宮",
+        "動線單純的長街"
+      ],
+      "access": "臺北捷運或台鐵松山站",
+      "bestSeason": "全年皆宜，傍晚後前往",
+      "hours": "約17:00–24:00（各攤位不同，依官方公告）"
+    },
+    "en": {
+      "municipalityName": "Songshan District",
+      "tagline": "An old river port reborn as a street of snacks",
+      "description": "The Raohe Street area, once called Xikou, prospered from trade on the Keelung River. After river traffic declined, a tourist night market opened here in 1987, the second in Taipei, and brought the street back to life.\n\nStalls line a single street, so it is easy to explore even on a first visit, with snacks and everyday goods all the way along. The brightly lit Songshan Ciyou Temple beside the market is worth a stop.",
+      "highlights": [
+        "Snack stalls from end to end",
+        "Songshan Ciyou Temple",
+        "Easy single-street layout"
+      ],
+      "access": "Songshan Station, Taipei Metro or Taiwan Railway",
+      "bestSeason": "Year-round, from early evening",
+      "hours": "About 17:00–24:00 (varies by stall; check official notice)"
+    },
+    "ja": {
+      "municipalityName": "松山区",
+      "tagline": "かつての川港に広がるグルメ夜市",
+      "description": "饒河街一帯は昔「錫口」と呼ばれ、基隆河の水運で栄えました。水運の衰退後、1987年に台北で2番目の観光夜市が誕生し、通りににぎわいが戻りました。\n\n屋台は一本の通りに沿って並ぶため、初めてでも歩きやすいのが魅力です。小吃から日用品まで見て回りながら、すぐそばの華やかな松山慈祐宮にもぜひ立ち寄ってみてください。",
+      "highlights": [
+        "通りに連なる小吃の屋台",
+        "松山慈祐宮",
+        "歩きやすい一本道"
+      ],
+      "access": "台北メトロまたは台湾鉄道「松山駅」",
+      "bestSeason": "通年。夕方以降がおすすめ",
+      "hours": "17:00〜24:00頃（店舗により異なります。公式案内をご確認ください）"
+    }
+  },
+  {
+    "id": "taipei-grand-hotel",
+    "prefCode": "01",
+    "municipalityName": "中山區",
+    "category": "城市地標",
+    "wikiTitle": "圓山大飯店",
+    "wikidata": "Q712865",
+    "commonsCategory": "Grand Hotel Taipei",
+    "commonsQuery": "Grand Hotel Taipei",
+    "lat": 25.078725,
+    "lon": 121.526388,
+    "name": "圓山大飯店",
+    "nameEn": "The Grand Hotel",
+    "nameJa": "円山大飯店",
+    "zh": {
+      "tagline": "劍潭山上的紅柱金瓦宮殿",
+      "description": "圓山大飯店創立於1952年，現在的主樓於1973年落成，是世界上最高的中國古典式建築之一，也曾是臺灣最高的建築。\n\n過去這裡接待過許多來訪的外國政要，見證臺灣外交往事。1995年屋頂曾因施工起火受損，整修後於1998年恢復營運。即使不住宿，也能從外觀欣賞紅柱與琉璃瓦的氣派。",
+      "highlights": [
+        "宮殿式主樓",
+        "琉璃瓦大屋頂",
+        "劍潭山與基隆河景觀"
+      ],
+      "access": "位於中山區劍潭山，交通方式依官方公告",
+      "bestSeason": "全年皆宜",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongshan District",
+      "tagline": "A palace of red columns on Jiantan Mountain",
+      "description": "The Grand Hotel was founded in 1952, and its present main building was completed in 1973. It is among the tallest classical Chinese-style buildings in the world and was once the tallest building in Taiwan.\n\nMany foreign leaders have stayed here, making it part of Taiwan's diplomatic history. Its roof was damaged by a fire during repairs in 1995, and the hotel fully reopened in 1998. Even without a room, the red columns and glazed tiles are worth seeing.",
+      "highlights": [
+        "Palace-style main building",
+        "Sweeping glazed-tile roof",
+        "Setting on Jiantan Mountain by the Keelung River"
+      ],
+      "access": "On Jiantan Mountain, Zhongshan District; check official notice for transport",
+      "bestSeason": "Year-round",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中山区",
+      "tagline": "剣潭山に建つ朱色の宮殿ホテル",
+      "description": "円山大飯店は1952年に創業し、現在の本館は1973年に完成しました。中国古典様式の建物としては世界有数の高さで、かつては台湾一高い建物でもありました。\n\n多くの外国要人を迎え、台湾外交の舞台にもなりました。1995年に改修工事中の火災で屋根が損傷しましたが、修復を経て1998年に営業を再開しています。宿泊しなくても、朱色の柱と瑠璃瓦の外観は一見の価値があります。",
+      "highlights": [
+        "宮殿様式の本館",
+        "瑠璃瓦の大屋根",
+        "剣潭山と基隆河の景観"
+      ],
+      "access": "中山区の剣潭山。交通は公式案内をご確認ください",
+      "bestSeason": "通年",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-daan-forest-park",
+    "prefCode": "01",
+    "municipalityName": "大安區",
+    "category": "自然風景",
+    "wikiTitle": "大安森林公園",
+    "wikidata": "Q114918",
+    "commonsCategory": "Daan Park",
+    "commonsQuery": "Daan Forest Park Taipei",
+    "lat": 25.030178,
+    "lon": 121.535692,
+    "name": "大安森林公園",
+    "nameEn": "Daan Forest Park",
+    "nameJa": "大安森林公園",
+    "zh": {
+      "tagline": "繁華市區裡的都市之肺",
+      "description": "大安森林公園於1994年開放，占地約26公頃，濃密的林木讓它有「都市之肺」的美稱。從捷運站走出來，幾步路就能從車水馬龍轉入樹蔭。\n\n園內有慢跑道、涼亭與音樂舞台，適合晨跑、野餐或單純坐著發呆。公園周圍的人行道分別種著樟樹、白千層與榕樹等，沿著外圍走一圈，也能感受不同街道的綠意。",
+      "highlights": [
+        "綠樹成蔭的步道",
+        "露天音樂舞台",
+        "環園慢跑道"
+      ],
+      "access": "臺北捷運淡水信義線大安森林公園站",
+      "bestSeason": "春、秋兩季",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Da'an District",
+      "tagline": "The green lungs of central Taipei",
+      "description": "Opened in 1994, Daan Forest Park covers about 26 hectares, and its dense trees have earned it the nickname \"the lungs of the city\". Step out of the metro and you leave the traffic for shade almost at once.\n\nA jogging track, pavilions and a music stage make it good for a morning run, a picnic or simply sitting still. The surrounding pavements are planted with different trees, including camphor, paperbark and banyan, so each side has its own character.",
+      "highlights": [
+        "Tree-shaded paths",
+        "Open-air music stage",
+        "Jogging track around the park"
+      ],
+      "access": "Taipei Metro Tamsui–Xinyi Line, Daan Park Station",
+      "bestSeason": "Spring and autumn",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "大安区",
+      "tagline": "街の真ん中に広がる「都市の肺」",
+      "description": "大安森林公園は1994年に開園した約26ヘクタールの公園です。豊かな木々から「都市の肺」とも呼ばれ、駅を出ればすぐに喧騒から木陰へと景色が変わります。\n\n園内にはジョギングコースやあずまや、音楽ステージがあり、朝のランニングやピクニック、のんびりした休憩にぴったりです。外周の歩道にはクスノキやカユプテ、ガジュマルなどが植えられ、通りごとに違う緑を楽しめます。",
+      "highlights": [
+        "木陰の遊歩道",
+        "野外音楽ステージ",
+        "ジョギングコース"
+      ],
+      "access": "台北メトロ淡水信義線「大安森林公園駅」",
+      "bestSeason": "春と秋",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-bishanyan",
+    "prefCode": "01",
+    "municipalityName": "內湖區",
+    "category": "歷史文化",
+    "wikiTitle": "碧山巖開漳聖王廟",
+    "wikidata": "Q15921618",
+    "commonsCategory": "Bishanyan",
+    "commonsQuery": "Bishanyan Temple Neihu Taipei",
+    "lat": 25.097078,
+    "lon": 121.587578,
+    "name": "碧山巖開漳聖王廟",
+    "nameEn": "Bishanyan Kaizhang Shengwang Temple",
+    "nameJa": "碧山巌開漳聖王廟",
+    "zh": {
+      "tagline": "內湖山頭上的廟宇與百萬夜景",
+      "description": "碧山巖位在內湖碧山的尖峰，是臺灣規模最大的開漳聖王廟之一，主祀被漳州移民視為守護神的唐代將領陳元光，也是內湖人的信仰中心。\n\n廟前平台視野開闊，白天可遠望淡水河，夜裡則能看見台北101、圓山大飯店與松山機場的燈火。廟旁石階通往忠勇山頂，附近還有白石湖吊橋，適合安排半日散步。",
+      "highlights": [
+        "廟前平台的盆地夜景",
+        "忠勇山步道",
+        "鄰近的白石湖吊橋"
+      ],
+      "access": "位於內湖區碧山路，交通方式依官方公告",
+      "bestSeason": "秋、冬晴朗的傍晚",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Neihu District",
+      "tagline": "A hilltop temple with a sweeping night view",
+      "description": "Perched on a peak in Neihu, Bishanyan is one of Taiwan's largest temples to Kaizhang Shengwang, the Tang-dynasty general Chen Yuanguang, revered as the guardian of settlers from Zhangzhou. It is a centre of faith for the local community.\n\nThe terrace looks towards the Tamsui River by day, and over the lights of Taipei 101, the Grand Hotel and Songshan Airport by night. Stone steps lead to the top of Mt. Zhongyong, and the Baishihu Suspension Bridge is nearby.",
+      "highlights": [
+        "Night view from the temple terrace",
+        "Trail up Mt. Zhongyong",
+        "Nearby Baishihu Suspension Bridge"
+      ],
+      "access": "On Bishan Road, Neihu District; check official notice for transport",
+      "bestSeason": "Clear evenings in autumn and winter",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "内湖区",
+      "tagline": "内湖の山頂に建つ廟と大パノラマの夜景",
+      "description": "碧山巌は内湖の碧山の頂に建つ、台湾最大級の開漳聖王廟です。漳州移民の守護神として慕われる唐代の武将・陳元光を祀り、内湖の人々の信仰の中心となっています。\n\n廟前の広場からは、昼は淡水河、夜は台北101や円山大飯店、松山空港の灯りを望めます。脇の石段は忠勇山の山頂へ続き、近くには白石湖吊橋もあるので、半日の散策にぴったりです。",
+      "highlights": [
+        "廟前広場からの夜景",
+        "忠勇山の遊歩道",
+        "近くの白石湖吊橋"
+      ],
+      "access": "内湖区碧山路。交通は公式案内をご確認ください",
+      "bestSeason": "秋から冬の晴れた夕方",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taipei-music-center",
+    "prefCode": "01",
+    "municipalityName": "南港區",
+    "category": "城市地標",
+    "wikiTitle": "臺北流行音樂中心",
+    "wikidata": "Q7676273",
+    "commonsCategory": "Taipei Music Center",
+    "commonsQuery": "Taipei Music Center building",
+    "lat": 25.051944,
+    "lon": 121.598056,
+    "name": "臺北流行音樂中心",
+    "nameEn": "Taipei Music Center",
+    "nameJa": "台北流行音楽センター",
+    "zh": {
+      "tagline": "南港的流行音樂新地標",
+      "description": "臺北流行音樂中心簡稱「北流」，2020年開幕，是以流行音樂為主題的展演園區。設計出自美國RUR建築事務所，俐落的幾何造型在南港街頭相當醒目。\n\n園區包含表演廳、流行音樂文化館、產業區與戶外空間，既能欣賞演出，也能從展覽認識臺灣流行音樂。各場館的節目與開放日不同，建議先查詢官網再出發。",
+      "highlights": [
+        "大型表演廳",
+        "流行音樂文化館",
+        "幾何造型建築"
+      ],
+      "access": "臺北捷運板南線昆陽站，或南港車站",
+      "bestSeason": "全年皆宜，依演出檔期安排",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Nangang District",
+      "tagline": "Nangang's landmark for pop music",
+      "description": "Taipei Music Center opened in 2020 as a campus devoted to popular music. Designed by the American firm RUR Architecture, its sharp geometric forms stand out on the streets of Nangang.\n\nThe site includes a concert hall, a pop music museum, an industry zone and outdoor spaces, so you can catch a show or learn about Taiwan's pop history. Programmes and opening days vary by venue, so check the official site before you go.",
+      "highlights": [
+        "Large concert hall",
+        "Pop music museum",
+        "Striking geometric architecture"
+      ],
+      "access": "Kunyang Station (Taipei Metro Bannan Line) or Nangang Station",
+      "bestSeason": "Year-round, depending on the show schedule",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "南港区",
+      "tagline": "南港に誕生したポップ音楽の拠点",
+      "description": "台北流行音楽センターは2020年に開業した、ポピュラー音楽をテーマとする複合施設です。米国のRUR建築事務所が設計した幾何学的な外観は、南港の街でひときわ目を引きます。\n\n敷地にはホール、流行音楽文化館、産業エリア、屋外スペースがあり、公演はもちろん、展示を通して台湾ポップスの歩みにも触れられます。施設ごとに公演や開館日が異なるため、事前に公式サイトをご確認ください。",
+      "highlights": [
+        "大型ホール",
+        "流行音楽文化館",
+        "幾何学的な建築"
+      ],
+      "access": "台北メトロ板南線「昆陽駅」または「南港駅」",
+      "bestSeason": "通年。公演日程に合わせて",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "keelung-miaokou-night-market",
+    "prefCode": "03",
+    "municipalityName": "仁愛區",
+    "category": "美食街區",
+    "wikiTitle": "基隆廟口",
+    "wikidata": "Q10930446",
+    "commonsCategory": "Miaokou Night Market",
+    "commonsQuery": "Keelung Miaokou Night Market",
+    "lat": 25.128545,
+    "lon": 121.742868,
+    "name": "基隆廟口夜市",
+    "nameEn": "Keelung Miaokou Night Market",
+    "nameJa": "基隆廟口夜市",
+    "zh": {
+      "tagline": "從奠濟宮廟埕飄出的百年小吃香",
+      "description": "基隆廟口以仁三路的奠濟宮為中心，日治末期攤販為服務香客聚集於廟埕，逐漸發展成全臺知名的小吃街，如今更與愛四路夜市連成一氣。\n\n鼎邊趖、奶油螃蟹、一口吃香腸都是招牌滋味。這裡不分日夜都有店家營業，入夜後燈火與人潮最為熱鬧。吃飽之餘，也別忘了走進奠濟宮，看看這片美食街的起點。",
+      "highlights": [
+        "鼎邊趖",
+        "奶油螃蟹與一口吃香腸",
+        "奠濟宮"
+      ],
+      "access": "位於仁愛區仁三路、愛四路一帶，交通方式依官方公告",
+      "bestSeason": "全年皆宜，晚間最熱鬧",
+      "hours": "全天皆有店家營業，各攤位時間不同"
+    },
+    "en": {
+      "municipalityName": "Ren'ai District",
+      "tagline": "Famous street food that grew up around a temple",
+      "description": "Miaokou, meaning \"temple entrance\", centres on Dianji Temple on Rensan Road. Vendors gathered here to feed worshippers late in the Japanese era, and the area grew into one of Taiwan's best-known food streets, now joined to the Aisi Road night market.\n\nTry dingbiancuo (rice-sheet soup), buttered crab and bite-sized sausages. Some stalls are open at any hour, but evenings are the liveliest. Between snacks, step inside the temple where it all began.",
+      "highlights": [
+        "Dingbiancuo rice-sheet soup",
+        "Buttered crab and bite-sized sausages",
+        "Dianji Temple"
+      ],
+      "access": "Around Rensan and Aisi Roads, Ren'ai District; check official notice for transport",
+      "bestSeason": "Year-round; liveliest in the evening",
+      "hours": "Some stalls open around the clock; hours vary by stall"
+    },
+    "ja": {
+      "municipalityName": "仁愛区",
+      "tagline": "廟の門前から広がった港町のグルメ街",
+      "description": "基隆廟口は仁三路の奠済宮を中心とする屋台街です。日本統治時代の末期、参拝客を目当てに屋台が集まり、台湾有数のグルメ街へ発展しました。今は愛四路の夜市ともつながっています。\n\n鼎辺趖(米の生地のスープ)、カニのバター焼き、ひとくちソーセージが名物です。時間を問わずどこかの店が開いていますが、最もにぎわうのは夜。食べ歩きの合間に、始まりの地である奠済宮にも立ち寄りましょう。",
+      "highlights": [
+        "鼎辺趖",
+        "カニのバター焼きとひとくちソーセージ",
+        "奠済宮"
+      ],
+      "access": "仁愛区の仁三路・愛四路周辺。交通は公式案内をご確認ください",
+      "bestSeason": "通年。夜が最もにぎやか",
+      "hours": "終日いずれかの店が営業（時間は店舗により異なります）"
+    }
+  },
+  {
+    "id": "keelung-heping-island",
+    "prefCode": "03",
+    "municipalityName": "中正區",
+    "category": "海島秘境",
+    "wikiTitle": "和平島",
+    "wikidata": "Q10921460",
+    "commonsCategory": "Hoping Island",
+    "commonsQuery": "Heping Island Park Keelung",
+    "lat": 25.160833,
+    "lon": 121.763889,
+    "name": "和平島",
+    "nameEn": "Heping Island",
+    "nameJa": "和平島",
+    "zh": {
+      "tagline": "海浪雕刻的奇岩之島",
+      "description": "和平島位於基隆港東北方，與臺灣本島僅隔約75公尺，以和平橋相連。海水長年侵蝕，在岸邊刻出蕈狀石、豆腐岩、海蝕平台與海蝕崖。\n\n這裡曾是原住民巴賽族的居住地，十七世紀西班牙人也在島上築城，歷史層次相當豐富。海濱公園是欣賞奇岩的主要去處；岩岸濕滑，風浪大時請留意現場公告與安全。",
+      "highlights": [
+        "蕈狀石與豆腐岩",
+        "海蝕平台與海蝕崖",
+        "西班牙築城的歷史"
+      ],
+      "access": "經和平橋可達，交通方式依官方公告",
+      "bestSeason": "夏季，避開颱風與大浪",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongzheng District",
+      "tagline": "An island of strange rocks carved by the sea",
+      "description": "Heping Island lies northeast of Keelung Harbour, only about 75 metres from the main island and linked by bridge. The waves have shaped its shore into mushroom rocks, tofu-like blocks, wave-cut platforms and sea cliffs.\n\nThe Indigenous Basay people once lived here, and the Spanish built a fort on the island in the 17th century. The seaside park is the main place to see the rocks. The shore can be slippery, so follow safety notices when the sea is rough.",
+      "highlights": [
+        "Mushroom and tofu rocks",
+        "Wave-cut platforms and sea cliffs",
+        "History of the Spanish fort"
+      ],
+      "access": "Reached by Heping Bridge; check official notice for transport",
+      "bestSeason": "Summer, avoiding typhoons and rough seas",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中正区",
+      "tagline": "波が刻んだ奇岩の島",
+      "description": "和平島は基隆港の北東にあり、台湾本島とはわずか約75メートル、和平橋で結ばれています。長年の波の浸食により、キノコ岩や豆腐岩、海食台、海食崖が生まれました。\n\nかつて先住民のバサイ族が暮らし、17世紀にはスペイン人が城を築いた、歴史の重なる島でもあります。奇岩見学の中心は海浜公園です。岩場は滑りやすいため、波の高い日は現地の案内に従いましょう。",
+      "highlights": [
+        "キノコ岩と豆腐岩",
+        "海食台と海食崖",
+        "スペイン築城の歴史"
+      ],
+      "access": "和平橋を渡ってアクセス。交通は公式案内をご確認ください",
+      "bestSeason": "夏。台風や高波の日は避けて",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "keelung-zhengbin-fishing-port",
+    "prefCode": "03",
+    "municipalityName": "中正區",
+    "category": "城市地標",
+    "wikiTitle": "正濱漁港",
+    "wikidata": "Q100450621",
+    "commonsCategory": "Zhengbin Fishing Port",
+    "commonsQuery": "Zhengbin Fishing Port colorful houses",
+    "lat": 25.152039,
+    "lon": 121.766352,
+    "name": "正濱漁港",
+    "nameEn": "Zhengbin Fishing Port",
+    "nameJa": "正浜漁港",
+    "zh": {
+      "tagline": "彩色屋倒映的老漁港",
+      "description": "正濱漁港舊稱基隆漁港，1934年建成時是北臺灣最大的漁港，至今仍有漁船停泊作業。港邊一排繽紛的彩色屋，則讓它成為基隆的人氣拍照景點。\n\n站在對岸，可將船隻、水面倒影與彩色屋一起收進畫面。附近的阿根納造船廠遺構留著粗獷的水泥骨架，和平島也近在咫尺，很適合串成一趟海港散步。",
+      "highlights": [
+        "港邊彩色屋",
+        "阿根納造船廠遺構",
+        "漁船與水面倒影"
+      ],
+      "access": "位於中正區、和平島南方，交通方式依官方公告",
+      "bestSeason": "全年皆宜，晴天色彩最鮮明",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongzheng District",
+      "tagline": "Colourful houses reflected in an old harbour",
+      "description": "Formerly called Keelung Fishing Port, Zhengbin was the largest fishing port in northern Taiwan when completed in 1934, and boats still work from here. A row of brightly painted houses on the waterfront has made it one of Keelung's favourite photo spots.\n\nFrom across the water you can frame the boats, reflections and houses together. The raw concrete skeleton of the Agenna Shipyard Relics is close by, as is Heping Island, making for an easy harbour walk.",
+      "highlights": [
+        "Colourful waterfront houses",
+        "Agenna Shipyard Relics",
+        "Fishing boats and reflections"
+      ],
+      "access": "In Zhongzheng District, south of Heping Island; check official notice for transport",
+      "bestSeason": "Year-round; colours are brightest on sunny days",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中正区",
+      "tagline": "カラフルな家並みが映る古い漁港",
+      "description": "正浜漁港はかつて基隆漁港と呼ばれ、1934年の完成当時は北台湾最大の漁港でした。今も漁船が停泊する一方、岸辺に並ぶ色鮮やかな家々が、基隆の人気撮影スポットになっています。\n\n対岸に立てば、漁船と水面の映り込み、カラフルな家並みを一枚に収められます。コンクリートの骨組みが残るアゲンナー造船所跡や和平島も近く、港町の散策にぴったりです。",
+      "highlights": [
+        "岸辺のカラフルな家並み",
+        "アゲンナー造船所跡",
+        "漁船と水面の映り込み"
+      ],
+      "access": "中正区、和平島の南側。交通は公式案内をご確認ください",
+      "bestSeason": "通年。晴れた日は色彩が鮮やか",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "keelung-baimiweng-fort",
+    "prefCode": "03",
+    "municipalityName": "中山區",
+    "category": "歷史文化",
+    "wikiTitle": "白米甕砲台",
+    "wikidata": "Q15923657",
+    "commonsCategory": "Baimiwong Fort",
+    "commonsQuery": "Baimiweng Fort Keelung",
+    "lat": 25.15535,
+    "lon": 121.743,
+    "name": "白米甕砲台",
+    "nameEn": "Baimiweng Fort",
+    "nameJa": "白米甕砲台",
+    "zh": {
+      "tagline": "俯瞰海面的山丘要塞",
+      "description": "白米甕砲台位在基隆港西側的太白莊，又有「荷蘭城」之稱。如今看到的設施，是日軍於1900年起為因應日俄緊張局勢而興建，現為基隆市定古蹟。\n\n砲座面向大海一字排開，後方保留附屬設施，兩側山丘則有觀測所與指揮所遺構。大砲早已不在，草坡、海風與遼闊海景卻讓這裡格外迷人，很適合傍晚前來散步。",
+      "highlights": [
+        "面海的砲座遺構",
+        "觀測所與指揮所",
+        "遼闊海景"
+      ],
+      "access": "位於中山區太白莊，交通方式依官方公告",
+      "bestSeason": "春、秋兩季的晴朗傍晚",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongshan District",
+      "tagline": "A hilltop fortress facing the sea",
+      "description": "Baimiweng Fort stands in the Taibai area west of Keelung Harbour and is also known as \"Holland Castle\". The structures seen today were built by the Japanese army from 1900, amid rising tension with Russia, and are now a city-designated monument.\n\nGun emplacements line up facing the ocean, with support buildings behind them and the remains of observation and command posts on the hills. The guns are long gone, but grassy slopes and wide sea views make it a lovely spot for an evening walk.",
+      "highlights": [
+        "Sea-facing gun emplacements",
+        "Observation and command posts",
+        "Wide ocean views"
+      ],
+      "access": "In the Taibai area of Zhongshan District; check official notice for transport",
+      "bestSeason": "Clear evenings in spring and autumn",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中山区",
+      "tagline": "海を見下ろす丘の要塞",
+      "description": "白米甕砲台は基隆港西側の太白荘にあり、「オランダ城」の別名でも知られます。現在残る施設は、ロシアとの緊張が高まるなか日本軍が1900年から建設したもので、基隆市の古跡に指定されています。\n\n海に向かって砲座が並び、背後には付属施設、両側の丘には観測所や指揮所の遺構が残ります。大砲はすでにありませんが、草の斜面と潮風、広い海の眺めが心地よく、夕方の散策におすすめです。",
+      "highlights": [
+        "海に面した砲座跡",
+        "観測所と指揮所の遺構",
+        "広大な海の眺め"
+      ],
+      "access": "中山区太白荘。交通は公式案内をご確認ください",
+      "bestSeason": "春と秋の晴れた夕方",
+      "hours": "公式案内をご確認ください"
+    }
+  }
+]

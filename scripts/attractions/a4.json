@@ -1,0 +1,1221 @@
+[
+ {
+  "id": "taichung-national-museum-of-natural-science",
+  "prefCode": "09",
+  "municipalityName": "北區",
+  "category": "城市地標",
+  "wikiTitle": "國立自然科學博物館",
+  "wikidata": "Q3847114",
+  "commonsCategory": "National Museum of Natural Science (Taichung)",
+  "commonsQuery": "National Museum of Natural Science Taichung",
+  "lat": 24.15743611,
+  "lon": 120.66637222,
+  "name": "國立自然科學博物館",
+  "nameEn": "National Museum of Natural Science",
+  "nameJa": "国立自然科学博物館",
+  "zh": {
+   "tagline": "從恐龍、星空到熱帶雨林的科學探索基地",
+   "description": "1986 年開館的科博館，是臺灣十二項建設文化建設中最早完成的科學博物館。展廳橫跨生命科學、人類文化與地球環境，適合安排半天以上慢慢逛。\n\n館外的植物園以大型溫室重現熱帶雨林，周邊綠地也是市民散步的好去處；半球形的太空劇場則能帶你抬頭看見整片星空，親子旅行尤其推薦。",
+   "highlights": [
+    "生命科學廳與古生物展示",
+    "半球形銀幕的太空劇場",
+    "植物園熱帶雨林溫室"
+   ],
+   "access": "位於臺中市北區館前路，可由臺中車站轉乘市區公車前往",
+   "bestSeason": "四季皆宜（室內展館，雨天也適合）",
+   "hours": "週二至週日 09:00–17:00，週一休館（國定假日與春節依官方公告）"
+  },
+  "en": {
+   "municipalityName": "North District",
+   "tagline": "Dinosaurs, stars and a rainforest under glass",
+   "description": "Opened in 1986, this was the first science museum built under Taiwan's Twelve Major Construction Projects. Its halls cover life science, human cultures and the global environment, easily filling half a day.\n\nThe botanical garden outside recreates a tropical rainforest in a large greenhouse, and the surrounding lawns are popular with local walkers. The domed Space Theater surrounds you with the night sky, making this a great choice for families.",
+   "highlights": [
+    "Life Science Hall and its prehistoric displays",
+    "Dome-screen Space Theater",
+    "Rainforest greenhouse in the botanical garden"
+   ],
+   "access": "On Guanqian Road in North District; take a city bus from Taichung Station",
+   "bestSeason": "Year-round (indoor, good on rainy days)",
+   "hours": "Tue–Sun 09:00–17:00, closed Mondays (check official notice for holidays)"
+  },
+  "ja": {
+   "municipalityName": "北区",
+   "tagline": "恐竜、星空、熱帯雨林に出会う科学の拠点",
+   "description": "1986年に開館した、台湾の十二項目建設で最初に造られた科学博物館です。生命科学、人類文化、地球環境など幅広い展示があり、半日以上かけてじっくり楽しめます。\n\n屋外の植物園では大きな温室が熱帯雨林を再現し、周囲の緑地は市民の散歩コースにもなっています。ドーム型のスペースシアターでは満天の星に包まれ、家族旅行に特におすすめです。",
+   "highlights": [
+    "生命科学ホールと古生物の展示",
+    "ドームスクリーンのスペースシアター",
+    "植物園の熱帯雨林温室"
+   ],
+   "access": "台中市北区館前路。台中駅から市内バスを利用",
+   "bestSeason": "通年（屋内施設のため雨の日にも最適）",
+   "hours": "火～日曜 9:00～17:00、月曜休館（祝日・旧正月は公式案内をご確認ください）"
+  }
+ },
+ {
+  "id": "taichung-national-theater",
+  "prefCode": "09",
+  "municipalityName": "西屯區",
+  "category": "城市地標",
+  "wikiTitle": "臺中國家歌劇院",
+  "wikidata": "Q555338",
+  "commonsCategory": "National Taichung Theater",
+  "commonsQuery": "National Taichung Theater exterior",
+  "lat": 24.16305556,
+  "lon": 120.64055556,
+  "name": "臺中國家歌劇院",
+  "nameEn": "National Taichung Theater",
+  "nameJa": "台中国家歌劇院",
+  "zh": {
+   "tagline": "伊東豊雄以曲牆打造的洞窟劇場",
+   "description": "臺中國家歌劇院坐落於七期重劃區，由日本建築師伊東豊雄設計。建築以樹屋與洞窟為靈感，內部由連續曲面牆構成，走在其中彷彿置身巨大的有機體。\n\n院內有大、中、小三座劇場與戶外劇場，即使不看表演，也能欣賞公共空間與空中花園。傍晚點燈後，立面曲線倒映在前方水池，是拍照的好時機。",
+   "highlights": [
+    "連續曲面的美聲涵洞建築",
+    "屋頂空中花園",
+    "夜間燈光與水池倒影"
+   ],
+   "access": "臺中捷運綠線「市政府站」轉乘公車或步行",
+   "bestSeason": "四季皆宜（傍晚至夜間最美）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xitun District",
+   "tagline": "Toyo Ito's cave-like theatre of curving walls",
+   "description": "Standing in Taichung's 7th Redevelopment Zone, the theatre was designed by Japanese architect Toyo Ito. Inspired by tree houses and caves, its interior is formed by continuous curved walls, so walking through feels like exploring a giant living organism.\n\nIt holds three indoor theatres and an outdoor stage. Even without a ticket to a show you can enjoy the public spaces and the Sky Garden. After dusk, the lit curves reflect in the pool out front.",
+   "highlights": [
+    "Continuous curved-wall architecture",
+    "Rooftop Sky Garden",
+    "Evening lights mirrored in the pool"
+   ],
+   "access": "Taichung MRT Green Line to City Hall Station, then bus or walk",
+   "bestSeason": "Year-round (best from dusk into night)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "西屯区",
+   "tagline": "伊東豊雄が曲面壁で描いた洞窟のような劇場",
+   "description": "台中の七期再開発地区に建つ、日本の建築家・伊東豊雄設計の劇場です。ツリーハウスと洞窟に着想を得た館内は連続する曲面の壁で構成され、巨大な生き物の中を歩くような感覚を味わえます。\n\n大・中・小の三劇場と屋外劇場を備え、公演を観なくても公共空間や空中庭園を楽しめます。日が暮れてライトが灯ると、曲線の外観が前の水面に映り、撮影に絶好の時間です。",
+   "highlights": [
+    "連続する曲面壁の建築",
+    "屋上の空中庭園",
+    "夜のライトアップと水面の反射"
+   ],
+   "access": "台中MRTグリーンライン「市政府駅」からバスまたは徒歩",
+   "bestSeason": "通年（夕方から夜が特に美しい）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-rainbow-village",
+  "prefCode": "09",
+  "municipalityName": "南屯區",
+  "category": "城市地標",
+  "wikiTitle": "彩虹眷村",
+  "wikidata": "Q22814370",
+  "commonsCategory": "Rainbow village",
+  "commonsQuery": "Rainbow Village Taichung",
+  "lat": 24.1336,
+  "lon": 120.60976944,
+  "name": "彩虹眷村",
+  "nameEn": "Rainbow Village",
+  "nameJa": "彩虹眷村",
+  "zh": {
+   "tagline": "彩虹爺爺一筆一畫留下的繽紛小村",
+   "description": "彩虹眷村原是等待拆除的老眷舍，榮民黃永阜在牆面與地面畫滿人物、動物與祝福話語，意外讓村子被保留下來，他也因此被稱為「彩虹爺爺」。\n\n2022 年部分彩繪遭油漆覆蓋，園區整修後於 2023 年重新開放，現有牆面包含藝術家與居民共同創作的新畫。黃永阜已於 2024 年辭世，造訪時不妨放慢腳步，感受這段以畫筆守護家園的故事。",
+   "highlights": [
+    "色彩鮮明的眷村彩繪",
+    "彩虹爺爺黃永阜的故事",
+    "與新舊壁畫合影"
+   ],
+   "access": "位於南屯區春安里，鄰近嶺東科技大學，可搭市區公車前往",
+   "bestSeason": "四季皆宜（10–4 月較涼爽）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Nantun District",
+   "tagline": "A tiny village saved by one veteran's paintbrush",
+   "description": "These old military dependents' houses were due for demolition until veteran Huang Yung-fu covered the walls and ground with people, animals and good wishes. The village was preserved, and he became known as Rainbow Grandpa.\n\nSome murals were painted over in 2022. The site reopened in 2023 after repairs, and today's walls include new works made by artists and residents. Huang died in 2024, so take time to appreciate the story of a home defended with colour.",
+   "highlights": [
+    "Brightly painted village houses",
+    "The story of Rainbow Grandpa Huang Yung-fu",
+    "Photos with old and new murals"
+   ],
+   "access": "In Chun'an Village, Nantun District, near Ling Tung University; reachable by city bus",
+   "bestSeason": "Year-round (cooler from October to April)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "南屯区",
+   "tagline": "虹のおじいさんが絵筆で守った色鮮やかな村",
+   "description": "取り壊しを待つ古い眷村（軍人住宅）の壁や地面に、退役軍人の黄永阜さんが人物や動物、祝福の言葉を描き続け、村は保存されることになりました。彼は「虹のおじいさん」と呼ばれています。\n\n2022年に一部の絵が塗りつぶされましたが、修復を経て2023年に再公開され、現在は芸術家や住民による新しい絵も見られます。黄さんは2024年に逝去。絵筆で故郷を守った物語に思いを寄せて歩きたい場所です。",
+   "highlights": [
+    "色鮮やかな眷村の壁画",
+    "虹のおじいさん・黄永阜さんの物語",
+    "新旧の壁画との記念撮影"
+   ],
+   "access": "南屯区春安里、嶺東科技大学の近く。市内バスを利用",
+   "bestSeason": "通年（10～4月は比較的涼しい）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-gaomei-wetlands",
+  "prefCode": "09",
+  "municipalityName": "清水區",
+  "category": "自然風景",
+  "wikiTitle": "高美野生動物保護區",
+  "wikidata": "Q15622440",
+  "commonsCategory": "Gaomei Wetlands",
+  "commonsQuery": "Gaomei Wetlands sunset",
+  "lat": 24.31034,
+  "lon": 120.55019,
+  "name": "高美濕地",
+  "nameEn": "Gaomei Wetlands",
+  "nameJa": "高美湿地",
+  "zh": {
+   "tagline": "風車、潮間帶與夕陽交織的海岸",
+   "description": "高美濕地位於大甲溪出海口南側，前身是海水浴場，泥沙淤積後逐漸形成今日的濕地。淡水與潮汐在此交會，孕育雲林莞草等珍貴植物，也吸引水鳥停棲。\n\n退潮時，淺淺水面映出天空與成排風車，落日時分格外動人。這裡是野生動物保護區，請留在開放的步道與區域，出發前也記得查詢潮汐與日落時間。",
+   "highlights": [
+    "風車與夕陽倒影",
+    "雲林莞草與水鳥生態",
+    "深入濕地的木棧道"
+   ],
+   "access": "臺鐵清水站轉乘公車至「高美濕地」站",
+   "bestSeason": "9–11 月（配合退潮與日落時段）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Qingshui District",
+   "tagline": "Wind turbines, tidal flats and sunset light",
+   "description": "Just south of the Dajia River mouth, Gaomei was once a bathing beach before silt gradually turned it into a wetland. Fresh water meets the tides here, nurturing rare plants such as Yunlin bulrush and drawing water birds.\n\nAt low tide the shallow water mirrors the sky and a line of wind turbines, especially at sunset. This is a protected wildlife refuge, so stay on open paths and areas, and check tide and sunset times before you go.",
+   "highlights": [
+    "Sunset reflections with wind turbines",
+    "Bulrush beds and water birds",
+    "Boardwalk out over the wetland"
+   ],
+   "access": "TRA Qingshui Station, then bus to the Gaomei Wetlands stop",
+   "bestSeason": "September–November (time it for low tide at sunset)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "清水区",
+   "tagline": "風車と干潟、夕日が織りなす海辺",
+   "description": "大甲渓の河口南側に広がる高美湿地は、かつて海水浴場だった場所に土砂が堆積して生まれました。淡水と潮が交わり、希少な植物の雲林莞草が育ち、水鳥も集まります。\n\n干潮時には浅い水面に空と風車の列が映り、日没の頃はひときわ印象的です。野生動物保護区なので開放された遊歩道と区域を守り、出発前に潮汐と日没の時刻を確認しましょう。",
+   "highlights": [
+    "風車と夕日の水鏡",
+    "雲林莞草と水鳥の生態",
+    "湿地へ延びる木道"
+   ],
+   "access": "台鉄清水駅からバスで「高美湿地」下車",
+   "bestSeason": "9～11月（干潮と日没が重なる頃）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-miyahara",
+  "prefCode": "09",
+  "municipalityName": "中區",
+  "category": "美食街區",
+  "wikiTitle": "宮原眼科",
+  "wikidata": "Q109670694",
+  "commonsCategory": "Miyahara Eye Hospital",
+  "commonsQuery": "Miyahara Taichung ice cream",
+  "lat": 24.13783333,
+  "lon": 120.68352778,
+  "name": "宮原眼科",
+  "nameEn": "Miyahara",
+  "nameJa": "宮原眼科",
+  "zh": {
+   "tagline": "老眼科變身書香風格的甜點殿堂",
+   "description": "宮原眼科由日本眼科醫師宮原武熊於 1927 年興建，曾是臺中規模最大的眼科診所。建築歷經地震與颱風損壞後，由糕餅品牌日出修復改造，保留老紅磚牆並加入現代結構。\n\n如今這裡販售冰淇淋、鳳梨酥與茶點，挑高空間與高聳木櫃宛如古典圖書館。買一球冰淇淋沿著綠川散步，是認識臺中舊城區的甜蜜起點。",
+   "highlights": [
+    "配料豐富的冰淇淋",
+    "如圖書館般的挑高木櫃",
+    "精緻包裝的伴手禮"
+   ],
+   "access": "臺鐵臺中車站步行可達，位於綠川旁",
+   "bestSeason": "四季皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Central District",
+   "tagline": "An old eye clinic reborn as a palace of sweets",
+   "description": "Japanese ophthalmologist Miyahara Takekuma built this clinic in 1927, and it was once the largest eye clinic in Taichung. After earthquake and typhoon damage, the confectioner Dawncake restored it, pairing old red brick with a modern structure.\n\nIt now sells ice cream, pineapple cakes and tea snacks beneath soaring wooden shelves that recall a classic library. Grab a scoop and stroll along the Lüchuan canal for a sweet introduction to the old town.",
+   "highlights": [
+    "Ice cream with generous toppings",
+    "Tall library-style wooden shelves",
+    "Beautifully packaged gifts"
+   ],
+   "access": "Walkable from TRA Taichung Station, beside the Lüchuan canal",
+   "bestSeason": "Year-round",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "中区",
+   "tagline": "古い眼科医院が図書館風スイーツの殿堂に",
+   "description": "日本人眼科医の宮原武熊が1927年に建てた医院で、当時は台中最大の眼科でした。地震と台風で傷んだ建物を菓子ブランド「日出」が修復し、赤れんがの壁に現代的な構造を組み合わせました。\n\n現在はアイスクリームやパイナップルケーキ、茶菓子を販売し、吹き抜けの高い木棚は古典的な図書館のようです。アイスを片手に緑川沿いを歩けば、台中旧市街の甘い散策が始まります。",
+   "highlights": [
+    "トッピング豊富なアイスクリーム",
+    "図書館のような高い木棚",
+    "美しい包装のお土産"
+   ],
+   "access": "台鉄台中駅から徒歩圏内、緑川のほとり",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-dajia-jenn-lann-temple",
+  "prefCode": "09",
+  "municipalityName": "大甲區",
+  "category": "歷史文化",
+  "wikiTitle": "大甲鎮瀾宮",
+  "wikidata": "Q10936936",
+  "commonsCategory": "Dajia Jenn Lann Temple",
+  "commonsQuery": "Dajia Jenn Lann Temple",
+  "lat": 24.34522222,
+  "lon": 120.62358333,
+  "name": "大甲鎮瀾宮",
+  "nameEn": "Dajia Jenn Lann Temple",
+  "nameJa": "大甲鎮瀾宮",
+  "zh": {
+   "tagline": "大甲媽祖遶境的起點與信仰中心",
+   "description": "大甲鎮瀾宮是臺灣最具代表性的媽祖廟之一，廟宇屋脊與殿內滿布精緻剪黏、木雕與石雕，終年香火不絕。\n\n每年春季的大甲媽祖遶境進香，信眾徒步隨神轎前行多日，沿途居民熱情奉茶供餐，已列為重要民俗。平日造訪則可細看廟宇工藝，再到周邊街區品嚐奶油酥餅與芋頭點心。",
+   "highlights": [
+    "春季媽祖遶境進香盛事",
+    "華麗的剪黏與雕刻",
+    "周邊奶油酥餅與芋頭小吃"
+   ],
+   "access": "臺鐵大甲站步行可達",
+   "bestSeason": "農曆三月前後（遶境日期每年擲筊決定）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Dajia District",
+   "tagline": "Starting point of the great Dajia Mazu pilgrimage",
+   "description": "One of Taiwan's most representative temples to the sea goddess Mazu, Jenn Lann is covered in intricate cut-porcelain figures, woodcarving and stonework, and incense burns all year.\n\nEach spring, devotees walk for days behind the goddess's palanquin while residents along the way offer tea and food; the pilgrimage is listed as important folklore. On ordinary days, admire the craftsmanship, then try butter pastries and taro sweets nearby.",
+   "highlights": [
+    "Spring Mazu pilgrimage",
+    "Ornate cut-porcelain and carvings",
+    "Butter pastries and taro snacks nearby"
+   ],
+   "access": "Walkable from TRA Dajia Station",
+   "bestSeason": "Around the third lunar month (pilgrimage dates are set each year by divination)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "大甲区",
+   "tagline": "大甲媽祖巡礼の出発点となる信仰の中心",
+   "description": "台湾を代表する媽祖廟の一つで、屋根や殿内は精緻な剪黏（陶片細工）や木彫、石彫で飾られ、一年中線香の煙が絶えません。\n\n毎年春の大甲媽祖巡礼では、信者が神輿とともに何日も歩き、沿道の住民がお茶や食事をふるまいます。重要民俗にも登録された行事です。普段の日は廟の工芸をじっくり眺め、周辺でバターパイやタロイモ菓子を味わいましょう。",
+   "highlights": [
+    "春の媽祖巡礼",
+    "華麗な剪黏と彫刻",
+    "周辺のバターパイとタロイモ菓子"
+   ],
+   "access": "台鉄大甲駅から徒歩圏内",
+   "bestSeason": "旧暦3月前後（巡礼の日程は毎年神意を伺って決定）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-wufeng-lin-family-mansion",
+  "prefCode": "09",
+  "municipalityName": "霧峰區",
+  "category": "歷史文化",
+  "wikiTitle": "霧峰林家宅園",
+  "wikidata": "Q8039064",
+  "commonsCategory": "Wufeng Lin Family Mansion and Garden",
+  "commonsQuery": "Wufeng Lin Family Mansion",
+  "lat": 24.064209,
+  "lon": 120.700438,
+  "name": "霧峰林家宅園",
+  "nameEn": "Wufeng Lin Family Mansion and Garden",
+  "nameJa": "霧峰林家宅園",
+  "zh": {
+   "tagline": "見證臺灣世家興衰的國定古蹟",
+   "description": "霧峰林家是臺灣近代極具影響力的家族，宅園由頂厝、下厝與萊園組成，自清代同治年間起歷代增建，形成層層院落的大型宅第群。\n\n下厝的宮保第展現武官府邸氣勢，大花廳則設有華麗戲臺；萊園位於明台高中校園內，山水亭臺清幽。園區分區管理，參觀前請先確認各區開放與導覽資訊。",
+   "highlights": [
+    "宮保第的官宅格局",
+    "大花廳的傳統戲臺",
+    "萊園的亭臺與水池"
+   ],
+   "access": "由臺中市區搭乘往霧峰的公車前往",
+   "bestSeason": "四季皆宜（10–4 月較涼爽）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Wufeng District",
+   "tagline": "A national monument to a powerful Taiwanese clan",
+   "description": "The Lins of Wufeng were among modern Taiwan's most influential families. Their estate, made up of the Upper House, Lower House and Lai Garden, grew from the Tongzhi era (1862–1874) into a vast group of layered courtyards.\n\nIn the Lower House, Gongbaodi shows the bearing of a military official's residence, while the Grand Flower Hall has an ornate stage. Lai Garden lies within Mingtai High School. The sections are managed separately, so confirm opening and tour details first.",
+   "highlights": [
+    "Gongbaodi, an official's residence",
+    "Traditional stage in the Grand Flower Hall",
+    "Pavilions and pond of Lai Garden"
+   ],
+   "access": "Take a bus bound for Wufeng from central Taichung",
+   "bestSeason": "Year-round (cooler from October to April)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "霧峰区",
+   "tagline": "台湾の名家の歩みを伝える国定古跡",
+   "description": "霧峰林家は近代台湾で大きな影響力を持った一族です。邸宅は頂厝、下厝、萊園からなり、清の同治年間以降、代々増築されて幾重もの中庭を持つ大邸宅群となりました。\n\n下厝の宮保第は武官の屋敷らしい風格を備え、大花庁には華やかな舞台があります。萊園は明台高校の敷地内にある静かな庭園です。区域ごとに管理が異なるため、公開状況とガイド情報を事前に確認しましょう。",
+   "highlights": [
+    "官邸の風格を持つ宮保第",
+    "大花庁の伝統的な舞台",
+    "萊園の楼閣と池"
+   ],
+   "access": "台中市街から霧峰方面行きのバスを利用",
+   "bestSeason": "通年（10～4月は比較的涼しい）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-lihpao-land",
+  "prefCode": "09",
+  "municipalityName": "后里區",
+  "category": "主題樂園",
+  "wikiTitle": "麗寶樂園渡假區",
+  "wikidata": "Q11175218",
+  "commonsCategory": "Lihpao Land",
+  "commonsQuery": "Lihpao Land Ferris wheel",
+  "lat": 24.3225,
+  "lon": 120.69555556,
+  "name": "麗寶樂園渡假區",
+  "nameEn": "Lihpao Resort",
+  "nameJa": "麗宝楽園リゾート",
+  "zh": {
+   "tagline": "雲霄飛車、水樂園與摩天輪一次玩遍",
+   "description": "麗寶樂園前身是 2000 年開園的月眉育樂世界，如今發展為結合遊樂園、飯店、購物中心與賽車場的大型渡假區。\n\n「探索世界」以刺激的機械設施為主，夏季則可到「馬拉灣」水樂園戲水。入夜後，摩天輪「天空之夢」點亮后里夜空，不進樂園也能到購物區用餐、散步，適合親子與朋友同遊。",
+   "highlights": [
+    "探索世界的刺激遊樂設施",
+    "夏季戲水的馬拉灣水樂園",
+    "天空之夢摩天輪夜景"
+   ],
+   "access": "臺鐵后里站轉乘公車或計程車",
+   "bestSeason": "夏季玩水；春秋適合陸上設施",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Houli District",
+   "tagline": "Coasters, a water park and a giant wheel",
+   "description": "Opened in 2000 as Yuemei World, Lihpao has grown into a large resort combining theme parks, hotels, an outlet mall and a racing circuit.\n\nDiscovery World focuses on thrill rides, while the Mala Bay water park is the place to cool off in summer. At night the Sky Dream Ferris wheel lights up Houli. You can dine and stroll in the shopping area without entering the parks, making it easy for families and friends.",
+   "highlights": [
+    "Thrill rides at Discovery World",
+    "Mala Bay water park in summer",
+    "Night views of the Sky Dream wheel"
+   ],
+   "access": "TRA Houli Station, then bus or taxi",
+   "bestSeason": "Summer for the water park; spring and autumn for rides",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "后里区",
+   "tagline": "コースター、プール、観覧車を一度に満喫",
+   "description": "2000年に「月眉育楽世界」として開園し、現在は遊園地、ホテル、アウトレット、サーキットを備えた大型リゾートに発展しました。\n\n「探索世界」は絶叫系アトラクションが中心で、夏はウォーターパーク「馬拉湾」で水遊びができます。夜は観覧車「天空の夢」が后里の空を彩ります。遊園地に入らなくても商業エリアで食事や散策を楽しめ、家族や友人との旅行に最適です。",
+   "highlights": [
+    "探索世界の絶叫アトラクション",
+    "夏のウォーターパーク馬拉湾",
+    "観覧車「天空の夢」の夜景"
+   ],
+   "access": "台鉄后里駅からバスまたはタクシー",
+   "bestSeason": "プールは夏、アトラクションは春と秋",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "taichung-wuling-farm",
+  "prefCode": "09",
+  "municipalityName": "和平區",
+  "category": "自然風景",
+  "wikiTitle": "武陵農場",
+  "wikidata": "Q11125025",
+  "commonsCategory": "Wuling Farm",
+  "commonsQuery": "Wuling Farm cherry blossom",
+  "lat": 24.36461111,
+  "lon": 121.31035,
+  "name": "武陵農場",
+  "nameEn": "Wuling Farm",
+  "nameJa": "武陵農場",
+  "zh": {
+   "tagline": "七家灣溪畔的高山櫻花秘境",
+   "description": "武陵農場位於海拔約 1,750 至 2,200 公尺的七家灣溪谷，與清境、福壽山並稱臺灣三大高山農場，也是走訪雪霸國家公園的重要據點。\n\n早春粉紅櫻花沿著道路盛放，秋季則有楓紅點綴山谷。清澈溪流是櫻花鉤吻鮭的棲地，可到生態中心認識這種珍稀魚類。花季常有交通管制，請提早規劃。",
+   "highlights": [
+    "早春盛放的櫻花林",
+    "櫻花鉤吻鮭棲地",
+    "秋季楓紅與高山溪谷"
+   ],
+   "access": "由宜蘭經台 7 甲線前往；客運班次少，請先確認",
+   "bestSeason": "2 月賞櫻、11–12 月賞楓",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Heping District",
+   "tagline": "Highland cherry blossoms along Qijiawan Creek",
+   "description": "Set in the Qijiawan valley at about 1,750–2,200 m, Wuling is one of Taiwan's three great highland farms, along with Cingjing and Fushoushan, and a gateway to Shei-Pa National Park.\n\nPink cherry trees line the roads in early spring, and maples colour the valley in autumn. The clear creek is home to the rare Formosan landlocked salmon, introduced at the farm's ecology centre. Traffic controls are common in blossom season, so plan early.",
+   "highlights": [
+    "Cherry groves in early spring",
+    "Habitat of the Formosan landlocked salmon",
+    "Autumn maples in a mountain valley"
+   ],
+   "access": "From Yilan via Provincial Highway 7A; buses are infrequent, so check first",
+   "bestSeason": "February for cherry blossoms, November–December for maples",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "和平区",
+   "tagline": "七家湾渓に沿って咲く高山の桜の里",
+   "description": "標高約1,750～2,200mの七家湾渓谷にあり、清境、福寿山と並ぶ台湾三大高山農場の一つです。雪覇国家公園を訪れる拠点にもなっています。\n\n早春には道沿いに桃色の桜が咲き誇り、秋は紅葉が谷を彩ります。清流は希少なタイワンマスの生息地で、生態センターでその暮らしを学べます。花の季節は交通規制が多いため、早めに計画しましょう。",
+   "highlights": [
+    "早春に咲き誇る桜並木",
+    "タイワンマスの生息地",
+    "秋の紅葉と高山の渓谷"
+   ],
+   "access": "宜蘭から台7甲線経由。バスは本数が少ないため要確認",
+   "bestSeason": "桜は2月、紅葉は11～12月",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "changhua-baguashan-great-buddha",
+  "prefCode": "10",
+  "municipalityName": "彰化市",
+  "category": "城市地標",
+  "wikiTitle": "大佛風景區",
+  "wikidata": "Q101107175",
+  "commonsCategory": "Baguashan Great Buddha Scenic Area",
+  "commonsQuery": "Baguashan Great Buddha Changhua",
+  "lat": 24.07851389,
+  "lon": 120.54923333,
+  "name": "八卦山大佛風景區",
+  "nameEn": "Baguashan Great Buddha Scenic Area",
+  "nameJa": "八卦山大仏風景区",
+  "zh": {
+   "tagline": "俯瞰彰化市區的慈悲大佛",
+   "description": "八卦山大佛端坐於彰化市東側山腰，2023 年整修後換上巧克力色新裝，莊嚴沉穩，是許多人對彰化的第一印象。參道兩旁排列觀音雕像，沿階而上便能來到大佛跟前。\n\n大佛後方有佛寺建築群，前方平臺視野開闊，可眺望彰化市街與遠方平原。傍晚時分燈火漸亮，很適合在此散步、看夕陽，感受「卦山春曉」以外的另一種山城風情。",
+   "highlights": [
+    "莊嚴的大佛地標",
+    "眺望彰化市區的平臺",
+    "沿途觀音雕像參道"
+   ],
+   "access": "臺鐵彰化站轉乘公車或計程車",
+   "bestSeason": "四季皆宜（傍晚視野最佳）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Changhua City",
+   "tagline": "A serene giant Buddha watching over Changhua",
+   "description": "Seated on the hillside east of downtown, the dignified Great Buddha, repainted chocolate brown in its 2023 restoration, is many visitors' first image of Changhua. Guanyin statues line the approach as steps lead up to its feet.\n\nTemple buildings stand behind the figure, while the open terrace in front looks over the city and the plain beyond. It is a lovely spot for a stroll as the sun sets and the city lights come on.",
+   "highlights": [
+    "The imposing Great Buddha",
+    "City views from the terrace",
+    "Approach lined with Guanyin statues"
+   ],
+   "access": "Bus or taxi from TRA Changhua Station",
+   "bestSeason": "Year-round (best views toward dusk)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "彰化市",
+   "tagline": "彰化の街を見守る慈悲の大仏",
+   "description": "彰化市東側の山腹に座る大仏は2023年の修復でチョコレート色に生まれ変わり、荘厳で落ち着いた姿から彰化の象徴として親しまれています。観音像が並ぶ参道の階段を上ると、大仏の足元に着きます。\n\n後方には寺院の建物が並び、前方の広いテラスからは彰化の市街と遠くの平野を一望できます。街の灯がともり始める夕暮れの散策に最適です。",
+   "highlights": [
+    "荘厳な大仏",
+    "市街を見渡すテラス",
+    "観音像が並ぶ参道"
+   ],
+   "access": "台鉄彰化駅からバスまたはタクシー",
+   "bestSeason": "通年（夕方の眺めが特におすすめ）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "changhua-roundhouse",
+  "prefCode": "10",
+  "municipalityName": "彰化市",
+  "category": "歷史文化",
+  "wikiTitle": "彰化扇形車庫",
+  "wikidata": "Q11070029",
+  "commonsCategory": "TRA Changhua Roundhouse",
+  "commonsQuery": "Changhua Roundhouse steam locomotive",
+  "lat": 24.0861106,
+  "lon": 120.5402021,
+  "name": "彰化扇形車庫",
+  "nameEn": "Changhua Roundhouse",
+  "nameJa": "彰化扇形庫",
+  "zh": {
+   "tagline": "仍在運作的火車頭旅館",
+   "description": "彰化扇形車庫始建於 1922 年，以中央轉車臺為圓心，十二股軌道呈放射狀伸入半圓形車庫，因此有「火車頭旅館」的暱稱。\n\n這裡是臺灣唯一動態保存的扇形車庫，現為國定古蹟。幸運時能看到機車頭在轉車臺上緩緩旋轉、進出庫房，也能欣賞停放其中的機車。園區仍是工作場所，參觀請遵守動線。",
+   "highlights": [
+    "機車頭在轉車臺旋轉的瞬間",
+    "十二股放射狀軌道",
+    "百年鐵道工業遺產"
+   ],
+   "access": "位於臺鐵彰化站北側，步行可達",
+   "bestSeason": "四季皆宜",
+   "hours": "週二至週五 13:00–16:00，週六、日及例假日 10:00–16:00，週一休館（以官方公告為準）"
+  },
+  "en": {
+   "municipalityName": "Changhua City",
+   "tagline": "A working hotel for locomotives",
+   "description": "Begun in 1922, the roundhouse has twelve tracks fanning out from a central turntable into a semicircular shed, earning it the nickname \"locomotive hotel\".\n\nIt is Taiwan's only roundhouse preserved in working use and is now a national monument. With luck you will see an engine slowly turning on the table or rolling into its stall. It remains a workplace, so keep to the visitor route.",
+   "highlights": [
+    "Locomotives turning on the turntable",
+    "Twelve radiating tracks",
+    "A century of railway heritage"
+   ],
+   "access": "North of TRA Changhua Station, within walking distance",
+   "bestSeason": "Year-round",
+   "hours": "Tue–Fri 13:00–16:00; weekends and holidays 10:00–16:00; closed Mondays (check official notice)"
+  },
+  "ja": {
+   "municipalityName": "彰化市",
+   "tagline": "今も現役の「機関車ホテル」",
+   "description": "1922年に建設が始まった扇形庫です。中央の転車台から12本の線路が放射状に半円形の車庫へ延び、「機関車ホテル」の愛称で親しまれています。\n\n台湾で唯一、稼働しながら保存されている扇形庫で、国定古跡に指定されています。運が良ければ、機関車が転車台でゆっくり回り、車庫へ入る様子が見られます。現役の職場なので見学ルートを守りましょう。",
+   "highlights": [
+    "転車台で回る機関車",
+    "放射状に延びる12本の線路",
+    "百年の鉄道産業遺産"
+   ],
+   "access": "台鉄彰化駅の北側、徒歩圏内",
+   "bestSeason": "通年",
+   "hours": "火～金曜 13:00～16:00、土日祝 10:00～16:00、月曜休館（公式案内をご確認ください）"
+  }
+ },
+ {
+  "id": "changhua-lukang-longshan-temple",
+  "prefCode": "10",
+  "municipalityName": "鹿港鎮",
+  "category": "歷史文化",
+  "wikiTitle": "鹿港龍山寺",
+  "wikidata": "Q3846720",
+  "commonsCategory": "Longshan Temple, Lukang",
+  "commonsQuery": "Lukang Longshan Temple",
+  "lat": 24.0504,
+  "lon": 120.435,
+  "name": "鹿港龍山寺",
+  "nameEn": "Lukang Longshan Temple",
+  "nameJa": "鹿港龍山寺",
+  "zh": {
+   "tagline": "保存完整的木雕藝術古剎",
+   "description": "鹿港龍山寺主祀觀世音菩薩，分靈自福建泉州的安海龍山寺，是臺灣規模最大、保存最完整的龍山寺，現為國定古蹟。\n\n相較於色彩濃烈的廟宇，這裡木質素雅、庭院開闊，戲臺上方層層榫接的八角藻井更是必看之作。參拜後可沿鹿港的紅磚老街漫步，品嚐牛舌餅與蚵仔煎，感受昔日港市的繁華。",
+   "highlights": [
+    "戲臺上方的八角藻井",
+    "素雅木雕與石雕",
+    "串聯鹿港老街散步"
+   ],
+   "access": "臺鐵彰化站或高鐵臺中站轉乘往鹿港的客運",
+   "bestSeason": "四季皆宜（端午前後節慶氣氛濃厚）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Lukang Township",
+   "tagline": "A beautifully preserved temple of fine woodcarving",
+   "description": "Dedicated to Guanyin, the temple is a branch of Anhai Longshan Temple in Quanzhou, Fujian. It is the largest and best preserved of Taiwan's Longshan temples and a national monument.\n\nUnlike more colourful temples, it charms with plain timber and spacious courtyards. Look up at the octagonal caisson ceiling above the stage, built from layers of interlocking brackets. Afterwards, wander Lukang's red-brick lanes for ox-tongue pastries and oyster omelettes.",
+   "highlights": [
+    "Octagonal caisson above the stage",
+    "Understated wood and stone carving",
+    "A stroll through old Lukang"
+   ],
+   "access": "Bus to Lukang from TRA Changhua Station or THSR Taichung Station",
+   "bestSeason": "Year-round (especially festive around the Dragon Boat Festival)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鹿港鎮",
+   "tagline": "木彫の美を今に伝える古刹",
+   "description": "観音菩薩を祀り、福建省泉州の安海龍山寺から分霊された寺です。台湾の龍山寺の中で最も規模が大きく保存状態も良く、国定古跡に指定されています。\n\n色鮮やかな廟とは対照的に、素木の落ち着いた風合いと広い中庭が魅力です。舞台の上にある、木組みを重ねた八角形の藻井は必見。参拝後は赤れんがの鹿港老街を歩き、牛舌餅や牡蠣オムレツを味わいましょう。",
+   "highlights": [
+    "舞台上の八角藻井",
+    "素朴で上品な木彫と石彫",
+    "鹿港老街の散策"
+   ],
+   "access": "台鉄彰化駅または高鉄台中駅から鹿港行きバス",
+   "bestSeason": "通年（端午節の頃は特ににぎやか）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "changhua-tianwei-highway-garden",
+  "prefCode": "10",
+  "municipalityName": "田尾鄉",
+  "category": "自然風景",
+  "wikiTitle": "田尾公路花園",
+  "wikidata": "Q10893013",
+  "commonsCategory": "",
+  "commonsQuery": "Tianwei Highway Garden flowers",
+  "lat": 23.8960062,
+  "lon": 120.5317669,
+  "name": "田尾公路花園",
+  "nameEn": "Tianwei Highway Garden",
+  "nameJa": "田尾公路花園",
+  "zh": {
+   "tagline": "騎單車穿梭花田與園藝店",
+   "description": "田尾是臺灣重要的花卉產地，1973 年設立公路花園後，園藝店、苗圃與花田沿著道路聚集，形成綿延的花卉園區。\n\n最適合的玩法是租一輛單車，沿著鄉間小路穿梭在盆栽、多肉植物與季節花卉之間，累了就在花園餐廳歇腳。冬季夜晚，田裡為調節菊花開花而點亮的燈泡如星海閃爍，是當地獨特的風景。",
+   "highlights": [
+    "單車遊花田小路",
+    "多肉與盆栽園藝店",
+    "冬夜菊花田燈海"
+   ],
+   "access": "臺鐵員林站或田中站轉乘公車或計程車",
+   "bestSeason": "10–3 月（花況佳、氣候涼爽）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Tianwei Township",
+   "tagline": "Cycle between flower fields and garden shops",
+   "description": "Tianwei is one of Taiwan's key flower-growing areas. Since the Highway Garden was set up in 1973, nurseries, garden shops and flower fields have gathered along its roads.\n\nThe best way to explore is to rent a bike and ride country lanes past bonsai, succulents and seasonal blooms, stopping at a garden café. On winter nights, bulbs lit over the chrysanthemum fields to regulate flowering sparkle like a sea of stars, a sight unique to the area.",
+   "highlights": [
+    "Cycling lanes through flower fields",
+    "Succulent and potted-plant shops",
+    "Glowing chrysanthemum fields on winter nights"
+   ],
+   "access": "Bus or taxi from TRA Yuanlin or Tianzhong Station",
+   "bestSeason": "October–March (good blooms, cooler weather)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "田尾郷",
+   "tagline": "自転車で花畑と園芸店をめぐる",
+   "description": "田尾は台湾有数の花の産地です。1973年に公路花園が設けられてから、園芸店や苗畑、花畑が道沿いに集まり、広大な花の里となりました。\n\nおすすめは自転車を借りて、盆栽や多肉植物、季節の花の間を縫う田舎道を走ること。疲れたらガーデンレストランで一休みできます。冬の夜は、菊の開花を調整する電球が畑一面に灯り、星の海のように輝きます。",
+   "highlights": [
+    "花畑の小道をサイクリング",
+    "多肉植物と鉢植えの園芸店",
+    "冬の夜に輝く菊畑の灯り"
+   ],
+   "access": "台鉄員林駅または田中駅からバスかタクシー",
+   "bestSeason": "10～3月（花が多く涼しい季節）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "changhua-wanggong-fishing-port",
+  "prefCode": "10",
+  "municipalityName": "芳苑鄉",
+  "category": "海島秘境",
+  "wikiTitle": "王功漁港",
+  "wikidata": "Q10412681",
+  "commonsCategory": "Wanggong Fishing Port",
+  "commonsQuery": "Wanggong Fishing Port lighthouse",
+  "lat": 23.96802,
+  "lon": 120.32499,
+  "name": "王功漁港",
+  "nameEn": "Wanggong Fishing Port",
+  "nameJa": "王功漁港",
+  "zh": {
+   "tagline": "燈塔、蚵田與夕陽相伴的西海岸漁港",
+   "description": "王功漁港面向臺灣海峽，居民以近海捕魚與沿海養殖維生，盛產鮮蚵、文蛤與鰻魚。黑白相間的芳苑燈塔與造型橋梁，構成港邊最具代表性的畫面。\n\n退潮後，外海露出廣闊的泥灘與整齊蚵架，黃昏時染成一片金黃。別忘了在港邊品嚐現做的蚵仔煎與炸蚵嗲，體會樸實的漁村滋味。",
+   "highlights": [
+    "芳苑燈塔與港邊橋梁",
+    "退潮後的蚵田夕照",
+    "新鮮蚵仔煎與蚵嗲"
+   ],
+   "access": "自駕經台 17 線或台 61 線較方便",
+   "bestSeason": "9–11 月（冬季東北季風強勁）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Fangyuan Township",
+   "tagline": "A west-coast harbour of oysters and sunsets",
+   "description": "Facing the Taiwan Strait, Wanggong lives from inshore fishing and coastal aquaculture, known for oysters, clams and eels. The black-and-white Fangyuan Lighthouse and the harbour's sculptural bridge make its signature view.\n\nAt low tide, broad mudflats and neat rows of oyster racks appear offshore, glowing gold at dusk. Try a fresh oyster omelette or deep-fried oyster fritter by the port for an honest taste of village life.",
+   "highlights": [
+    "Fangyuan Lighthouse and harbour bridge",
+    "Oyster fields at sunset",
+    "Oyster omelettes and fritters"
+   ],
+   "access": "Easiest by car via Provincial Highway 17 or 61",
+   "bestSeason": "September–November (winter monsoon winds are strong)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "芳苑郷",
+   "tagline": "灯台と牡蠣畑、夕日が美しい西海岸の漁港",
+   "description": "台湾海峡に面した王功は、近海漁業と沿岸養殖の町で、牡蠣やハマグリ、ウナギの産地です。白黒模様の芳苑灯台と港の個性的な橋が、代表的な風景をつくっています。\n\n潮が引くと沖に広い干潟と整然と並ぶ牡蠣棚が現れ、夕暮れには黄金色に染まります。港ではできたての牡蠣オムレツや牡蠣の揚げ物を味わい、素朴な漁村の雰囲気を楽しみましょう。",
+   "highlights": [
+    "芳苑灯台と港の橋",
+    "干潮時の牡蠣畑と夕日",
+    "新鮮な牡蠣オムレツと揚げ物"
+   ],
+   "access": "台17線または台61線経由の車が便利",
+   "bestSeason": "9～11月（冬は季節風が強い）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-sun-moon-lake",
+  "prefCode": "11",
+  "municipalityName": "魚池鄉",
+  "category": "自然風景",
+  "wikiTitle": "日月潭",
+  "wikidata": "Q716206",
+  "commonsCategory": "Sun Moon Lake",
+  "commonsQuery": "Sun Moon Lake Taiwan",
+  "lat": 23.8655,
+  "lon": 120.9105,
+  "name": "日月潭",
+  "nameEn": "Sun Moon Lake",
+  "nameJa": "日月潭",
+  "zh": {
+   "tagline": "群山環抱、光影萬變的高山湖泊",
+   "description": "日月潭水面海拔約 736 公尺，湖面由形如日輪與弦月的兩部分組成，因而得名。這裡是邵族世居之地，部落文化與湖光山色緊密相連。\n\n可搭遊湖船往返水社與伊達邵碼頭，或沿湖畔騎單車，從不同角度欣賞水色。清晨薄霧輕籠時最為寧靜，別忘了品嚐魚池紅茶與邵族風味小吃。",
+   "highlights": [
+    "搭船遊覽湖面風光",
+    "環湖自行車道",
+    "伊達邵的邵族文化與美食"
+   ],
+   "access": "高鐵臺中站或臺鐵臺中站搭乘台灣好行日月潭線至水社",
+   "bestSeason": "四季皆宜（秋冬晴朗、清晨常有薄霧）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Yuchi Township",
+   "tagline": "A mountain lake of ever-changing light",
+   "description": "Lying about 736 m above sea level, the lake takes its name from two parts said to resemble the sun and a crescent moon. It is the ancestral home of the Thao people, whose culture is closely tied to these waters and hills.\n\nTake a boat between Shuishe and Ita Thao piers, or cycle the shore to see the colours shift. Early mornings under thin mist are the most peaceful. Be sure to try Yuchi black tea and Thao snacks.",
+   "highlights": [
+    "Boat trips across the lake",
+    "Lakeside cycling paths",
+    "Thao culture and food at Ita Thao"
+   ],
+   "access": "Taiwan Tourist Shuttle Sun Moon Lake route from THSR or TRA Taichung Station to Shuishe",
+   "bestSeason": "Year-round (clear autumn and winter days, often misty at dawn)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "魚池郷",
+   "tagline": "山々に抱かれ、光が移ろう高原の湖",
+   "description": "湖面の標高は約736m。太陽と三日月に似た二つの部分からなることが名の由来とされます。サオ族が代々暮らしてきた土地で、その文化は湖と山の風景に深く結びついています。\n\n水社と伊達邵の桟橋を結ぶ遊覧船に乗ったり、湖畔を自転車で走ったりして、表情を変える水の色を楽しみましょう。薄霧に包まれる早朝は特に静かです。魚池の紅茶やサオ族の軽食もぜひ。",
+   "highlights": [
+    "遊覧船での湖上めぐり",
+    "湖畔のサイクリングロード",
+    "伊達邵のサオ族文化と食"
+   ],
+   "access": "高鉄台中駅または台鉄台中駅から台湾好行バス日月潭線で水社へ",
+   "bestSeason": "通年（秋冬は晴れやすく、早朝は霧が出ることも）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-formosan-aboriginal-culture-village",
+  "prefCode": "11",
+  "municipalityName": "魚池鄉",
+  "category": "主題樂園",
+  "wikiTitle": "九族文化村",
+  "wikidata": "Q4798544",
+  "commonsCategory": "Formosan Aboriginal Culture Village",
+  "commonsQuery": "Formosan Aboriginal Culture Village",
+  "lat": 23.86805556,
+  "lon": 120.94777778,
+  "name": "九族文化村",
+  "nameEn": "Formosan Aboriginal Culture Village",
+  "nameJa": "九族文化村",
+  "zh": {
+   "tagline": "原住民族文化與遊樂設施並存的山中樂園",
+   "description": "九族文化村以臺灣原住民族文化為主題，園名來自開園當時官方認定的九個族群。依山而建的部落景觀區，重現各族傳統家屋與生活場景。\n\n園內另有歐式花園與多項遊樂設施，並可搭乘日月潭纜車跨越山谷，直達湖畔。早春時節櫻花盛開，夜間點燈更添浪漫，是中部熱門的賞櫻地點。",
+   "highlights": [
+    "各族傳統家屋與歌舞展演",
+    "早春賞櫻與夜櫻",
+    "搭纜車連結日月潭"
+   ],
+   "access": "由日月潭搭纜車，或自臺中搭乘台灣好行日月潭線轉乘",
+   "bestSeason": "2–3 月櫻花季",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Yuchi Township",
+   "tagline": "Indigenous heritage and thrill rides in the hills",
+   "description": "The park is themed on the cultures of Taiwan's Indigenous peoples; its Chinese name refers to the nine groups officially recognised when it opened. Hillside village areas recreate traditional houses and scenes of daily life.\n\nThere is also a European-style garden and a range of rides, and the Sun Moon Lake Ropeway carries you over the valley to the lakeshore. Cherry trees bloom in early spring, with romantic evening illuminations.",
+   "highlights": [
+    "Traditional houses and performances",
+    "Cherry blossoms by day and night",
+    "Ropeway link to Sun Moon Lake"
+   ],
+   "access": "By ropeway from Sun Moon Lake, or connect from the Taiwan Tourist Shuttle Sun Moon Lake route",
+   "bestSeason": "February–March for cherry blossoms",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "魚池郷",
+   "tagline": "先住民族の文化とアトラクションが共存する山の楽園",
+   "description": "台湾先住民族の文化をテーマにした園で、名称は開園当時に公認されていた九つの民族に由来します。山の斜面に広がる集落エリアでは、各民族の伝統家屋や暮らしの風景を再現しています。\n\n欧風庭園や多彩なアトラクションもあり、日月潭ロープウェイで谷を越えて湖畔へ行けます。早春には桜が咲き、夜のライトアップも幻想的です。",
+   "highlights": [
+    "伝統家屋と歌や踊りの公演",
+    "早春の桜と夜桜",
+    "ロープウェイで日月潭へ"
+   ],
+   "access": "日月潭からロープウェイ、または台湾好行バス日月潭線から乗り継ぎ",
+   "bestSeason": "桜の咲く2～3月",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-cingjing-farm",
+  "prefCode": "11",
+  "municipalityName": "仁愛鄉",
+  "category": "自然風景",
+  "wikiTitle": "清境農場",
+  "wikidata": "Q14657879",
+  "commonsCategory": "Qingjing Farm",
+  "commonsQuery": "Cingjing Farm sheep",
+  "lat": 24.05861111,
+  "lon": 121.16388889,
+  "name": "清境農場",
+  "nameEn": "Cingjing Farm",
+  "nameJa": "清境農場",
+  "zh": {
+   "tagline": "雲霧與綿羊相伴的高山草原",
+   "description": "清境農場位於海拔約 1,700 至 2,000 公尺的山坡，是臺灣三大高山農場之一。遼闊的青青草原上，綿羊悠閒吃草，遠方則是層層疊疊的中央山脈。\n\n周邊聚落保留滇緬移民帶來的飲食文化，走累了可以品嚐雲南風味料理。山區午後容易起霧，氣溫也比平地低，建議上午抵達並準備保暖外套。",
+   "highlights": [
+    "青青草原的綿羊群",
+    "眺望中央山脈",
+    "滇緬風味料理"
+   ],
+   "access": "由埔里搭乘往清境方向的客運；自駕走台 14 甲線",
+   "bestSeason": "四季皆宜（夏季避暑、春季賞花）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Ren'ai Township",
+   "tagline": "Highland pastures shared by sheep and mist",
+   "description": "Spread over slopes at about 1,700–2,000 m, Cingjing is one of Taiwan's three great highland farms. Sheep graze across the broad Green Green Grassland, with ridges of the Central Mountain Range layered beyond.\n\nNearby communities keep the food traditions brought by settlers from Yunnan and Burma, so stop for a Yunnan-style meal. Fog often rolls in after noon and it is cooler than the lowlands: arrive in the morning and pack a warm jacket.",
+   "highlights": [
+    "Sheep on the Green Green Grassland",
+    "Central Mountain Range views",
+    "Yunnan–Burmese cuisine"
+   ],
+   "access": "Bus from Puli toward Cingjing, or drive Provincial Highway 14A",
+   "bestSeason": "Year-round (cool summers, spring flowers)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "仁愛郷",
+   "tagline": "霧と羊に出会う高山の草原",
+   "description": "標高約1,700～2,000mの斜面に広がる、台湾三大高山農場の一つです。広々とした青青草原では羊がのんびり草を食み、その向こうに中央山脈の峰々が重なります。\n\n周辺の集落には雲南・ビルマからの移民が伝えた食文化が残り、雲南風料理を味わえます。午後は霧が出やすく平地より気温も低いので、午前中に着くようにし、暖かい上着を用意しましょう。",
+   "highlights": [
+    "青青草原の羊の群れ",
+    "中央山脈の眺望",
+    "雲南・ビルマ風料理"
+   ],
+   "access": "埔里から清境方面行きのバス、車なら台14甲線",
+   "bestSeason": "通年（夏は避暑、春は花）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-hehuanshan",
+  "prefCode": "11",
+  "municipalityName": "仁愛鄉",
+  "category": "自然風景",
+  "wikiTitle": "合歡山",
+  "wikidata": "Q714379",
+  "commonsCategory": "Hehuanshan",
+  "commonsQuery": "Hehuanshan mountain Taiwan",
+  "lat": 24.1425,
+  "lon": 121.27111111,
+  "name": "合歡山",
+  "nameEn": "Hehuanshan",
+  "nameJa": "合歓山",
+  "zh": {
+   "tagline": "公路可達的高山雪景與星空",
+   "description": "合歡山群峰橫跨南投與花蓮交界，主峰標高 3,417 公尺，多座山峰名列臺灣百岳。台 14 甲線翻越山區，讓旅人不必長途跋涉也能親近高山風景。\n\n春夏之交，杜鵑花點綴玉山箭竹草坡；冬季寒流來襲時可能降雪，晴朗夜晚則有滿天星斗。此處空氣稀薄、天候多變，請慢慢適應高度，並留意路況與雪季管制。",
+   "highlights": [
+    "高山杜鵑與箭竹草原",
+    "冬季雪景",
+    "無光害的高山星空"
+   ],
+   "access": "自駕經台 14 甲線；出發前請確認路況與管制",
+   "bestSeason": "5–6 月賞杜鵑、12–2 月有機會見雪",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Ren'ai Township",
+   "tagline": "High-mountain snow and stars, reachable by road",
+   "description": "The Hehuan peaks straddle the Nantou–Hualien border. The main peak stands at 3,417 m, and several summits rank among Taiwan's 100 Peaks. Highway 14A crosses the range, bringing alpine scenery within reach without a long trek.\n\nRhododendrons dot the Yushan cane slopes as spring turns to summer, snow may fall during winter cold spells, and clear nights fill with stars. The air is thin and weather changes fast, so acclimatise slowly and check road and snow controls.",
+   "highlights": [
+    "Alpine rhododendrons and cane grassland",
+    "Winter snow scenes",
+    "Dark, starry mountain skies"
+   ],
+   "access": "By car on Provincial Highway 14A; check road conditions and controls first",
+   "bestSeason": "May–June for rhododendrons, December–February for a chance of snow",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "仁愛郷",
+   "tagline": "車で行ける高山の雪景色と星空",
+   "description": "合歓山の峰々は南投と花蓮の境にまたがり、主峰は標高3,417m。複数の峰が台湾百岳に数えられます。台14甲線が山域を越えるため、長い登山をしなくても高山の風景に出会えます。\n\n春から夏にかけてはニイタカヤダケの草原にシャクナゲが咲き、冬は寒波で雪が降ることもあり、晴れた夜は満天の星です。空気が薄く天候も変わりやすいので、ゆっくり高度に慣れ、道路や雪の規制を確認しましょう。",
+   "highlights": [
+    "高山のシャクナゲと笹の草原",
+    "冬の雪景色",
+    "光害の少ない星空"
+   ],
+   "access": "車で台14甲線経由。事前に道路状況と規制を確認",
+   "bestSeason": "シャクナゲは5～6月、雪の可能性は12～2月",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-xitou-nature-education-area",
+  "prefCode": "11",
+  "municipalityName": "鹿谷鄉",
+  "category": "自然風景",
+  "wikiTitle": "溪頭自然教育園區",
+  "wikidata": "Q16926656",
+  "commonsCategory": "Xitou Nature Education Area",
+  "commonsQuery": "Xitou bamboo forest University Pond",
+  "lat": 23.67477778,
+  "lon": 120.79683333,
+  "name": "溪頭自然教育園區",
+  "nameEn": "Xitou Nature Education Area",
+  "nameJa": "渓頭自然教育園区",
+  "zh": {
+   "tagline": "柳杉與竹林間的森林浴勝地",
+   "description": "溪頭由臺灣大學實驗林管理，園區種有柳杉、銀杏與孟宗竹，步道穿行在高聳林木之間，空氣清涼濕潤。\n\n大學池上的竹拱橋是經典取景地，薄霧飄過水面時格外詩意；空中走廊則讓人從樹冠高度觀察森林。曾經著名的千年神木已於 2016 年倒塌，如今仍有多條步道值得慢慢探索。",
+   "highlights": [
+    "大學池與竹拱橋",
+    "樹冠層的空中走廊",
+    "柳杉林與銀杏林步道"
+   ],
+   "access": "高鐵臺中站或臺中市區搭乘台灣好行溪頭線",
+   "bestSeason": "四季皆宜（夏季避暑、秋末賞銀杏）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Lugu Township",
+   "tagline": "Forest bathing among cedars and bamboo",
+   "description": "Managed by National Taiwan University's Experimental Forest, Xitou is planted with Japanese cedar, ginkgo and moso bamboo. Trails wind between towering trunks in cool, moist air.\n\nThe arched bamboo bridge over University Pond is the classic view, most poetic when mist drifts across the water, while the Sky Walk lets you see the forest from canopy height. The famous giant Sacred Tree fell in 2016, but there are still many trails to explore at leisure.",
+   "highlights": [
+    "University Pond and its bamboo bridge",
+    "Canopy-level Sky Walk",
+    "Cedar and ginkgo trails"
+   ],
+   "access": "Taiwan Tourist Shuttle Xitou route from THSR Taichung Station or central Taichung",
+   "bestSeason": "Year-round (cool in summer, ginkgo in late autumn)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "鹿谷郷",
+   "tagline": "杉と竹に包まれる森林浴の名所",
+   "description": "台湾大学実験林が管理する園内には、柳杉やイチョウ、孟宗竹が育ち、高い木々の間を縫う遊歩道にはひんやりと湿った空気が漂います。\n\n大学池に架かる竹のアーチ橋は定番の撮影地で、水面を霧が流れる時はひときわ詩的です。空中回廊からは樹冠の高さで森を観察できます。有名だった神木は2016年に倒れましたが、今も多くの遊歩道をゆっくり楽しめます。",
+   "highlights": [
+    "大学池と竹のアーチ橋",
+    "樹冠を歩く空中回廊",
+    "柳杉とイチョウの遊歩道"
+   ],
+   "access": "高鉄台中駅または台中市街から台湾好行バス渓頭線",
+   "bestSeason": "通年（夏は避暑、晩秋はイチョウ）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-jiji-station",
+  "prefCode": "11",
+  "municipalityName": "集集鎮",
+  "category": "歷史文化",
+  "wikiTitle": "集集車站",
+  "wikidata": "Q11659344",
+  "commonsCategory": "TRC Jiji Station",
+  "commonsQuery": "Jiji Station Taiwan railway",
+  "lat": 23.8272,
+  "lon": 120.783,
+  "name": "集集車站",
+  "nameEn": "Jiji Station",
+  "nameJa": "集集駅",
+  "zh": {
+   "tagline": "集集線上人氣最高的木造小站",
+   "description": "集集車站是臺鐵集集線最多人造訪的車站，木造站房散發懷舊氣息。1999 年九二一大地震中站房嚴重受損，後來依原貌重建，成為小鎮復原的象徵。\n\n集集線曾因隧道與邊坡受損長期分段停駛，已於 2026 年 6 月恢復全線通車。下車後可參觀車站旁的鐵道文物，再租單車騎往綠色隧道，享受慢悠悠的山城時光。",
+   "highlights": [
+    "懷舊木造站房",
+    "鐵道文物展示",
+    "單車漫遊綠色隧道"
+   ],
+   "access": "臺鐵二水站轉乘集集線至集集站",
+   "bestSeason": "四季皆宜（秋冬涼爽適合騎車）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Jiji Township",
+   "tagline": "The best-loved wooden station on the Jiji Line",
+   "description": "Jiji is the most visited stop on TRA's Jiji Line, with a nostalgic wooden station house. Badly damaged in the 1999 earthquake, it was rebuilt to its original appearance and became a symbol of the town's recovery.\n\nAfter long partial closures caused by tunnel and slope damage, the whole line reopened in June 2026. See the railway displays by the station, then rent a bike and ride to the Green Tunnel for some unhurried small-town time.",
+   "highlights": [
+    "Nostalgic wooden station house",
+    "Railway heritage displays",
+    "Cycling to the Green Tunnel"
+   ],
+   "access": "Change at TRA Ershui Station for the Jiji Line to Jiji",
+   "bestSeason": "Year-round (cool autumn and winter suit cycling)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "集集鎮",
+   "tagline": "集集線で最も愛される木造駅舎",
+   "description": "集集駅は台鉄集集線で最も多くの人が訪れる駅で、木造駅舎が懐かしい雰囲気を漂わせます。1999年の大地震で大きな被害を受けましたが、元の姿に再建され、町の復興の象徴となりました。\n\n集集線はトンネルや斜面の被害で長く一部運休していましたが、2026年6月に全線で運転を再開しました。駅のそばで鉄道の展示を見たら、自転車で緑のトンネルへ向かい、のんびりした時間を楽しみましょう。",
+   "highlights": [
+    "懐かしい木造駅舎",
+    "鉄道資料の展示",
+    "自転車で緑のトンネルへ"
+   ],
+   "access": "台鉄二水駅で集集線に乗り換え、集集駅下車",
+   "bestSeason": "通年（涼しい秋冬はサイクリング向き）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-checheng",
+  "prefCode": "11",
+  "municipalityName": "水里鄉",
+  "category": "歷史文化",
+  "wikiTitle": "車埕車站",
+  "wikidata": "Q11637260",
+  "commonsCategory": "TRC Checheng Station",
+  "commonsQuery": "Checheng Station Nantou",
+  "lat": 23.8324,
+  "lon": 120.866,
+  "name": "車埕車站與木業聚落",
+  "nameEn": "Checheng Station and Timber Village",
+  "nameJa": "車埕駅と木業集落",
+  "zh": {
+   "tagline": "集集線終點的木業山村",
+   "description": "車埕是集集線的終點，名稱源自當年運糖臺車停滿站前空地的景象。後來山區木材在此集散加工，讓小村因林業興盛一時。\n\n伐木時代結束後，昔日的木業設施轉型為展示與體驗空間，貯木池也成為倒映山色的寧靜水景。集集線已於 2026 年 6 月恢復通車至此，搭小火車抵達、散步品嚐木桶便當，最有旅行感。",
+   "highlights": [
+    "集集線終點的木造車站",
+    "貯木池山水倒影",
+    "木業展示與手作體驗"
+   ],
+   "access": "臺鐵集集線至車埕站",
+   "bestSeason": "四季皆宜（1–2 月梅花與早櫻、秋冬氣候宜人）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Shuili Township",
+   "tagline": "A timber village at the end of the line",
+   "description": "Checheng is the terminus of the Jiji Line. Its name recalls the sugar carts that once filled the yard before the station. Later, logs from the mountains were gathered and processed here, and forestry brought the village prosperity.\n\nWhen logging ended, the old timber facilities became display and craft spaces, and the log pond turned into a quiet mirror for the hills. Trains returned in June 2026, so arrive by rail, wander, and try a lunch served in a wooden bucket.",
+   "highlights": [
+    "Wooden terminus of the Jiji Line",
+    "Hills mirrored in the old log pond",
+    "Timber exhibits and craft workshops"
+   ],
+   "access": "TRA Jiji Line to Checheng Station",
+   "bestSeason": "Year-round (plum and early cherry blossoms in January–February)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "水里郷",
+   "tagline": "集集線の終点にある林業の山村",
+   "description": "車埕は集集線の終着駅です。地名は、砂糖を運ぶ台車が駅前の広場を埋めていた光景に由来します。後に山から切り出した木材の集散と加工の地となり、林業で栄えました。\n\n伐採の時代が終わると、かつての木業施設は展示や体験の場に、貯木池は山を映す静かな水辺に生まれ変わりました。2026年6月に列車の運転が再開。鉄道で訪れ、散策しながら木桶弁当を味わうのがおすすめです。",
+   "highlights": [
+    "集集線終点の木造駅舎",
+    "山を映す貯木池",
+    "木業の展示と木工体験"
+   ],
+   "access": "台鉄集集線で車埕駅下車",
+   "bestSeason": "通年（1～2月は梅と早咲きの桜）",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-chung-tai-chan-monastery",
+  "prefCode": "11",
+  "municipalityName": "埔里鎮",
+  "category": "歷史文化",
+  "wikiTitle": "中台山",
+  "wikidata": "Q5116338",
+  "commonsCategory": "Chung Tai Chan Monastery",
+  "commonsQuery": "Chung Tai Chan Monastery Puli",
+  "lat": 24.009104,
+  "lon": 120.944614,
+  "name": "中台禪寺",
+  "nameEn": "Chung Tai Chan Monastery",
+  "nameJa": "中台禅寺",
+  "zh": {
+   "tagline": "矗立埔里盆地的宏偉現代禪寺",
+   "description": "中台禪寺由惟覺老和尚創辦，是臺灣佛教重要道場之一。主體建築高 136 公尺、共三十七層，融合傳統佛教意象與現代工程技術，遠遠就能望見。\n\n建築曾獲 2002 年台灣建築獎，殿內巨大的石雕造像與挑高空間令人心生敬意。這裡是修行場所，參訪時請保持安靜、穿著端莊；若想深入了解，可事先洽詢導覽。",
+   "highlights": [
+    "136 公尺高的主體建築",
+    "氣勢磅礴的石雕佛像",
+    "寬闊寧靜的庭園"
+   ],
+   "access": "由埔里市區轉乘客運或計程車",
+   "bestSeason": "四季皆宜",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Puli Township",
+   "tagline": "A monumental modern monastery above Puli",
+   "description": "Founded by Master Wei Chueh, Chung Tai is one of Taiwan's major Buddhist centres. The main building rises 136 m over 37 storeys, combining traditional Buddhist imagery with modern engineering, and can be seen from far away.\n\nIt won a Taiwan Architecture Award in 2002, and the huge stone statues and lofty halls inspire quiet awe. This is a place of practice, so keep your voice low and dress modestly. Ask ahead about guided tours to learn more.",
+   "highlights": [
+    "The 136 m main building",
+    "Monumental stone statues",
+    "Broad, peaceful gardens"
+   ],
+   "access": "Bus or taxi from central Puli",
+   "bestSeason": "Year-round",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "埔里鎮",
+   "tagline": "埔里盆地にそびえる壮大な現代禅寺",
+   "description": "惟覚老和尚が創建した、台湾仏教の重要な道場の一つです。本体の建物は高さ136m、37階建てで、伝統的な仏教の意匠と現代の技術が融合し、遠くからもよく見えます。\n\n2002年に台湾建築賞を受賞しており、堂内の巨大な石像と高い空間には自然と敬意が湧きます。修行の場なので静かに、節度ある服装で参拝しましょう。詳しく知りたい方は事前にガイドをお問い合わせください。",
+   "highlights": [
+    "高さ136mの本体建築",
+    "迫力ある石像",
+    "広く静かな庭園"
+   ],
+   "access": "埔里市街からバスまたはタクシー",
+   "bestSeason": "通年",
+   "hours": "公式案内をご確認ください"
+  }
+ },
+ {
+  "id": "nantou-dongpu-hot-spring",
+  "prefCode": "11",
+  "municipalityName": "信義鄉",
+  "category": "溫泉療癒",
+  "wikiTitle": "東埔溫泉",
+  "wikidata": "Q15920485",
+  "commonsCategory": "Dongpu Hot Spring",
+  "commonsQuery": "Dongpu Hot Spring Nantou",
+  "lat": 23.5633329,
+  "lon": 120.9305556,
+  "name": "東埔溫泉",
+  "nameEn": "Dongpu Hot Spring",
+  "nameJa": "東埔温泉",
+  "zh": {
+   "tagline": "玉山腳下的布農部落溫泉",
+   "description": "東埔溫泉位於海拔約 1,120 公尺的山谷，緊鄰玉山國家公園西北側，屬於布農族的傳統領域。溪谷兩側聚集溫泉旅宿，是登山者放鬆身心的好地方。\n\n此地也是八通關古道的起登處，可先走入山林，再回來泡湯舒緩雙腿。山區遇豪雨時步道與道路可能封閉，出發前務必確認最新路況與國家公園公告。",
+   "highlights": [
+    "山谷中的溫泉旅宿",
+    "八通關古道起點",
+    "布農族部落文化"
+   ],
+   "access": "由水里搭乘往東埔的客運，或自駕經台 21 線",
+   "bestSeason": "10–3 月泡湯最舒適（避開颱風豪雨）",
+   "hours": "依官方公告"
+  },
+  "en": {
+   "municipalityName": "Xinyi Township",
+   "tagline": "Bunun hot springs at the foot of Yushan",
+   "description": "At about 1,120 m in a mountain valley, Dongpu borders the northwestern side of Yushan National Park and lies within the traditional territory of the Bunun people. Hot-spring inns gather along the gorge, a welcome rest for hikers.\n\nIt is also a trailhead for the historic Batongguan Trail, so you can walk in the forest and then soak tired legs. Heavy rain may close trails and roads, so check current conditions and park notices before setting out.",
+   "highlights": [
+    "Hot-spring inns in a mountain valley",
+    "Start of the Batongguan historic trail",
+    "Bunun community culture"
+   ],
+   "access": "Bus from Shuili to Dongpu, or drive Provincial Highway 21",
+   "bestSeason": "October–March for bathing (avoid typhoons and heavy rain)",
+   "hours": "Check official notice"
+  },
+  "ja": {
+   "municipalityName": "信義郷",
+   "tagline": "玉山のふもと、ブヌン族の里の温泉",
+   "description": "標高約1,120mの谷にあり、玉山国家公園の北西側に接するブヌン族の伝統領域です。渓谷沿いに温泉宿が集まり、登山者の疲れを癒やしてくれます。\n\n八通関古道の登山口でもあり、森を歩いた後に湯に浸かって脚を休められます。大雨の際は登山道や道路が通行止めになることがあるため、出発前に最新の道路状況と国家公園の案内を必ず確認しましょう。",
+   "highlights": [
+    "山あいの温泉宿",
+    "八通関古道の起点",
+    "ブヌン族の集落文化"
+   ],
+   "access": "水里から東埔行きのバス、または車で台21線経由",
+   "bestSeason": "温泉は10～3月が快適（台風・大雨を避ける）",
+   "hours": "公式案内をご確認ください"
+  }
+ }
+]

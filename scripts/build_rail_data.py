@@ -106,7 +106,8 @@ LINES = [
     L("烏樹林五分車", TSC, "forest", "22", "#8c6d3f", [], "烏樹林 新頂埤", 2.4,
       way_names=["烏樹林糖廠烏樹林線", "烏樹林糖廠白河線", "臺糖鐵路新港東線"]),
     L("新營五分車（學甲線）", TSC, "forest", "22", "#8c6d3f", [], "中興車站 火燒店車站", 2.5,
-      way_names=["台糖鐵路學甲線", "臺糖鐵路學甲線", "急水溪橋", "台糖鐵路新岸線"]),
+      way_names=["台糖鐵路學甲線", "臺糖鐵路學甲線", "急水溪橋", "台糖鐵路新岸線"],
+      way_ids=[349145458, 1465997532, 1465997533, 1342599886, 1465789424]),
     L("蒜頭糖廠五分車", TSC, "forest", "22", "#8c6d3f", [], "故宮南院 蒜頭車站 五分車高鐵站", 5.0, way_names=["蒜頭蔗埕文化園區五分車"]),
     L("橋頭糖廠五分車", TSC, "forest", "22", "#8c6d3f", [], "捷運橋頭糖廠站 高雄花卉農園中心站", 1.5, way_names=["高雄花卉農園中心五分車"]),
 
@@ -318,6 +319,10 @@ def main():
                     pref.append([(p["lon"], p["lat"]) for p in m["geometry"] if p])
         for nm in sp.get("way_names", []):
             for wid, pts in name_ways[nm]:
+                pref_ids.add(wid)
+                pref.append(pts)
+        for wid, _, pts in ways:
+            if wid in sp.get("way_ids", ()):
                 pref_ids.add(wid)
                 pref.append(pts)
         xs = [p[0] for w in pref for p in w]

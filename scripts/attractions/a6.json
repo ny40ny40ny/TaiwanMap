@@ -1,0 +1,267 @@
+[
+  {
+    "id": "kaohsiung-pier-2-art-center",
+    "prefCode": "16",
+    "municipalityName": "鹽埕區",
+    "category": "城市地標",
+    "wikiTitle": "駁二藝術特區",
+    "wikidata": "Q10566573",
+    "commonsCategory": "Pier-2 Art Center",
+    "commonsQuery": "Pier-2 Art Center Kaohsiung",
+    "lat": 22.61988889,
+    "lon": 120.28172222,
+    "name": "駁二藝術特區",
+    "nameEn": "Pier-2 Art Center",
+    "nameJa": "駁二芸術特区",
+    "zh": {
+      "tagline": "港邊舊倉庫化身南臺灣創意基地",
+      "description": "高雄港邊的老倉庫群，如今換上壁畫、裝置藝術與展覽，成為橫跨鹽埕與鼓山兩區的藝術園區。工業港口的粗獷線條與鮮明的當代創作並置，隨手一拍都有故事。\n\n園區以前衛、實驗、創新為理念，展演內容時常更新。適合先逛倉庫裡的展覽與小店，傍晚再沿著港邊散步，看天色慢慢染上海面，感受高雄從貨運港城走向文化城市的轉變。",
+      "highlights": [
+        "舊倉庫群與戶外裝置藝術",
+        "更新頻繁的展覽活動",
+        "港邊黃昏散步"
+      ],
+      "access": "可搭高雄捷運橘線至鹽埕埔站後步行前往",
+      "bestSeason": "10月至4月，天氣較涼爽",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Yancheng District",
+      "tagline": "Harbour warehouses reborn as a creative hub",
+      "description": "Old warehouses beside Kaohsiung Harbour now hold murals, installations and exhibitions, forming an art district that spans Yancheng and Gushan. Rough industrial lines sit side by side with vivid contemporary work.\n\nThe centre was founded on avant-garde, experimental and innovative ideas, and its programme changes often. Browse the exhibitions and shops first, then stroll the waterfront at dusk to sense how a cargo port has turned towards culture.",
+      "highlights": [
+        "Former warehouses and outdoor installations",
+        "Frequently changing exhibitions",
+        "Waterfront walks at dusk"
+      ],
+      "access": "Walk from Yanchengpu Station on the Kaohsiung MRT Orange Line",
+      "bestSeason": "October to April, when it is cooler",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "塩埕区",
+      "tagline": "港の倉庫街が創造の拠点に",
+      "description": "高雄港のそばに並ぶ古い倉庫群が、壁画やインスタレーション、展覧会の舞台となり、塩埕区と鼓山区にまたがる芸術エリアに生まれ変わりました。港町の無骨さと現代アートの鮮やかさが同居します。\n\n前衛・実験・革新を理念に掲げ、展示内容も頻繁に入れ替わります。まず倉庫の展示や店を巡り、夕暮れには港沿いを散歩して、貨物の港から文化の街へ変わる高雄を感じてみましょう。",
+      "highlights": [
+        "旧倉庫群と屋外アート",
+        "入れ替わりの多い展覧会",
+        "夕暮れの港散歩"
+      ],
+      "access": "高雄メトロ・オレンジライン塩埕埔駅から徒歩",
+      "bestSeason": "涼しくなる10月〜4月",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "kaohsiung-lotus-pond",
+    "prefCode": "16",
+    "municipalityName": "左營區",
+    "category": "歷史文化",
+    "wikiTitle": "蓮池潭",
+    "wikidata": "Q698996",
+    "commonsCategory": "Lotus Pond, Kaohsiung",
+    "commonsQuery": "Lotus Pond Dragon and Tiger Pagodas Kaohsiung",
+    "lat": 22.68458333,
+    "lon": 120.29694444,
+    "name": "蓮池潭",
+    "nameEn": "Lotus Pond",
+    "nameJa": "蓮池潭",
+    "zh": {
+      "tagline": "龍虎塔倒影與廟宇環繞的湖畔",
+      "description": "蓮池潭位在半屏山南側、龜山北側，潭面約42公頃，是左營最大的湖泊。清代鳳山縣建文廟時以此為泮池並植蓮，夏日花開飄香，「泮水荷香」因此名列鳳山八景。\n\n湖西岸廟宇密集，色彩鮮豔的龍虎塔映在水中，是最具代表性的畫面。沿著湖岸慢慢走，可以一路看廟宇、看山影，傍晚的蓮潭夕照更是許多人專程等待的時刻。",
+      "highlights": [
+        "龍虎塔與湖面倒影",
+        "湖畔密集的廟宇群",
+        "蓮潭夕照"
+      ],
+      "access": "臺鐵左營（舊城）站步行可達；高鐵左營站可轉乘公車或計程車",
+      "bestSeason": "夏季賞蓮，秋冬適合散步",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zuoying District",
+      "tagline": "Pagodas and temples mirrored in a historic lake",
+      "description": "Lying south of Banpingshan and north of Guishan, this lake of about 42 hectares is the largest in Zuoying. In the Qing era it served as the ceremonial pool of the Fengshan Confucius temple and was planted with lotuses, whose summer scent became one of Fengshan's eight views.\n\nTemples crowd the western shore, and the colourful Dragon and Tiger Pagodas reflected in the water are the signature sight. Follow the shoreline past shrines and mountain silhouettes, and stay for the celebrated sunset.",
+      "highlights": [
+        "Dragon and Tiger Pagodas",
+        "Lakeside temples",
+        "Sunset over the water"
+      ],
+      "access": "Walk from TRA Zuoying (Jiucheng) Station, or take a bus or taxi from HSR Zuoying Station",
+      "bestSeason": "Summer for lotuses; autumn and winter for walking",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "左営区",
+      "tagline": "龍虎塔と廟が水面に映る湖",
+      "description": "半屏山の南、亀山の北に広がる約42ヘクタールの湖で、左営区最大です。清代に鳳山県の孔子廟の泮池とされて蓮が植えられ、夏に漂う花の香りは鳳山八景の一つに数えられました。\n\n西岸には廟が集まり、水面に映る色鮮やかな龍虎塔が象徴的な風景です。岸辺を歩きながら廟や山の姿を楽しみ、夕方には名高い夕景を待つのがおすすめです。",
+      "highlights": [
+        "龍虎塔と湖面の倒影",
+        "湖畔に並ぶ廟",
+        "蓮池潭の夕景"
+      ],
+      "access": "台鉄左営（旧城）駅から徒歩、高鉄左営駅からはバスまたはタクシー",
+      "bestSeason": "蓮は夏、散策は秋から冬",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "kaohsiung-fo-guang-shan-buddha-museum",
+    "prefCode": "16",
+    "municipalityName": "大樹區",
+    "category": "歷史文化",
+    "wikiTitle": "佛光山佛陀紀念館",
+    "wikidata": "Q4984158",
+    "commonsCategory": "Fo Guang Shan Buddha Museum",
+    "commonsQuery": "Fo Guang Shan Buddha Museum Big Buddha",
+    "lat": 22.75708,
+    "lon": 120.44135,
+    "name": "佛光山佛陀紀念館",
+    "nameEn": "Fo Guang Shan Buddha Museum",
+    "nameJa": "仏光山仏陀紀念館",
+    "zh": {
+      "tagline": "供奉佛牙舍利的宏偉佛教博物館",
+      "description": "佛陀紀念館占地約50公頃，由星雲法師創設，2011年落成，兼具佛寺與博物館的功能，館中供奉佛牙舍利。寬闊的中軸大道兩側寶塔排列，盡頭則是莊嚴的大佛。\n\n無論是否有宗教信仰，都能在這裡欣賞建築的氣勢，或在展廳認識佛教文化與藝術。園區腹地廣大且戶外路段較長，建議預留半天，帶上帽子與飲水，放慢腳步感受山邊的寧靜。",
+      "highlights": [
+        "中軸大道與兩側寶塔",
+        "莊嚴大佛",
+        "佛教文化展覽"
+      ],
+      "access": "可由高鐵左營站轉乘客運前往，班次請查詢官方資訊",
+      "bestSeason": "11月至3月，日曬較溫和",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Dashu District",
+      "tagline": "A monumental museum housing a Buddha tooth relic",
+      "description": "Founded by Venerable Master Hsing Yun and completed in 2011, this 50-hectare complex is both temple and museum, enshrining a tooth relic of the Buddha. Pagodas line a broad central avenue that leads to a towering Buddha.\n\nVisitors of any faith can admire the scale of the architecture and learn about Buddhist art and culture in the galleries. The grounds are large and exposed, so allow half a day and bring a hat and water.",
+      "highlights": [
+        "Central avenue lined with pagodas",
+        "The great seated Buddha",
+        "Exhibitions on Buddhist culture"
+      ],
+      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "bestSeason": "November to March, when the sun is gentler",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "大樹区",
+      "tagline": "仏牙舎利をまつる壮大な仏教博物館",
+      "description": "星雲大師が創設し、2011年に完成した約50ヘクタールの施設です。寺院と博物館を兼ね、仏牙舎利をまつっています。塔が並ぶ広い参道の先には、荘厳な大仏がそびえます。\n\n信仰を問わず、建築の迫力を味わい、展示室で仏教の文化と芸術に触れられます。敷地が広く屋外を歩く距離も長いので、帽子と飲み物を用意し、半日ほどかけてゆっくり巡りましょう。",
+      "highlights": [
+        "塔が並ぶ中央の参道",
+        "荘厳な大仏",
+        "仏教文化の展示"
+      ],
+      "access": "高鉄左営駅からバス。時刻は公式案内で確認",
+      "bestSeason": "日差しが和らぐ11月〜3月",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "kaohsiung-cihou-lighthouse",
+    "prefCode": "16",
+    "municipalityName": "旗津區",
+    "category": "城市地標",
+    "wikiTitle": "高雄燈塔",
+    "wikidata": "Q3847130",
+    "commonsCategory": "Kaohsiung Lighthouse",
+    "commonsQuery": "Kaohsiung Cihou Lighthouse Cijin",
+    "lat": 22.615395,
+    "lon": 120.264958,
+    "name": "旗後燈塔（高雄燈塔）",
+    "nameEn": "Cihou (Kaohsiung) Lighthouse",
+    "nameJa": "旗後灯台（高雄灯台）",
+    "zh": {
+      "tagline": "旗津山頂俯瞰高雄港的白色燈塔",
+      "description": "旗後燈塔又稱高雄燈塔，矗立在旗津島北端的旗後山頂，是高雄市定古蹟。登上山頭，一側是船隻進出的高雄港，另一側則是開闊的臺灣海峽，港都地勢一目了然。\n\n旗津原是與本島相連的沙洲，1967年因開闢第二港口才成為島嶼。參觀燈塔之後，可以下山逛老街、嚐海鮮，再到海邊吹風，把山、港、海一次收進半日行程。",
+      "highlights": [
+        "市定古蹟燈塔",
+        "高雄港與市區全景",
+        "旗津老街與海灘"
+      ],
+      "access": "由鼓山輪渡站搭渡輪至旗津，再步行上山",
+      "bestSeason": "10月至4月，傍晚景色尤佳",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Cijin District",
+      "tagline": "A white lighthouse watching over Kaohsiung Harbour",
+      "description": "Also called Kaohsiung Lighthouse, this city-listed monument crowns Cihou Hill at the northern end of Cijin. Ships slip in and out of the harbour on one side, while the Taiwan Strait opens out on the other.\n\nCijin was once a sandbar joined to the mainland and became an island only in 1967, when a second harbour entrance was cut. After the lighthouse, head down for the old street, seafood and a breezy beach.",
+      "highlights": [
+        "City-listed historic lighthouse",
+        "Panorama of harbour and city",
+        "Cijin Old Street and beach"
+      ],
+      "access": "Take the ferry from Gushan Ferry Pier to Cijin, then walk uphill",
+      "bestSeason": "October to April, especially late afternoon",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "旗津区",
+      "tagline": "高雄港を見守る丘の上の白い灯台",
+      "description": "高雄灯台とも呼ばれ、旗津の北端にある旗後山の頂に立つ市定古跡です。片側には船が行き交う高雄港、反対側には台湾海峡が広がり、港町の地形を一望できます。\n\n旗津はもともと本島とつながる砂州で、1967年に第二港口が開かれて島になりました。見学後は丘を下り、老街や海鮮、海辺の風を楽しめば、充実した半日コースになります。",
+      "highlights": [
+        "市定古跡の灯台",
+        "港と市街の大パノラマ",
+        "旗津老街とビーチ"
+      ],
+      "access": "鼓山フェリー乗り場から旗津へ渡り、徒歩で丘を登る",
+      "bestSeason": "10月〜4月、特に夕方",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "kaohsiung-former-british-consulate",
+    "prefCode": "16",
+    "municipalityName": "鼓山區",
+    "category": "歷史文化",
+    "wikiTitle": "打狗英國領事館及官邸",
+    "wikidata": "Q5470078",
+    "commonsCategory": "Former British Consulate at Takao",
+    "commonsQuery": "Former British Consulate at Takao",
+    "lat": 22.6188486,
+    "lon": 120.2669477,
+    "name": "打狗英國領事館文化園區",
+    "nameEn": "Former British Consulate at Takow",
+    "nameJa": "打狗英国領事館文化園区",
+    "zh": {
+      "tagline": "山海之間的清代西式紅磚建築",
+      "description": "園區由山下的領事館、山上的領事官邸與串連兩者的登山古道組成，見證清治時期英國在打狗的外交往來，也是臺灣現存年代久遠的西式建築群。\n\n長年以來，山上的官邸曾被誤認為領事館，直到近年考證才恢復正名。沿著古道拾級而上，紅磚拱廊外就是高雄港與海峽，夕陽時分格外迷人，適合細讀歷史，也適合靜靜看船。",
+      "highlights": [
+        "紅磚拱廊的領事官邸",
+        "連結山上山下的古道",
+        "西子灣與港口夕照"
+      ],
+      "access": "可由捷運哈瑪星站轉乘公車或步行前往",
+      "bestSeason": "10月至4月的傍晚",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Gushan District",
+      "tagline": "Red-brick treaty-port history above the harbour",
+      "description": "The site combines a consulate at the foot of the hill, the consul's residence above and the old trail linking them. It recalls Britain's diplomatic presence in Qing-era Takow and is among Taiwan's oldest surviving Western-style architecture.\n\nFor decades the hilltop residence was mistaken for the consulate itself, until research restored the proper names. Climb the old path to brick arcades overlooking the harbour and strait, at their loveliest around sunset.",
+      "highlights": [
+        "Consul's residence with brick arcades",
+        "Historic hillside trail",
+        "Sunset over Sizihwan and the harbour"
+      ],
+      "access": "Walk or take a bus from Hamasen MRT Station",
+      "bestSeason": "Late afternoons from October to April",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "鼓山区",
+      "tagline": "港を見下ろす赤れんがの洋館",
+      "description": "麓の領事館、丘の上の領事官邸、両者を結ぶ古道からなる文化園区です。清代の打狗におけるイギリスの外交活動を伝え、台湾に現存する洋風建築の中でも特に古いものの一つです。\n\n丘の上の官邸は長年、領事館と誤解されていましたが、研究により本来の名称に戻されました。古道を上ると、赤れんがのアーチ越しに港と海峡が広がり、夕暮れはとりわけ魅力的です。",
+      "highlights": [
+        "赤れんがアーチの領事官邸",
+        "丘を結ぶ古道",
+        "西子湾と港の夕日"
+      ],
+      "access": "MRT哈瑪星駅から徒歩またはバス",
+      "bestSeason": "10月〜4月の夕方",
+      "hours": "公式案内をご確認ください"
+    }
+  }
+]

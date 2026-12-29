@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "taoyuan-daxi-old-street",
+    "prefCode": "04",
+    "municipalityName": "大溪區",
+    "category": "歷史文化",
+    "wikiTitle": "大溪老街",
+    "wikidata": "Q10936578",
+    "commonsCategory": "Daxi Old Street",
+    "commonsQuery": "Daxi Old Street Taoyuan",
+    "lat": 24.884899,
+    "lon": 121.288,
+    "name": "大溪老街",
+    "nameEn": "Daxi Old Street",
+    "nameJa": "大渓老街",
+    "zh": {
+      "tagline": "牌樓立面與木藝香氣交織的百年街區",
+      "description": "大溪老街以和平路、中山路與中央路為主軸，保留大量日治時期興建的街屋。走在騎樓下抬頭細看，立面上的浮雕與商號字樣，仍訴說著小鎮昔日的繁華。\n\n如今許多街屋已登錄為歷史建築，老店與新鋪比鄰而居。逛完街可再走訪附近的大溪木藝生態博物館，從武德殿、公會堂等館舍認識大溪的木作傳統。",
+      "highlights": [
+        "和平路日治時期街屋立面",
+        "大溪木藝生態博物館各館舍",
+        "老街小吃與在地商店"
+      ],
+      "access": "可搭乘台灣好行慈湖線或公車前往大溪，再步行遊覽",
+      "bestSeason": "全年皆宜，平日人潮較少",
+      "hours": "街區全天開放；各店家營業時間不一"
+    },
+    "en": {
+      "municipalityName": "Daxi District",
+      "tagline": "A century-old quarter of ornate facades and woodcraft",
+      "description": "Daxi Old Street centres on Heping, Zhongshan and Zhongyang Roads, where rows of shophouses from the Japanese colonial era still stand. Look up from the arcades to find relief carvings and old shop names recalling the town's prosperous past.\n\nMany of the houses are now registered historic buildings, with long-running stores beside newer shops. Continue to the nearby Daxi Wood Art Ecomuseum, whose halls introduce the town's woodworking tradition.",
+      "highlights": [
+        "Colonial-era shophouse facades on Heping Road",
+        "Halls of the Daxi Wood Art Ecomuseum",
+        "Local snacks and shops"
+      ],
+      "access": "Take the Taiwan Tourist Shuttle Cihu Route or a local bus to Daxi, then explore on foot",
+      "bestSeason": "All year; weekdays are quieter",
+      "hours": "Streets always open; shop hours vary"
+    },
+    "ja": {
+      "municipalityName": "大渓区",
+      "tagline": "装飾豊かな町家と木工の伝統が残る街並み",
+      "description": "大渓老街は和平路・中山路・中央路を中心とする歴史的街区で、日本統治時代に建てられた町家が数多く残ります。アーケードから見上げると、浮き彫りや屋号がかつての繁栄を伝えています。\n\n多くの建物が歴史建築に登録され、老舗と新しい店が軒を並べます。近くの大渓木芸生態博物館にも足を延ばし、武徳殿などの館舎で町の木工文化に触れてみましょう。",
+      "highlights": [
+        "和平路の日本統治時代の町家",
+        "大渓木芸生態博物館の館舎群",
+        "地元の軽食と商店"
+      ],
+      "access": "台湾好行バス慈湖線または路線バスで大渓へ、その後徒歩",
+      "bestSeason": "通年。平日は比較的空いています",
+      "hours": "街路は終日開放、店舗により異なります"
+    }
+  },
+  {
+    "id": "taoyuan-shrine",
+    "prefCode": "04",
+    "municipalityName": "桃園區",
+    "category": "歷史文化",
+    "wikiTitle": "桃園忠烈祠",
+    "wikidata": "Q13501905",
+    "commonsCategory": "Taoyuan Shrine",
+    "commonsQuery": "Taoyuan Shrine Taiwan",
+    "lat": 25.006375,
+    "lon": 121.325344,
+    "name": "桃園忠烈祠暨神社文化園區",
+    "nameEn": "Taoyuan Martyrs' Shrine",
+    "nameJa": "桃園忠烈祠（旧桃園神社）",
+    "zh": {
+      "tagline": "虎頭山上保存最完整的日治神社",
+      "description": "桃園忠烈祠坐落於虎頭山，前身是1938年落成的桃園神社。1985年一度計畫拆除，最終獲得保留，成為全臺保存最完整的神社，今列市定古蹟。\n\n園區仍可見本殿、拜殿、參道與社務所，木構建築在林木環抱下格外靜謐。沿著參道緩步而上，能同時讀到神社建築之美與臺灣近代歷史的轉折。",
+      "highlights": [
+        "保存完整的本殿與拜殿",
+        "林蔭參道與社務所",
+        "虎頭山周邊綠意"
+      ],
+      "access": "位於桃園區虎頭山，可由桃園市區搭公車或開車前往",
+      "bestSeason": "全年皆宜",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Taoyuan District",
+      "tagline": "Taiwan's best-preserved Shinto shrine complex",
+      "description": "Set on Hutou Mountain, the Taoyuan Martyrs' Shrine began as Taoyuan Shrine, completed in 1938. A plan to demolish it in 1985 was abandoned, and it survives as Taiwan's most complete Shinto shrine and a city-designated monument.\n\nThe main hall, worship hall, approach path and shrine office all remain, their timber forms framed by quiet woodland. A slow walk up the approach reveals both fine architecture and the turns of modern Taiwanese history.",
+      "highlights": [
+        "Intact main and worship halls",
+        "Tree-lined approach and shrine office",
+        "Greenery of Hutou Mountain"
+      ],
+      "access": "On Hutou Mountain in Taoyuan District, reached by bus or car from the city centre",
+      "bestSeason": "All year",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "桃園区",
+      "tagline": "虎頭山に佇む、台湾で最もよく残る神社建築",
+      "description": "桃園忠烈祠は虎頭山にあり、前身は1938年に完成した桃園神社です。1985年の取り壊し計画を免れ、台湾で最も完全な姿を残す神社として、現在は市定古跡に指定されています。\n\n本殿、拝殿、参道、社務所が今も残り、木造の社殿が静かな緑に包まれています。参道をゆっくり上れば、建築の美しさと台湾近代史の移り変わりの両方が感じられます。",
+      "highlights": [
+        "ほぼ完全に残る本殿と拝殿",
+        "木立の参道と社務所",
+        "虎頭山の豊かな緑"
+      ],
+      "access": "桃園区の虎頭山に位置し、市街地からバスまたは車",
+      "bestSeason": "通年",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taoyuan-window-on-china",
+    "prefCode": "04",
+    "municipalityName": "龍潭區",
+    "category": "主題樂園",
+    "wikiTitle": "小人國主題樂園",
+    "wikidata": "Q10957726",
+    "commonsCategory": "Window On World Theme Park",
+    "commonsQuery": "Window on China Theme Park Taiwan",
+    "lat": 24.832129,
+    "lon": 121.187705,
+    "name": "小人國主題樂園",
+    "nameEn": "Window on China Theme Park",
+    "nameJa": "小人国主題楽園",
+    "zh": {
+      "tagline": "一天走遍縮小二十五倍的世界名勝",
+      "description": "小人國主題樂園位於龍潭，以1比25的精緻模型聞名。上百座手工打造的建築，重現臺灣、中國大陸、亞洲、歐洲與美洲的知名景觀。\n\n漫步其間，彷彿化身巨人俯瞰世界，不妨放慢腳步觀察屋瓦與小人偶的細節。園內另有各式遊樂設施，適合親子安排半日到一日的行程。",
+      "highlights": [
+        "1比25手工建築模型",
+        "臺灣與世界名勝一次看",
+        "親子遊樂設施"
+      ],
+      "access": "位於龍潭區，可開車或轉乘客運前往，班次請查詢官方資訊",
+      "bestSeason": "春、秋季氣候較舒適",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Longtan District",
+      "tagline": "Walk around world landmarks at 1:25 scale",
+      "description": "This Longtan theme park is known for finely made models at 1:25 scale. Around a hundred or more handcrafted structures recreate landmarks from Taiwan, mainland China, the rest of Asia, Europe and the Americas.\n\nStrolling among them feels like being a giant looking down on the world, so slow down for the roof tiles and tiny figures. Amusement rides round out a half-day or full-day family visit.",
+      "highlights": [
+        "Handcrafted 1:25 models",
+        "Landmarks of Taiwan and the world",
+        "Family rides"
+      ],
+      "access": "In Longtan District, by car or connecting bus; check official information for services",
+      "bestSeason": "Spring and autumn for milder weather",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "龍潭区",
+      "tagline": "25分の1の世界名所を歩いて巡る",
+      "description": "龍潭にある小人国主題楽園は、25分の1の精巧な模型で知られるテーマパークです。手作りの建築模型が百基以上並び、台湾、中国大陸、アジア、欧州、米州の名所を再現しています。\n\n園内を歩けば巨人になって世界を見下ろす気分。屋根瓦や小さな人形の細部にも注目してください。遊具もそろい、家族で半日から一日楽しめます。",
+      "highlights": [
+        "手作りの25分の1模型",
+        "台湾と世界の名所が一堂に",
+        "家族向けの遊具"
+      ],
+      "access": "龍潭区に位置し、車またはバス。便は公式情報を確認",
+      "bestSeason": "気候の穏やかな春と秋",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taoyuan-xpark",
+    "prefCode": "04",
+    "municipalityName": "中壢區",
+    "category": "主題樂園",
+    "wikiTitle": "Xpark",
+    "wikidata": "Q124514449",
+    "commonsCategory": "Xpark",
+    "commonsQuery": "Xpark aquarium Taoyuan",
+    "lat": 25.0172,
+    "lon": 121.2141,
+    "name": "Xpark 都會型水族館",
+    "nameEn": "Xpark Aquarium",
+    "nameJa": "Xpark",
+    "zh": {
+      "tagline": "高鐵站旁的沉浸式都會水族館",
+      "description": "Xpark位於高鐵桃園站特定區，2020年8月開幕，是橫濱八景島海島樂園首座海外分館。三層樓的空間規劃了十三個展區，結合水生動物與光影演出。\n\n從大型水槽到不同環境主題的展示，參觀者能在室內感受海洋世界的多樣面貌。鄰近高鐵站，很適合安排為抵達或離開桃園前的行程，也是雨天的好選擇。",
+      "highlights": [
+        "十三個主題展區",
+        "橫濱八景島首座海外館",
+        "鄰近高鐵桃園站"
+      ],
+      "access": "位於高鐵桃園站特定區，自高鐵桃園站步行可達",
+      "bestSeason": "全年皆宜，雨天亦適合",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Zhongli District",
+      "tagline": "An immersive urban aquarium beside the high-speed rail",
+      "description": "Xpark opened in August 2020 in the special district around HSR Taoyuan Station, as the first overseas branch of Yokohama Hakkeijima Sea Paradise. Its three floors hold thirteen zones pairing aquatic life with light and imagery.\n\nLarge tanks and themed habitats show the variety of the underwater world entirely indoors. Its location near the station makes it an easy stop on the way in or out of Taoyuan, and a good rainy-day choice.",
+      "highlights": [
+        "Thirteen themed zones",
+        "First overseas Hakkeijima branch",
+        "Close to HSR Taoyuan Station"
+      ],
+      "access": "Within walking distance of HSR Taoyuan Station",
+      "bestSeason": "All year, including rainy days",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "中壢区",
+      "tagline": "高鉄駅前の没入型都市水族館",
+      "description": "Xparkは高鉄桃園駅の特定区にあり、2020年8月に横浜・八景島シーパラダイス初の海外館として開業しました。3フロアに13の展示エリアを設け、水の生き物と光や映像の演出を組み合わせています。\n\n大型水槽や環境ごとの展示を通じて、屋内で多様な海の世界を体感できます。高鉄駅に近く、桃園への到着時や出発前の立ち寄り、雨の日の観光にも便利です。",
+      "highlights": [
+        "13のテーマ展示エリア",
+        "八景島初の海外館",
+        "高鉄桃園駅の近く"
+      ],
+      "access": "高鉄桃園駅から徒歩圏内",
+      "bestSeason": "通年。雨の日にもおすすめ",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "taoyuan-baishajia-lighthouse",
+    "prefCode": "04",
+    "municipalityName": "觀音區",
+    "category": "歷史文化",
+    "wikiTitle": "白沙岬燈塔",
+    "wikidata": "Q15914308",
+    "commonsCategory": "Baishajia Lighthouse",
+    "commonsQuery": "Baishajia Lighthouse Taoyuan",
+    "lat": 25.04133333,
+    "lon": 121.07622222,
+    "name": "白沙岬燈塔",
+    "nameEn": "Baishajia Lighthouse",
+    "nameJa": "白沙岬灯台",
+    "zh": {
+      "tagline": "守望桃園海岸逾百年的白色磚塔",
+      "description": "白沙岬燈塔位於觀音海岸，1898年動工，1901年啟用發光。雙層磚造的圓形塔身歷經戰火損毀與修復，如今高27.7公尺，2021年指定為國定古蹟。\n\n燈塔自2013年起開放民眾參觀，潔白塔身在藍天下格外醒目。造訪時可細看古老磚塔的結構，也能順道感受桃園沿海遼闊的風景。",
+      "highlights": [
+        "1901年啟用的磚造燈塔",
+        "國定古蹟",
+        "觀音海岸風光"
+      ],
+      "access": "位於觀音區，自行開車最為方便",
+      "bestSeason": "天氣晴朗的春、夏、秋季",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Guanyin District",
+      "tagline": "A white brick sentinel on the Taoyuan coast",
+      "description": "Construction of Baishajia Lighthouse began in 1898 and its lamp was first lit in 1901. The double-walled brick tower was damaged in the Second World War and repaired; now 27.7 metres tall, it became a national monument in 2021.\n\nOpen to visitors since 2013, the white tower stands out against a blue sky. Take time to study its historic brick structure and enjoy the wide coastal scenery of Guanyin.",
+      "highlights": [
+        "Brick lighthouse lit in 1901",
+        "National monument",
+        "Guanyin coastal scenery"
+      ],
+      "access": "In Guanyin District; easiest by car",
+      "bestSeason": "Clear days from spring to autumn",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "観音区",
+      "tagline": "百年以上桃園の海を見守る白い煉瓦灯台",
+      "description": "白沙岬灯台は観音の海岸にあり、1898年に着工、1901年に点灯しました。二重構造の煉瓦造り円塔は戦災を受けた後に修復され、現在の高さは27.7メートル。2021年に国定古跡となりました。\n\n2013年から一般公開され、青空に映える白い塔が印象的です。歴史ある煉瓦構造を間近に眺めながら、桃園沿岸の広々とした風景も楽しめます。",
+      "highlights": [
+        "1901年点灯の煉瓦灯台",
+        "国定古跡",
+        "観音海岸の風景"
+      ],
+      "access": "観音区に位置し、車が便利",
+      "bestSeason": "晴天の多い春から秋",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-city-god-temple",
+    "prefCode": "05",
+    "municipalityName": "北區",
+    "category": "歷史文化",
+    "wikiTitle": "新竹都城隍廟",
+    "wikidata": "Q11084079",
+    "commonsCategory": "Hsinchu City God Temple",
+    "commonsQuery": "Hsinchu City God Temple",
+    "lat": 24.804453,
+    "lon": 120.966066,
+    "name": "新竹都城隍廟",
+    "nameEn": "Hsinchu City God Temple",
+    "nameJa": "新竹都城隍廟",
+    "zh": {
+      "tagline": "信仰與庶民小吃交會的竹塹核心",
+      "description": "新竹都城隍廟創建於1748年，當時由淡水同知曾日瑛倡建，地方人士集資完成。歷經多次修建，如今列為市定古蹟，主祀都城隍爺，一旁則是供奉觀音的法蓮寺。\n\n廟宇是舊城居民的信仰中心，周邊小吃攤林立，香火與食物香氣交融。參拜後不妨坐下品嚐新竹米粉與貢丸，感受最道地的市井生活。",
+      "highlights": [
+        "1748年建成的古廟",
+        "相鄰的法蓮寺",
+        "廟口新竹米粉與貢丸"
+      ],
+      "access": "位於新竹市區，自新竹車站步行或搭乘公車可達",
+      "bestSeason": "全年皆宜",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "North District",
+      "tagline": "Where faith meets street food in old Hsinchu",
+      "description": "The temple was completed in 1748, promoted by the local Qing official Zeng Riying and funded by the community. Rebuilt several times and now a city monument, it honours the City God, with Guanyin worshipped at Falian Temple next door.\n\nIt remains a spiritual centre of the old town, surrounded by food stalls where incense mingles with the smell of cooking. After a visit, sit down to Hsinchu rice noodles and pork balls for a taste of everyday local life.",
+      "highlights": [
+        "Temple founded in 1748",
+        "Neighbouring Falian Temple",
+        "Rice noodles and pork balls outside"
+      ],
+      "access": "In central Hsinchu, on foot or by bus from Hsinchu Station",
+      "bestSeason": "All year",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "北区",
+      "tagline": "信仰と屋台の味が出会う旧市街の中心",
+      "description": "新竹都城隍廟は1748年、淡水同知の曾日瑛の提唱と地元の寄付によって建てられました。幾度もの改修を経て市定古跡となり、都城隍爺を祀ります。隣には観音を祀る法蓮寺があります。\n\n旧市街の信仰の中心で、周囲には屋台が並び、線香と料理の香りが交じり合います。参拝後は新竹名物のビーフンや貢丸を味わい、庶民の暮らしに触れてみましょう。",
+      "highlights": [
+        "1748年創建の古廟",
+        "隣接する法蓮寺",
+        "門前のビーフンと貢丸"
+      ],
+      "access": "新竹市中心部。新竹駅から徒歩またはバス",
+      "bestSeason": "通年",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-east-gate",
+    "prefCode": "05",
+    "municipalityName": "東區",
+    "category": "城市地標",
+    "wikiTitle": "竹塹城",
+    "wikidata": "Q15903426",
+    "commonsCategory": "Hsinchu City East Gate",
+    "commonsQuery": "Hsinchu East Gate night",
+    "lat": 24.80416667,
+    "lon": 120.97055556,
+    "name": "竹塹城迎曦門（東門城）",
+    "nameEn": "Hsinchu East Gate (Yingxi Gate)",
+    "nameJa": "竹塹城迎曦門（東門城）",
+    "zh": {
+      "tagline": "佇立市中心的竹塹城唯一城門",
+      "description": "迎曦門是竹塹城僅存的城門，也是新竹市最具代表性的地標。竹塹建城始於1723年，現存磚石城池則完成於1829年，迎曦門如今已列為國定古蹟。\n\n古老城樓矗立於現代街道環繞的圓環中，新舊對比格外鮮明。白天可細看石砌城座與木構城樓，入夜後則能欣賞另一番城市風情，並串聯周邊舊城散步。",
+      "highlights": [
+        "竹塹城唯一留存城門",
+        "國定古蹟",
+        "舊城區散步起點"
+      ],
+      "access": "位於新竹市中心，自新竹車站步行可達",
+      "bestSeason": "全年皆宜",
+      "hours": "戶外空間全天可觀賞；內部開放依官方公告"
+    },
+    "en": {
+      "municipalityName": "East District",
+      "tagline": "The last gate of the old walled city",
+      "description": "Yingxi Gate is the only surviving gate of Zhuqian, the old walled city, and Hsinchu's best-known landmark. The first walls date from 1723, while the brick and stone fortifications were completed in 1829; the gate is now a national monument.\n\nThe old tower stands in a roundabout ringed by modern streets, a vivid contrast of eras. See the stone base and timber tower by day, return for the evening mood, and use it as a starting point for walking the old town.",
+      "highlights": [
+        "Only surviving city gate",
+        "National monument",
+        "Starting point for old town walks"
+      ],
+      "access": "In central Hsinchu, within walking distance of Hsinchu Station",
+      "bestSeason": "All year",
+      "hours": "Exterior viewable at any time; check official notice for interior access"
+    },
+    "ja": {
+      "municipalityName": "東区",
+      "tagline": "市の中心に立つ、竹塹城ただ一つの城門",
+      "description": "迎曦門は旧城郭都市・竹塹城に唯一残る城門で、新竹市を代表するランドマークです。築城の始まりは1723年、煉瓦と石の城郭は1829年に完成し、門は現在、国定古跡に指定されています。\n\n古い楼閣が現代の道路に囲まれたロータリーに立ち、新旧の対比が印象的です。昼は石積みの基壇と木造の楼閣を眺め、夜は街の雰囲気を楽しみ、旧市街散策の起点にしましょう。",
+      "highlights": [
+        "唯一現存する城門",
+        "国定古跡",
+        "旧市街散策の起点"
+      ],
+      "access": "新竹市中心部、新竹駅から徒歩圏内",
+      "bestSeason": "通年",
+      "hours": "外観は終日見学可、内部は公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-zoo",
+    "prefCode": "05",
+    "municipalityName": "東區",
+    "category": "主題樂園",
+    "wikiTitle": "新竹市立動物園",
+    "wikidata": "Q11084009",
+    "commonsCategory": "Hsinchu Zoo",
+    "commonsQuery": "Hsinchu Zoo Taiwan",
+    "lat": 24.80019444,
+    "lon": 120.9795,
+    "name": "新竹市立動物園",
+    "nameEn": "Hsinchu Zoo",
+    "nameJa": "新竹市立動物園",
+    "zh": {
+      "tagline": "老樹綠蔭中的臺灣最老原址動物園",
+      "description": "新竹市立動物園創立於1936年，是臺灣原址現存最老的動物園。約2.7公頃的園區保留舊大門、噴水池等早期設施，處處可見歲月痕跡。\n\n園方自2017年起休園改造，2019年底以友善動物的棲地式空間重新開放。六個展示區規模小巧，適合親子慢慢觀察動物，也讓老園區展現更貼近自然的新面貌。",
+      "highlights": [
+        "1936年創立的歷史園區",
+        "舊大門與噴水池",
+        "友善動物的棲地式展區"
+      ],
+      "access": "位於新竹市東區，自新竹車站步行或搭公車可達",
+      "bestSeason": "春、秋季較舒適",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "East District",
+      "tagline": "Taiwan's oldest zoo still on its original site",
+      "description": "Founded in 1936, Hsinchu Zoo is the oldest in Taiwan still operating where it began. Its compact 2.7 hectares keep early features such as the old gate and fountain, with traces of history throughout.\n\nThe zoo closed for renewal in 2017 and reopened at the end of 2019 with habitat-style spaces designed around animal welfare. Six small exhibition zones suit unhurried family visits and give the historic grounds a more natural character.",
+      "highlights": [
+        "Historic grounds from 1936",
+        "Original gate and fountain",
+        "Animal-friendly habitats"
+      ],
+      "access": "In Hsinchu's East District, on foot or by bus from Hsinchu Station",
+      "bestSeason": "Spring and autumn",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "東区",
+      "tagline": "創設の地に残る台湾最古の動物園",
+      "description": "新竹市立動物園は1936年創立で、創設時と同じ場所に残る動物園としては台湾最古です。約2.7ヘクタールの園内には旧正門や噴水などが残り、随所に歴史が感じられます。\n\n2017年から改修のため休園し、2019年末に動物に配慮した生息地型の施設として再開しました。6つの展示エリアはこぢんまりとして、家族でゆっくり動物を観察するのに向いています。",
+      "highlights": [
+        "1936年創立の歴史ある園地",
+        "旧正門と噴水",
+        "動物に配慮した展示"
+      ],
+      "access": "新竹市東区、新竹駅から徒歩またはバス",
+      "bestSeason": "過ごしやすい春と秋",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-neiwan-old-street",
+    "prefCode": "06",
+    "municipalityName": "橫山鄉",
+    "category": "美食街區",
+    "wikiTitle": "內灣老街",
+    "wikidata": "Q10891351",
+    "commonsCategory": "Neiwan",
+    "commonsQuery": "Neiwan Old Street Hsinchu",
+    "lat": 24.7052,
+    "lon": 121.183,
+    "name": "內灣老街",
+    "nameEn": "Neiwan Old Street",
+    "nameJa": "内湾老街",
+    "zh": {
+      "tagline": "搭支線火車走進山城的客家老街",
+      "description": "內灣曾是尖石山區木材與礦產的集散地，1950年代熱鬧非凡。林礦業沒落後小鎮一度沉寂，後來因內灣支線旅遊與漫畫家劉興欽的作品，再度受到旅人喜愛。\n\n老街以中正路為中心，紅磚與木板構築的傳統街屋散發懷舊氣息。可從1951年設站的內灣車站出發，走訪內灣戲院與吊橋，沿途品嚐客家風味小吃。",
+      "highlights": [
+        "內灣支線與懷舊車站",
+        "內灣戲院與內灣吊橋",
+        "客家小吃"
+      ],
+      "access": "搭乘台鐵內灣線至內灣站，出站即達老街",
+      "bestSeason": "全年皆宜，平日較不擁擠",
+      "hours": "街區全天開放；各店家營業時間不一"
+    },
+    "en": {
+      "municipalityName": "Hengshan Township",
+      "tagline": "A Hakka mountain street at the end of the branch line",
+      "description": "Neiwan was once a hub for timber and minerals from the Jianshi mountains and bustled in the 1950s. It fell quiet as those industries declined, then drew visitors again through branch-line tourism and the comics of Liu Hsing-chin.\n\nThe old street centres on Zhongzheng Road, where houses of red brick and timber keep a nostalgic air. Start from Neiwan Station, opened in 1951, and visit the old theatre and suspension bridge while sampling Hakka snacks.",
+      "highlights": [
+        "Neiwan branch line and station",
+        "Neiwan Theatre and suspension bridge",
+        "Hakka snacks"
+      ],
+      "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside",
+      "bestSeason": "All year; weekdays are less crowded",
+      "hours": "Streets always open; shop hours vary"
+    },
+    "ja": {
+      "municipalityName": "横山郷",
+      "tagline": "支線の終点に広がる山あいの客家の町",
+      "description": "内湾は尖石の山々から運ばれる木材や鉱物の集散地として、1950年代に大いににぎわいました。産業の衰退で一度は静まりましたが、支線の旅と漫画家・劉興欽の作品をきっかけに再び人気を集めました。\n\n中正路を中心に、赤煉瓦と木板の伝統的な家々が懐かしい雰囲気を醸します。1951年開業の内湾駅を起点に、内湾戯院や吊り橋を巡り、客家の軽食を味わいましょう。",
+      "highlights": [
+        "内湾線と懐かしい駅舎",
+        "内湾戯院と吊り橋",
+        "客家の軽食"
+      ],
+      "access": "台鉄内湾線の内湾駅を出てすぐ",
+      "bestSeason": "通年。平日は比較的空いています",
+      "hours": "街路は終日開放、店舗により異なります"
+    }
+  },
+  {
+    "id": "hsinchu-beipu-old-street",
+    "prefCode": "06",
+    "municipalityName": "北埔鄉",
+    "category": "歷史文化",
+    "wikiTitle": "北埔老街",
+    "wikidata": "Q10902682",
+    "commonsCategory": "Beipu Township, Hsinchu County",
+    "commonsQuery": "Beipu Old Street Jinguangfu",
+    "lat": 24.70075,
+    "lon": 121.05782,
+    "name": "北埔老街",
+    "nameEn": "Beipu Old Street",
+    "nameJa": "北埔老街",
+    "zh": {
+      "tagline": "古蹟密集、茶香飄散的客家聚落",
+      "description": "北埔老街由北埔街、廟前街、南興街與城門街等街道組成，古蹟分布密集。國定古蹟金廣福公館與天水堂、姜阿新洋樓、慈天宮相距不遠，適合步行串遊。\n\n聚落巷弄保留濃厚客家氣息，歇腳時可品嚐東方美人茶與客家擂茶。秋季九降風吹起，正是製作柿餅的時節，也為小鎮添上一抹鮮明色彩。",
+      "highlights": [
+        "國定古蹟金廣福公館",
+        "姜阿新洋樓與慈天宮",
+        "東方美人茶、擂茶與柿餅"
+      ],
+      "access": "可自竹東搭乘公車或開車前往北埔，班次請查詢官方資訊",
+      "bestSeason": "秋季可遇柿餅產季",
+      "hours": "街區全天開放；古蹟與店家依官方公告"
+    },
+    "en": {
+      "municipalityName": "Beipu Township",
+      "tagline": "A Hakka settlement rich in monuments and tea",
+      "description": "Beipu Old Street covers Beipu, Miaoqian, Nanxing and Chengmen Streets, with historic sites packed closely together. The national monument Jinguangfu Hall, Tianshui Hall, the A-Hsin Chiang mansion and Citian Temple are all easy to link on foot.\n\nThe lanes retain a strong Hakka character, and Oriental Beauty tea or pounded lei cha makes a fitting break. When the dry autumn winds arrive, persimmons are dried here, adding bright colour to the town.",
+      "highlights": [
+        "Jinguangfu Hall, a national monument",
+        "A-Hsin Chiang mansion and Citian Temple",
+        "Oriental Beauty tea, lei cha and dried persimmons"
+      ],
+      "access": "By bus from Zhudong or by car; check official information for services",
+      "bestSeason": "Autumn, the dried-persimmon season",
+      "hours": "Streets always open; check official notice for monuments and shops"
+    },
+    "ja": {
+      "municipalityName": "北埔郷",
+      "tagline": "古跡が集まり、茶の香り漂う客家の集落",
+      "description": "北埔老街は北埔街、廟前街、南興街、城門街などからなり、史跡が密集しています。国定古跡の金広福公館をはじめ、天水堂、姜阿新洋楼、慈天宮が近く、徒歩で巡れます。\n\n路地には客家の雰囲気が色濃く残り、東方美人茶や擂茶でひと休みするのもおすすめです。乾いた季節風が吹く秋は干し柿作りの時期で、町が鮮やかに彩られます。",
+      "highlights": [
+        "国定古跡・金広福公館",
+        "姜阿新洋楼と慈天宮",
+        "東方美人茶、擂茶、干し柿"
+      ],
+      "access": "竹東からバス、または車。便は公式情報を確認",
+      "bestSeason": "干し柿の季節である秋",
+      "hours": "街路は終日開放、史跡と店舗は公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-smangus",
+    "prefCode": "06",
+    "municipalityName": "尖石鄉",
+    "category": "自然風景",
+    "wikiTitle": "司馬庫斯",
+    "wikidata": "Q7252224",
+    "commonsCategory": "Smangus",
+    "commonsQuery": "Smangus giant trees",
+    "lat": 24.5776,
+    "lon": 121.3326,
+    "name": "司馬庫斯",
+    "nameEn": "Smangus",
+    "nameJa": "司馬庫斯（スマングス）",
+    "zh": {
+      "tagline": "雲霧深處的泰雅部落與巨木森林",
+      "description": "司馬庫斯是海拔約1,500公尺的泰雅族部落，直到1979年才有電力供應，對外道路則於1995年完成，曾被稱為黑暗部落。1991年神木群的發現，讓這裡逐漸走上觀光之路。\n\n訪客能走入森林探訪巨木，也能認識部落的傳統生活。山路遙遠且設有上下山時段管制，建議預留充足時間，安排住宿並事先確認路況。",
+      "highlights": [
+        "司馬庫斯神木群",
+        "泰雅族部落文化",
+        "高山雲霧與森林"
+      ],
+      "access": "自竹東開車約需兩個半小時；產業道路實施上下山時段管制，行前請確認公告",
+      "bestSeason": "春、秋季；雨後與颱風後請先確認路況",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Jianshi Township",
+      "tagline": "An Atayal village and giant trees deep in the clouds",
+      "description": "Smangus is an Atayal community at about 1,500 metres. Electricity arrived only in 1979 and the road was completed in 1995, so it was once known as the 'dark tribe'. The discovery of its giant trees in 1991 set it on the path to tourism.\n\nVisitors can walk into the forest to see the ancient trees and learn about village life. The mountain road is long, with set times for driving up and down, so allow plenty of time, stay overnight and check conditions first.",
+      "highlights": [
+        "Smangus giant tree grove",
+        "Atayal village culture",
+        "Mountain mist and forest"
+      ],
+      "access": "About 2.5 hours by car from Zhudong; timed traffic control applies on the access road, so check notices first",
+      "bestSeason": "Spring and autumn; check roads after rain or typhoons",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "尖石郷",
+      "tagline": "雲深き山奥のタイヤル族集落と巨木の森",
+      "description": "司馬庫斯は標高約1,500メートルにあるタイヤル族の集落です。電気が通ったのは1979年、道路の完成は1995年で、かつては「暗黒の部落」とも呼ばれました。1991年に巨木群が見つかり、観光地として歩み始めました。\n\n森を歩いて巨木を訪ね、集落の伝統的な暮らしに触れられます。山道は長く、上り下りの時間規制もあるため、宿泊を含む余裕ある日程を組み、道路状況を事前に確認してください。",
+      "highlights": [
+        "司馬庫斯の巨木群",
+        "タイヤル族の文化",
+        "高山の霧と森"
+      ],
+      "access": "竹東から車で約2時間半。時間帯による通行規制があるため事前に要確認",
+      "bestSeason": "春と秋。雨や台風の後は道路状況を確認",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-leofoo-village",
+    "prefCode": "06",
+    "municipalityName": "關西鎮",
+    "category": "主題樂園",
+    "wikiTitle": "六福村主題遊樂園",
+    "wikidata": "Q3229621",
+    "commonsCategory": "Leofoo Village Theme Park",
+    "commonsQuery": "Leofoo Village Theme Park",
+    "lat": 24.823555,
+    "lon": 121.183527,
+    "name": "六福村主題遊樂園",
+    "nameEn": "Leofoo Village Theme Park",
+    "nameJa": "六福村テーマパーク",
+    "zh": {
+      "tagline": "刺激遊樂設施與野生動物一次體驗",
+      "description": "六福村前身是1979年開幕的野生動物園，1994年推出美國大西部園區後，逐步發展為大型主題樂園。園區以南太平洋、阿拉伯皇宮、非洲部落等主題營造不同場景。\n\n喜歡刺激的旅客可挑戰各式遊樂設施，親子則能走訪動物區域與水樂園。部分設施或動物區可能調整開放，出發前宜查看官方公告。",
+      "highlights": [
+        "美國大西部主題區",
+        "非洲部落野生動物",
+        "季節性水樂園"
+      ],
+      "access": "位於關西鎮，可開車或搭乘客運前往，班次請查詢官方資訊",
+      "bestSeason": "春、秋季；夏季適合玩水",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Guanxi Township",
+      "tagline": "Thrill rides and wildlife in one park",
+      "description": "Leofoo Village began as a safari park in 1979 and grew into a major theme park after its Wild West area opened in 1994. Other zones evoke the South Pacific, an Arabian palace and African villages.\n\nThrill seekers can take on the rides, while families can explore the animal areas and water park. Some attractions or animal zones may change their opening arrangements, so check official notices before setting out.",
+      "highlights": [
+        "Wild West zone",
+        "African wildlife area",
+        "Seasonal water park"
+      ],
+      "access": "In Guanxi Township, by car or coach; check official information for services",
+      "bestSeason": "Spring and autumn; summer for the water park",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "関西鎮",
+      "tagline": "絶叫マシンと野生動物を一度に楽しむ",
+      "description": "六福村は1979年開園のサファリパークが前身で、1994年にアメリカ西部をテーマにしたエリアが開業し、大型テーマパークへと発展しました。南太平洋、アラビア宮殿、アフリカなど多彩な世界が広がります。\n\nスリルを求める人はアトラクションへ、家族連れは動物エリアやウォーターパークへ。施設や動物エリアの公開状況は変わることがあるため、出発前に公式案内をご確認ください。",
+      "highlights": [
+        "アメリカ西部エリア",
+        "アフリカの野生動物",
+        "季節営業のウォーターパーク"
+      ],
+      "access": "関西鎮に位置し、車またはバス。便は公式情報を確認",
+      "bestSeason": "春と秋。水遊びは夏",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-hukou-old-street",
+    "prefCode": "06",
+    "municipalityName": "湖口鄉",
+    "category": "歷史文化",
+    "wikiTitle": "湖口老街",
+    "wikidata": "Q15905668",
+    "commonsCategory": "Hukou Old Street",
+    "commonsQuery": "Hukou Old Street Hsinchu",
+    "lat": 24.8765745,
+    "lon": 121.0551933,
+    "name": "湖口老街",
+    "nameEn": "Hukou Old Street",
+    "nameJa": "湖口老街",
+    "zh": {
+      "tagline": "紅磚拱廊綿延的昔日鐵道街市",
+      "description": "湖口老街因鐵路設站而興起，現有街屋多建於1910年代。後來路線遷移、車站搬離，商業逐漸沒落，反而讓整排紅磚街屋得以留存。\n\n老街以三元宮為轉折，呈現L形格局，寬敞騎樓與連續拱圈是最大特色。街道另一端的老湖口天主堂建於舊車站原址，現作文化館使用，記錄鐵路與小鎮的故事。",
+      "highlights": [
+        "連續紅磚拱廊",
+        "三元宮",
+        "舊車站原址上的老湖口天主堂"
+      ],
+      "access": "自湖口車站轉乘公車或計程車，亦可開車前往",
+      "bestSeason": "全年皆宜",
+      "hours": "街區全天開放；店家與館舍依官方公告"
+    },
+    "en": {
+      "municipalityName": "Hukou Township",
+      "tagline": "Red-brick arcades of a former railway town",
+      "description": "Hukou Old Street prospered because of its railway stop, and most of its houses date from the 1910s. When the line was moved and the station left, trade faded, which helped the long rows of red-brick buildings survive.\n\nThe L-shaped street turns at Sanyuan Temple and is notable for wide arcades and continuous arches. The Old Hukou Catholic Church, built on the former station site, is now a cultural hall telling the story of the town.",
+      "highlights": [
+        "Continuous red-brick arcades",
+        "Sanyuan Temple",
+        "Old church on the former station site"
+      ],
+      "access": "By bus or taxi from Hukou Station, or by car",
+      "bestSeason": "All year",
+      "hours": "Streets always open; check official notice for shops and halls"
+    },
+    "ja": {
+      "municipalityName": "湖口郷",
+      "tagline": "赤煉瓦のアーチが続く、かつての鉄道の町",
+      "description": "湖口老街は鉄道駅とともに栄え、現存する町家の多くは1910年代に建てられました。路線変更で駅が移ると商業は衰えましたが、そのため赤煉瓦の町並みが残りました。\n\n三元宮で折れるL字形の通りは、広いアーケードと連続するアーチが見どころです。旧駅跡に建つ老湖口天主堂は現在、文化館として鉄道と町の歴史を伝えています。",
+      "highlights": [
+        "連なる赤煉瓦のアーチ",
+        "三元宮",
+        "旧駅跡に建つ老湖口天主堂"
+      ],
+      "access": "湖口駅からバスまたはタクシー、または車",
+      "bestSeason": "通年",
+      "hours": "街路は終日開放、店舗と館舎は公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "hsinchu-siangshan-wetland",
+    "prefCode": "05",
+    "municipalityName": "香山區",
+    "category": "自然風景",
+    "wikiTitle": "香山濕地",
+    "wikidata": "Q15909515",
+    "commonsCategory": "Siangshan Wetland",
+    "commonsQuery": "Siangshan Wetland sunset",
+    "lat": 24.78362,
+    "lon": 120.9149797,
+    "name": "香山濕地",
+    "nameEn": "Siangshan Wetland",
+    "nameJa": "香山湿地",
+    "zh": {
+      "tagline": "螃蟹與候鳥棲息的遼闊潮間帶",
+      "description": "香山濕地沿新竹海岸綿延約15公里，面積約1,700公頃，2001年公告為野生動物保護區。豐富的有機質孕育大量蝦、蟹、螺、貝，也是北臺灣重要的蚵場。\n\n這裡以多樣的螃蟹聞名，並記錄到兩百多種鳥類。退潮時可沿賞蟹步道觀察泥灘生態，傍晚則能靜賞海岸夕色；請留在開放範圍內，勿進入管制區。",
+      "highlights": [
+        "賞蟹步道",
+        "候鳥與水鳥生態",
+        "海岸夕照"
+      ],
+      "access": "香山濕地園區位於新竹市香山區海岸，可搭公車或開車前往",
+      "bestSeason": "候鳥過境期間；出發前先查潮汐",
+      "hours": "戶外濕地；管制區與館舍依官方公告"
+    },
+    "en": {
+      "municipalityName": "Xiangshan District",
+      "tagline": "Broad tidal flats alive with crabs and birds",
+      "description": "Siangshan Wetland stretches about 15 km along the Hsinchu coast, covers some 1,700 hectares and became a wildlife refuge in 2001. Its nutrient-rich mud supports shrimp, crabs, snails and shellfish, along with important oyster beds.\n\nIt is famed for its variety of crabs, and more than 200 bird species have been recorded. Watch the mudflats from the crab-viewing trail at low tide, or stay for the evening light; keep to open areas and out of restricted zones.",
+      "highlights": [
+        "Crab-viewing trail",
+        "Migratory and water birds",
+        "Coastal sunsets"
+      ],
+      "access": "On the coast of Xiangshan District, by bus or car",
+      "bestSeason": "Bird migration seasons; check tide times first",
+      "hours": "Outdoor wetland; check official notice for restricted zones and visitor facilities"
+    },
+    "ja": {
+      "municipalityName": "香山区",
+      "tagline": "カニと渡り鳥が集う広大な干潟",
+      "description": "香山湿地は新竹の海岸に約15キロ続く、面積約1,700ヘクタールの湿地です。2001年に野生動物保護区となりました。有機物に富む泥が多くのエビ、カニ、貝を育み、カキの重要な養殖場でもあります。\n\n多様なカニで知られ、200種を超える鳥類も記録されています。干潮時はカニ観察の遊歩道から干潟を眺め、夕方は海辺の夕景を楽しみましょう。規制区域には立ち入らないでください。",
+      "highlights": [
+        "カニ観察の遊歩道",
+        "渡り鳥と水鳥",
+        "海岸の夕景"
+      ],
+      "access": "新竹市香山区の海岸。バスまたは車",
+      "bestSeason": "渡り鳥の季節。事前に潮汐を確認",
+      "hours": "屋外の湿地。規制区域と施設は公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "miaoli-shengxing-station",
+    "prefCode": "08",
+    "municipalityName": "三義鄉",
+    "category": "歷史文化",
+    "wikiTitle": "勝興車站",
+    "wikidata": "Q6131986",
+    "commonsCategory": "Shengxing Station",
+    "commonsQuery": "Shengxing Station Miaoli",
+    "lat": 24.3875,
+    "lon": 120.78194444,
+    "name": "勝興車站",
+    "nameEn": "Shengxing Station",
+    "nameJa": "勝興駅",
+    "zh": {
+      "tagline": "舊山線最高點的木造懷舊車站",
+      "description": "勝興車站標高約402公尺，曾是臺鐵縱貫線的最高點，月台旁立有紀念碑。1998年鐵路改線後停止營運，如今成為舊山線最具代表性的景點與縣定古蹟。\n\n木造站房、月台與鐵軌一同保留下來，不遠處還有1905年興建的隧道。漫步站前聚落，或體驗舊山線鐵道自行車，都能感受昔日鐵路翻山越嶺的風情。",
+      "highlights": [
+        "縣定古蹟木造站房",
+        "標高402公尺紀念碑",
+        "舊山線鐵道自行車"
+      ],
+      "access": "自三義車站轉乘計程車或開車前往",
+      "bestSeason": "全年皆宜；春季可留意油桐花期",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Sanyi Township",
+      "tagline": "A nostalgic wooden station at the old line's summit",
+      "description": "At about 402 metres, Shengxing was the highest point on the old trunk railway, marked by a monument beside the tracks. It closed when the line was rerouted in 1998 and is now a county monument and the best-known stop on the Old Mountain Line.\n\nThe wooden station, platforms and rails remain, with a tunnel from 1905 nearby. Stroll through the small settlement or try the Old Mountain Line rail bikes to sense how trains once crossed these hills.",
+      "highlights": [
+        "Wooden station, a county monument",
+        "402-metre summit marker",
+        "Old Mountain Line rail bikes"
+      ],
+      "access": "By taxi from Sanyi Station, or by car",
+      "bestSeason": "All year; look out for tung blossom in spring",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "三義郷",
+      "tagline": "旧山線の最高地点に残る木造駅舎",
+      "description": "勝興駅は標高約402メートル、かつての縦貫線で最も高い地点にあり、線路脇に記念碑が立っています。1998年の路線変更で営業を終え、現在は県定古跡、旧山線を代表する名所となりました。\n\n木造駅舎、ホーム、線路が残り、近くには1905年建設のトンネルもあります。駅前の集落を歩いたり、旧山線のレールバイクに乗ったりして、山越えの鉄道の面影を味わえます。",
+      "highlights": [
+        "県定古跡の木造駅舎",
+        "標高402メートルの記念碑",
+        "旧山線レールバイク"
+      ],
+      "access": "三義駅からタクシー、または車",
+      "bestSeason": "通年。春は油桐の花にも注目",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "miaoli-longteng-bridge",
+    "prefCode": "08",
+    "municipalityName": "三義鄉",
+    "category": "歷史文化",
+    "wikiTitle": "魚藤坪斷橋",
+    "wikidata": "Q11172498",
+    "commonsCategory": "Longteng Bridge (1907)",
+    "commonsQuery": "Longteng Bridge Miaoli ruins",
+    "lat": 24.35844444,
+    "lon": 120.77383333,
+    "name": "龍騰斷橋（魚藤坪斷橋）",
+    "nameEn": "Longteng Bridge Ruins",
+    "nameJa": "龍騰断橋（魚藤坪断橋）",
+    "zh": {
+      "tagline": "地震留下的紅磚拱橋遺跡",
+      "description": "龍騰斷橋原名魚藤坪橋，隨鐵路山線興建，於1907年完成。1935年的大地震使橋體嚴重損毀，修復困難，鐵道部因此另建新橋，舊橋便以殘缺之姿留在山谷。\n\n1999年九二一地震再度震損橋墩，斷橋於2003年指定為縣定古蹟。近年橋體裝設鋼構支架進行緊急加固，參觀時請勿攀爬，並從安全範圍欣賞紅磚拱圈之美。",
+      "highlights": [
+        "1907年紅磚拱橋遺構",
+        "兩次大地震的見證",
+        "舊山線山谷景觀"
+      ],
+      "access": "位於三義鄉龍騰村，自三義車站轉乘計程車或開車前往",
+      "bestSeason": "全年皆宜；春季山區綠意盎然",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Sanyi Township",
+      "tagline": "Red-brick arches left broken by earthquakes",
+      "description": "Originally called Yutengping Bridge, it was completed in 1907 for the mountain railway. A major earthquake in 1935 damaged it so badly that the railway built a replacement nearby, leaving the old bridge as a ruin in the valley.\n\nThe 1999 earthquake damaged a pier again, and the ruins became a county monument in 2003. Steel supports have recently been added as emergency reinforcement; do not climb, and admire the brick arches from a safe distance.",
+      "highlights": [
+        "Brick arch ruins from 1907",
+        "Witness to two major earthquakes",
+        "Old Mountain Line valley scenery"
+      ],
+      "access": "In Longteng Village, by taxi from Sanyi Station or by car",
+      "bestSeason": "All year; the hills are lush in spring",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "三義郷",
+      "tagline": "地震の記憶を伝える赤煉瓦アーチ橋の遺構",
+      "description": "龍騰断橋はもとの名を魚藤坪橋といい、山線鉄道の橋として1907年に完成しました。1935年の大地震で大破し、修復が難しいため近くに新橋が造られ、旧橋は谷に壊れた姿のまま残りました。\n\n1999年の大地震でも橋脚が損傷し、2003年に県定古跡となりました。近年は緊急補強として鋼製の支えが設置されています。登らずに、安全な場所から煉瓦アーチを眺めてください。",
+      "highlights": [
+        "1907年の赤煉瓦アーチ遺構",
+        "二度の大地震の証人",
+        "旧山線の谷の風景"
+      ],
+      "access": "三義郷龍騰村。三義駅からタクシー、または車",
+      "bestSeason": "通年。春は山の緑が鮮やか",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "miaoli-nanzhuang-old-street",
+    "prefCode": "08",
+    "municipalityName": "南庄鄉",
+    "category": "美食街區",
+    "wikiTitle": "南庄老街",
+    "wikidata": "Q10907815",
+    "commonsCategory": "Nanzhuang Old Street",
+    "commonsQuery": "Nanzhuang Old Street Miaoli",
+    "lat": 24.59936111,
+    "lon": 120.99930556,
+    "name": "南庄老街",
+    "nameEn": "Nanzhuang Old Street",
+    "nameJa": "南庄老街",
+    "zh": {
+      "tagline": "桂花香與客家味縈繞的山城巷弄",
+      "description": "南庄老街位於苗栗山城，居民以客家族群為主。1935年大地震後，當地重新規劃重建，中正路兩側因此留下許多兩層樓的日式木造建築。\n\n旅客最熟悉的桂花巷，聚集了桂花釀、湯圓與客家粄食等小吃。走訪老郵局、永昌宮、乃木崎石階與洗衫坑，可在熱鬧之外看見居民的生活記憶。",
+      "highlights": [
+        "桂花巷客家小吃",
+        "乃木崎與洗衫坑",
+        "老郵局與永昌宮"
+      ],
+      "access": "可由頭份、竹南方向搭乘公車或開車前往，班次請查詢官方資訊",
+      "bestSeason": "全年皆宜，平日較不擁擠",
+      "hours": "街區全天開放；各店家營業時間不一"
+    },
+    "en": {
+      "municipalityName": "Nanzhuang Township",
+      "tagline": "Osmanthus-scented lanes in a Hakka hill town",
+      "description": "Nanzhuang Old Street lies in a largely Hakka hill town in Miaoli. After the great earthquake of 1935 the settlement was replanned and rebuilt, leaving many two-storey Japanese-style wooden buildings along Zhongzheng Road.\n\nVisitors know it best for Osmanthus Lane, lined with osmanthus syrup, rice balls and Hakka rice cakes. The old post office, Yongchang Temple, Nogizaka steps and communal washing channel show local life beyond the bustle.",
+      "highlights": [
+        "Hakka snacks on Osmanthus Lane",
+        "Nogizaka steps and washing channel",
+        "Old post office and Yongchang Temple"
+      ],
+      "access": "By bus or car from the Toufen and Zhunan area; check official information for services",
+      "bestSeason": "All year; weekdays are less crowded",
+      "hours": "Streets always open; shop hours vary"
+    },
+    "ja": {
+      "municipalityName": "南庄郷",
+      "tagline": "金木犀が香る客家の山里の路地",
+      "description": "南庄老街は苗栗の山里にあり、住民の多くは客家の人々です。1935年の大地震の後に町が計画的に再建され、中正路沿いには二階建ての日本式木造建築が多く残りました。\n\n特に有名な桂花巷には、金木犀のシロップや団子、客家の餅菓子などの店が並びます。旧郵便局、永昌宮、乃木崎の石段、洗い場の洗衫坑を巡れば、暮らしの記憶にも触れられます。",
+      "highlights": [
+        "桂花巷の客家グルメ",
+        "乃木崎と洗衫坑",
+        "旧郵便局と永昌宮"
+      ],
+      "access": "頭份・竹南方面からバスまたは車。便は公式情報を確認",
+      "bestSeason": "通年。平日は比較的空いています",
+      "hours": "街路は終日開放、店舗により異なります"
+    }
+  },
+  {
+    "id": "miaoli-taian-hot-springs",
+    "prefCode": "08",
+    "municipalityName": "泰安鄉",
+    "category": "溫泉療癒",
+    "wikiTitle": "泰安溫泉",
+    "wikidata": "Q11144931",
+    "commonsCategory": "Tai'an Hot Spring",
+    "commonsQuery": "Tai'an Hot Spring Miaoli",
+    "lat": 24.471944,
+    "lon": 120.9769444,
+    "name": "泰安溫泉",
+    "nameEn": "Tai'an Hot Springs",
+    "nameJa": "泰安温泉",
+    "zh": {
+      "tagline": "泰雅山谷中的百年溫泉鄉",
+      "description": "泰安溫泉位於錦水村山谷，相傳最早由當地泰雅族人發現。1910年日治政府在此設立警察療養所，當時稱為上島溫泉，之後又曾名虎山溫泉，1978年才改為今名。\n\n如今溪谷沿線設有溫泉旅宿，適合放慢步調，在群山環抱中泡湯休息。可安排一晚住宿，兼賞山林溪谷景色；若遇豪雨或颱風，行前請先確認路況。",
+      "highlights": [
+        "群山環抱的溫泉",
+        "泰雅族聚落文化",
+        "溪谷山林景觀"
+      ],
+      "access": "位於泰安鄉錦水村，建議自行開車，或洽住宿業者詢問接駁",
+      "bestSeason": "秋、冬季最適合泡湯",
+      "hours": "各溫泉業者營業時間不一，請事先洽詢"
+    },
+    "en": {
+      "municipalityName": "Tai'an Township",
+      "tagline": "A century-old spa valley in Atayal country",
+      "description": "Set in a valley at Jinshui Village, these springs are said to have been first found by local Atayal people. A police sanatorium opened here in 1910 under the name Ueshima; later called Hushan, the springs took their present name in 1978.\n\nHot spring lodgings now line the valley, inviting a slow soak among the mountains. Stay overnight to enjoy the forest and river scenery, and check road conditions before travelling after heavy rain or typhoons.",
+      "highlights": [
+        "Hot springs ringed by mountains",
+        "Atayal culture",
+        "River valley and forest scenery"
+      ],
+      "access": "In Jinshui Village; best by car, or ask your lodging about transfers",
+      "bestSeason": "Autumn and winter for bathing",
+      "hours": "Hours vary by hot spring operator; enquire ahead"
+    },
+    "ja": {
+      "municipalityName": "泰安郷",
+      "tagline": "タイヤル族の谷に湧く百年の温泉郷",
+      "description": "泰安温泉は錦水村の谷にあり、最初に見つけたのは地元のタイヤル族と伝えられます。1910年に警察療養所が置かれ、当時は上島温泉と呼ばれました。その後の虎山温泉を経て、1978年に現在の名となりました。\n\n今は渓谷沿いに温泉宿があり、山々に囲まれてゆったり湯に浸かれます。一泊して森や渓谷の景色も楽しみましょう。大雨や台風の後は、出発前に道路状況をご確認ください。",
+      "highlights": [
+        "山々に囲まれた温泉",
+        "タイヤル族の文化",
+        "渓谷と森の風景"
+      ],
+      "access": "泰安郷錦水村。車が便利、送迎は宿泊施設に要確認",
+      "bestSeason": "入浴に最適な秋と冬",
+      "hours": "温泉施設により異なるため事前に要確認"
+    }
+  },
+  {
+    "id": "miaoli-baishatun-gongtian-temple",
+    "prefCode": "08",
+    "municipalityName": "通霄鎮",
+    "category": "歷史文化",
+    "wikiTitle": "白沙屯拱天宮",
+    "wikidata": "Q15913457",
+    "commonsCategory": "Baishatun Gong Tian Temple",
+    "commonsQuery": "Baishatun Mazu pilgrimage",
+    "lat": 24.571483,
+    "lon": 120.709122,
+    "name": "白沙屯拱天宮",
+    "nameEn": "Baishatun Gongtian Temple",
+    "nameJa": "白沙屯拱天宮",
+    "zh": {
+      "tagline": "徒步進香聞名全臺的海濱媽祖廟",
+      "description": "白沙屯拱天宮座落於通霄海濱，1863年由居民集資建成，主祀天上聖母。每年前往北港朝天宮的徒步進香規模盛大，已列為國家重要民俗文化資產。\n\n進香沒有固定路線與日期，隨媽祖鑾轎行進的方式極具特色。平日造訪則可安靜參拜，感受漁村信仰與海岸生活的緊密連結；若想參與進香，請留意廟方公告。",
+      "highlights": [
+        "1863年建成的媽祖廟",
+        "白沙屯媽祖徒步進香",
+        "海濱聚落風情"
+      ],
+      "access": "自台鐵白沙屯站步行可達",
+      "bestSeason": "全年皆宜；進香日期每年由廟方公布",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Tongxiao Township",
+      "tagline": "A seaside Mazu temple famed for its walking pilgrimage",
+      "description": "Built by residents in 1863, this temple on the Tongxiao coast is dedicated to the sea goddess Mazu. Its annual walking pilgrimage to Chaotian Temple in Beigang draws huge crowds and is recognised as an important national folk tradition.\n\nThe pilgrimage has no fixed route or dates, and followers walk where the goddess's palanquin leads. On ordinary days the temple is a calm place to sense how faith and coastal life intertwine; watch temple notices if you hope to join.",
+      "highlights": [
+        "Mazu temple completed in 1863",
+        "Baishatun Mazu walking pilgrimage",
+        "Seaside village atmosphere"
+      ],
+      "access": "Within walking distance of TRA Baishatun Station",
+      "bestSeason": "All year; the temple announces pilgrimage dates annually",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "通霄鎮",
+      "tagline": "徒歩巡礼で名高い海辺の媽祖廟",
+      "description": "白沙屯拱天宮は通霄の海辺にあり、1863年に住民の寄付で建てられた媽祖廟です。雲林の北港朝天宮まで歩く毎年の巡礼には大勢の信徒が集まり、国の重要な民俗文化資産に指定されています。\n\n巡礼には決まった道順も日程もなく、媽祖の神輿が進むままに歩くのが特徴です。普段は静かに参拝でき、海辺の暮らしと信仰の結びつきを感じられます。参加希望の方は廟の発表をご確認ください。",
+      "highlights": [
+        "1863年完成の媽祖廟",
+        "白沙屯媽祖の徒歩巡礼",
+        "海辺の集落の風情"
+      ],
+      "access": "台鉄白沙屯駅から徒歩圏内",
+      "bestSeason": "通年。巡礼の日程は毎年廟が発表",
+      "hours": "公式案内をご確認ください"
+    }
+  },
+  {
+    "id": "miaoli-hakka-round-house",
+    "prefCode": "08",
+    "municipalityName": "後龍鎮",
+    "category": "城市地標",
+    "wikiTitle": "苗栗客家圓樓",
+    "wikidata": "Q19852393",
+    "commonsCategory": "Hakka Round House",
+    "commonsQuery": "Hakka Round House Miaoli",
+    "lat": 24.603428,
+    "lon": 120.823371,
+    "name": "苗栗客家圓樓",
+    "nameEn": "Miaoli Hakka Round House",
+    "nameJa": "苗栗客家円楼",
+    "zh": {
+      "tagline": "高鐵苗栗站旁的圓形客家地標",
+      "description": "苗栗客家圓樓位於高鐵苗栗站特定區，2014年啟用，外觀取材自福建土樓。建築直徑約40公尺，三層樓環繞中央挑高空間，頂部以透光薄膜引入自然光。\n\n館內以客家文化為主題，規劃表演舞台與戲曲、音樂等展示空間。鄰近高鐵站，適合作為認識苗栗的第一站，也能在圓樓外散步，欣賞獨特的環形建築。",
+      "highlights": [
+        "仿福建土樓的圓形建築",
+        "透光薄膜屋頂",
+        "客家戲曲與音樂展示"
+      ],
+      "access": "位於高鐵苗栗站特定區，自高鐵苗栗站步行可達",
+      "bestSeason": "全年皆宜",
+      "hours": "依官方公告"
+    },
+    "en": {
+      "municipalityName": "Houlong Township",
+      "tagline": "A circular Hakka landmark by the high-speed rail",
+      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nInside, Hakka culture is presented through a performance stage and displays on opera and music. Close to the station, it makes a good first stop in Miaoli, and a walk outside shows off its unusual ring-shaped form.",
+      "highlights": [
+        "Round design inspired by Fujian tulou",
+        "Translucent membrane roof",
+        "Hakka opera and music displays"
+      ],
+      "access": "Within walking distance of HSR Miaoli Station",
+      "bestSeason": "All year",
+      "hours": "Check official notice"
+    },
+    "ja": {
+      "municipalityName": "後龍鎮",
+      "tagline": "高鉄苗栗駅そばに立つ円形の客家ランドマーク",
+      "description": "苗栗客家円楼は高鉄苗栗駅の特定区にあり、2014年に開館しました。福建の土楼を手本にした直径約40メートルの建物で、三層の回廊が吹き抜けを囲み、膜屋根から自然光が差し込みます。\n\n館内は客家文化をテーマに、舞台や伝統劇、音楽などの展示空間を設けています。駅に近く、苗栗観光の最初の一歩に最適です。外を歩いて独特の円形建築も眺めてみましょう。",
+      "highlights": [
+        "福建土楼を模した円形建築",
+        "光を通す膜屋根",
+        "客家の伝統劇と音楽の展示"
+      ],
+      "access": "高鉄苗栗駅から徒歩圏内",
+      "bestSeason": "通年",
+      "hours": "公式案内をご確認ください"
+    }
+  }
+]
