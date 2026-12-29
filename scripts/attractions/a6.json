@@ -21,9 +21,9 @@
         "更新頻繁的展覽活動",
         "港邊黃昏散步"
       ],
-      "access": "可搭高雄捷運橘線至鹽埕埔站後步行前往",
+      "access": "捷運橘線鹽埕埔站1號出口步行約5分鐘，或搭輕軌至駁二大義站、駁二蓬萊站",
       "bestSeason": "10月至4月，天氣較涼爽",
-      "hours": "依官方公告"
+      "hours": "週一至週四10:00–18:00，週五至週日及國定假日10:00–20:00，除夕休館；各展覽依官方公告"
     },
     "en": {
       "municipalityName": "Yancheng District",
@@ -34,9 +34,9 @@
         "Frequently changing exhibitions",
         "Waterfront walks at dusk"
       ],
-      "access": "Walk from Yanchengpu Station on the Kaohsiung MRT Orange Line",
+      "access": "About 5 minutes on foot from Exit 1 of Yanchengpu Station (MRT Orange Line), or take the light rail to Dayi Pier-2 or Penglai Pier-2 Station",
       "bestSeason": "October to April, when it is cooler",
-      "hours": "Check official notice"
+      "hours": "Mon–Thu 10:00–18:00; Fri–Sun and national holidays 10:00–20:00; closed Lunar New Year's Eve. Check official notice for individual exhibitions"
     },
     "ja": {
       "municipalityName": "塩埕区",
@@ -47,9 +47,9 @@
         "入れ替わりの多い展覧会",
         "夕暮れの港散歩"
       ],
-      "access": "高雄メトロ・オレンジライン塩埕埔駅から徒歩",
+      "access": "MRTオレンジライン塩埕埔駅1番出口から徒歩約5分、またはライトレール駁二大義駅・駁二蓬莱駅下車",
       "bestSeason": "涼しくなる10月〜4月",
-      "hours": "公式案内をご確認ください"
+      "hours": "月〜木曜10:00〜18:00、金〜日曜・祝日10:00〜20:00、旧暦大晦日休館。各展覧会は公式案内をご確認ください"
     }
   },
   {
@@ -76,7 +76,7 @@
       ],
       "access": "臺鐵左營（舊城）站步行可達；高鐵左營站可轉乘公車或計程車",
       "bestSeason": "夏季賞蓮，秋冬適合散步",
-      "hours": "依官方公告"
+      "hours": "湖畔全天開放；龍虎塔與各廟宇依官方公告"
     },
     "en": {
       "municipalityName": "Zuoying District",
@@ -89,7 +89,7 @@
       ],
       "access": "Walk from TRA Zuoying (Jiucheng) Station, or take a bus or taxi from HSR Zuoying Station",
       "bestSeason": "Summer for lotuses; autumn and winter for walking",
-      "hours": "Check official notice"
+      "hours": "Lakeside open 24 hours; check official notice for the pagodas and temples"
     },
     "ja": {
       "municipalityName": "左営区",
@@ -102,7 +102,7 @@
       ],
       "access": "台鉄左営（旧城）駅から徒歩、高鉄左営駅からはバスまたはタクシー",
       "bestSeason": "蓮は夏、散策は秋から冬",
-      "hours": "公式案内をご確認ください"
+      "hours": "湖畔は終日開放。龍虎塔と各廟は公式案内をご確認ください"
     }
   },
   {
@@ -121,41 +121,41 @@
     "nameJa": "仏光山仏陀紀念館",
     "zh": {
       "tagline": "供奉佛牙舍利的宏偉佛教博物館",
-      "description": "佛陀紀念館占地約50公頃，由星雲法師創設，2011年落成，兼具佛寺與博物館的功能，館中供奉佛牙舍利。寬闊的中軸大道兩側寶塔排列，盡頭則是莊嚴的大佛。\n\n無論是否有宗教信仰，都能在這裡欣賞建築的氣勢，或在展廳認識佛教文化與藝術。園區腹地廣大且戶外路段較長，建議預留半天，帶上帽子與飲水，放慢腳步感受山邊的寧靜。",
+      "description": "佛陀紀念館由星雲法師創設，2011年落成，兼具佛寺與博物館的功能，館中供奉佛牙舍利。寬闊的中軸大道兩側寶塔排列，盡頭則是莊嚴的大佛。\n\n無論是否有宗教信仰，都能在這裡欣賞建築的氣勢，或在展廳認識佛教文化與藝術。園區腹地廣大且戶外路段較長，建議預留半天，帶上帽子與飲水，放慢腳步感受山邊的寧靜。",
       "highlights": [
         "中軸大道與兩側寶塔",
         "莊嚴大佛",
         "佛教文化展覽"
       ],
-      "access": "可由高鐵左營站轉乘客運前往，班次請查詢官方資訊",
+      "access": "高鐵左營站搭高雄客運「哈佛快線」，約30分鐘",
       "bestSeason": "11月至3月，日曬較溫和",
-      "hours": "依官方公告"
+      "hours": "週一、週三至週五09:00–18:00，週六、週日09:00–19:00，週二休館；特殊開館日依官方公告"
     },
     "en": {
       "municipalityName": "Dashu District",
       "tagline": "A monumental museum housing a Buddha tooth relic",
-      "description": "Founded by Venerable Master Hsing Yun and completed in 2011, this 50-hectare complex is both temple and museum, enshrining a tooth relic of the Buddha. Pagodas line a broad central avenue that leads to a towering Buddha.\n\nVisitors of any faith can admire the scale of the architecture and learn about Buddhist art and culture in the galleries. The grounds are large and exposed, so allow half a day and bring a hat and water.",
+      "description": "Founded by Venerable Master Hsing Yun and completed in 2011, this complex is both temple and museum, enshrining a tooth relic of the Buddha. Pagodas line a broad central avenue that leads to a towering Buddha.\n\nVisitors of any faith can admire the scale of the architecture and learn about Buddhist art and culture in the galleries. The grounds are large and exposed, so allow half a day and bring a hat and water.",
       "highlights": [
         "Central avenue lined with pagodas",
         "The great seated Buddha",
         "Exhibitions on Buddhist culture"
       ],
-      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "access": "Take the Kaohsiung Bus \"Ha-Fo Express\" from HSR Zuoying Station, about 30 minutes",
       "bestSeason": "November to March, when the sun is gentler",
-      "hours": "Check official notice"
+      "hours": "Mon and Wed–Fri 09:00–18:00; Sat and Sun 09:00–19:00; closed Tue. Check official notice for special openings"
     },
     "ja": {
       "municipalityName": "大樹区",
       "tagline": "仏牙舎利をまつる壮大な仏教博物館",
-      "description": "星雲大師が創設し、2011年に完成した約50ヘクタールの施設です。寺院と博物館を兼ね、仏牙舎利をまつっています。塔が並ぶ広い参道の先には、荘厳な大仏がそびえます。\n\n信仰を問わず、建築の迫力を味わい、展示室で仏教の文化と芸術に触れられます。敷地が広く屋外を歩く距離も長いので、帽子と飲み物を用意し、半日ほどかけてゆっくり巡りましょう。",
+      "description": "星雲大師が創設し、2011年に完成した施設です。寺院と博物館を兼ね、仏牙舎利をまつっています。塔が並ぶ広い参道の先には、荘厳な大仏がそびえます。\n\n信仰を問わず、建築の迫力を味わい、展示室で仏教の文化と芸術に触れられます。敷地が広く屋外を歩く距離も長いので、帽子と飲み物を用意し、半日ほどかけてゆっくり巡りましょう。",
       "highlights": [
         "塔が並ぶ中央の参道",
         "荘厳な大仏",
         "仏教文化の展示"
       ],
-      "access": "高鉄左営駅からバス。時刻は公式案内で確認",
+      "access": "高鉄左営駅から高雄客運「哈佛快線」バスで約30分",
       "bestSeason": "日差しが和らぐ11月〜3月",
-      "hours": "公式案内をご確認ください"
+      "hours": "月・水〜金曜9:00〜18:00、土日9:00〜19:00、火曜休館。特別開館日は公式案内をご確認ください"
     }
   },
   {
@@ -174,7 +174,7 @@
     "nameJa": "旗後灯台（高雄灯台）",
     "zh": {
       "tagline": "旗津山頂俯瞰高雄港的白色燈塔",
-      "description": "旗後燈塔又稱高雄燈塔，矗立在旗津島北端的旗後山頂，是高雄市定古蹟。登上山頭，一側是船隻進出的高雄港，另一側則是開闊的臺灣海峽，港都地勢一目了然。\n\n旗津原是與本島相連的沙洲，1967年因開闢第二港口才成為島嶼。參觀燈塔之後，可以下山逛老街、嚐海鮮，再到海邊吹風，把山、港、海一次收進半日行程。",
+      "description": "旗後燈塔又稱高雄燈塔，矗立在旗津島北端的旗後山頂，是高雄市定古蹟。登上山頭，一側是船隻進出的高雄港，另一側則是開闊的臺灣海峽，港都地勢一目了然。\n\n旗津原是與本島相連的沙洲，第二港口於1967年動工、1975年完工後才成為島嶼。參觀燈塔之後，可以下山逛老街、嚐海鮮，再到海邊吹風，把山、港、海一次收進半日行程。",
       "highlights": [
         "市定古蹟燈塔",
         "高雄港與市區全景",
@@ -182,12 +182,12 @@
       ],
       "access": "由鼓山輪渡站搭渡輪至旗津，再步行上山",
       "bestSeason": "10月至4月，傍晚景色尤佳",
-      "hours": "依官方公告"
+      "hours": "每日10:00–21:00；異動依官方公告"
     },
     "en": {
       "municipalityName": "Cijin District",
       "tagline": "A white lighthouse watching over Kaohsiung Harbour",
-      "description": "Also called Kaohsiung Lighthouse, this city-listed monument crowns Cihou Hill at the northern end of Cijin. Ships slip in and out of the harbour on one side, while the Taiwan Strait opens out on the other.\n\nCijin was once a sandbar joined to the mainland and became an island only in 1967, when a second harbour entrance was cut. After the lighthouse, head down for the old street, seafood and a breezy beach.",
+      "description": "Also called Kaohsiung Lighthouse, this city-listed monument crowns Cihou Hill at the northern end of Cijin. Ships slip in and out of the harbour on one side, while the Taiwan Strait opens out on the other.\n\nCijin was once a sandbar joined to the mainland and became an island only when a second harbour entrance, begun in 1967, was completed in 1975. After the lighthouse, head down for the old street, seafood and a breezy beach.",
       "highlights": [
         "City-listed historic lighthouse",
         "Panorama of harbour and city",
@@ -195,12 +195,12 @@
       ],
       "access": "Take the ferry from Gushan Ferry Pier to Cijin, then walk uphill",
       "bestSeason": "October to April, especially late afternoon",
-      "hours": "Check official notice"
+      "hours": "Daily 10:00–21:00; check official notice for changes"
     },
     "ja": {
       "municipalityName": "旗津区",
       "tagline": "高雄港を見守る丘の上の白い灯台",
-      "description": "高雄灯台とも呼ばれ、旗津の北端にある旗後山の頂に立つ市定古跡です。片側には船が行き交う高雄港、反対側には台湾海峡が広がり、港町の地形を一望できます。\n\n旗津はもともと本島とつながる砂州で、1967年に第二港口が開かれて島になりました。見学後は丘を下り、老街や海鮮、海辺の風を楽しめば、充実した半日コースになります。",
+      "description": "高雄灯台とも呼ばれ、旗津の北端にある旗後山の頂に立つ市定古跡です。片側には船が行き交う高雄港、反対側には台湾海峡が広がり、港町の地形を一望できます。\n\n旗津はもともと本島とつながる砂州で、1967年に着工した第二港口が1975年に完成して島になりました。見学後は丘を下り、老街や海鮮、海辺の風を楽しめば、充実した半日コースになります。",
       "highlights": [
         "市定古跡の灯台",
         "港と市街の大パノラマ",
@@ -208,7 +208,7 @@
       ],
       "access": "鼓山フェリー乗り場から旗津へ渡り、徒歩で丘を登る",
       "bestSeason": "10月〜4月、特に夕方",
-      "hours": "公式案内をご確認ください"
+      "hours": "毎日10:00〜21:00。変更は公式案内をご確認ください"
     }
   },
   {
@@ -227,7 +227,7 @@
     "nameJa": "打狗英国領事館文化園区",
     "zh": {
       "tagline": "山海之間的清代西式紅磚建築",
-      "description": "園區由山下的領事館、山上的領事官邸與串連兩者的登山古道組成，見證清治時期英國在打狗的外交往來，也是臺灣現存年代久遠的西式建築群。\n\n長年以來，山上的官邸曾被誤認為領事館，直到近年考證才恢復正名。沿著古道拾級而上，紅磚拱廊外就是高雄港與海峽，夕陽時分格外迷人，適合細讀歷史，也適合靜靜看船。",
+      "description": "園區由山下的領事館、山上的領事官邸與串連兩者的登山古道組成，1879年完工，見證清治時期英國在打狗的外交往來，2019年指定為國定古蹟，也是臺灣現存年代久遠的西式建築群。\n\n長年以來，山上的官邸曾被誤認為領事館，直到近年考證才恢復正名。沿著古道拾級而上，紅磚拱廊外就是高雄港與海峽，夕陽時分格外迷人，適合細讀歷史，也適合靜靜看船。",
       "highlights": [
         "紅磚拱廊的領事官邸",
         "連結山上山下的古道",
@@ -235,12 +235,12 @@
       ],
       "access": "可由捷運哈瑪星站轉乘公車或步行前往",
       "bestSeason": "10月至4月的傍晚",
-      "hours": "依官方公告"
+      "hours": "平日10:00–19:00，週六、週日及國定假日09:00–19:00（最後入園18:30）；週三休園，遇國定假日照常開放"
     },
     "en": {
       "municipalityName": "Gushan District",
       "tagline": "Red-brick treaty-port history above the harbour",
-      "description": "The site combines a consulate at the foot of the hill, the consul's residence above and the old trail linking them. It recalls Britain's diplomatic presence in Qing-era Takow and is among Taiwan's oldest surviving Western-style architecture.\n\nFor decades the hilltop residence was mistaken for the consulate itself, until research restored the proper names. Climb the old path to brick arcades overlooking the harbour and strait, at their loveliest around sunset.",
+      "description": "The site combines a consulate at the foot of the hill, the consul's residence above and the old trail linking them. Completed in 1879 and made a national monument in 2019, it recalls Britain's diplomatic presence in Qing-era Takow and is among Taiwan's oldest surviving Western-style architecture.\n\nFor decades the hilltop residence was mistaken for the consulate itself, until research restored the proper names. Climb the old path to brick arcades overlooking the harbour and strait, at their loveliest around sunset.",
       "highlights": [
         "Consul's residence with brick arcades",
         "Historic hillside trail",
@@ -248,12 +248,12 @@
       ],
       "access": "Walk or take a bus from Hamasen MRT Station",
       "bestSeason": "Late afternoons from October to April",
-      "hours": "Check official notice"
+      "hours": "Weekdays 10:00–19:00; Sat, Sun and national holidays 09:00–19:00 (last entry 18:30); closed Wed unless a national holiday"
     },
     "ja": {
       "municipalityName": "鼓山区",
       "tagline": "港を見下ろす赤れんがの洋館",
-      "description": "麓の領事館、丘の上の領事官邸、両者を結ぶ古道からなる文化園区です。清代の打狗におけるイギリスの外交活動を伝え、台湾に現存する洋風建築の中でも特に古いものの一つです。\n\n丘の上の官邸は長年、領事館と誤解されていましたが、研究により本来の名称に戻されました。古道を上ると、赤れんがのアーチ越しに港と海峡が広がり、夕暮れはとりわけ魅力的です。",
+      "description": "麓の領事館、丘の上の領事官邸、両者を結ぶ古道からなる文化園区です。1879年に完成し、2019年に国定古跡となりました。清代の打狗におけるイギリスの外交活動を伝え、台湾に現存する洋風建築の中でも特に古いものの一つです。\n\n丘の上の官邸は長年、領事館と誤解されていましたが、研究により本来の名称に戻されました。古道を上ると、赤れんがのアーチ越しに港と海峡が広がり、夕暮れはとりわけ魅力的です。",
       "highlights": [
         "赤れんがアーチの領事官邸",
         "丘を結ぶ古道",
@@ -261,7 +261,7 @@
       ],
       "access": "MRT哈瑪星駅から徒歩またはバス",
       "bestSeason": "10月〜4月の夕方",
-      "hours": "公式案内をご確認ください"
+      "hours": "平日10:00〜19:00、土日・祝日9:00〜19:00（最終入園18:30）。水曜休園（祝日は開園）"
     }
   },
   {
@@ -288,7 +288,7 @@
       ],
       "access": "高雄捷運紅線、橘線美麗島站",
       "bestSeason": "全年皆宜，雨天也適合",
-      "hours": "依官方公告"
+      "hours": "每日05:55–翌日00:25；燈光展演自2026年1月7日起暫停，恢復時間依官方公告"
     },
     "en": {
       "municipalityName": "Sinsing District",
@@ -301,7 +301,7 @@
       ],
       "access": "Formosa Boulevard Station, Kaohsiung MRT Red and Orange Lines",
       "bestSeason": "Year-round, including rainy days",
-      "hours": "Check official notice"
+      "hours": "Daily 05:55–00:25; light shows suspended since 7 January 2026, check official notice for their return"
     },
     "ja": {
       "municipalityName": "新興区",
@@ -314,7 +314,7 @@
       ],
       "access": "高雄メトロ・レッドライン／オレンジライン美麗島駅",
       "bestSeason": "一年中、雨の日にもおすすめ",
-      "hours": "公式案内をご確認ください"
+      "hours": "毎日5:55〜翌0:25。光のショーは2026年1月7日から休止、再開は公式案内をご確認ください"
     }
   },
   {
@@ -333,41 +333,41 @@
     "nameJa": "旗山老街",
     "zh": {
       "tagline": "巴洛克街屋與香蕉小鎮的甜味",
-      "description": "旗山老街指的是日治時期開闢的中山路，當時稱為「本通」。街上保留巴洛克式街屋立面，以及登錄為歷史建築的石拱圈亭仔腳，細看山牆紋飾，仍能想像小鎮昔日的繁榮。\n\n老街旁的旗山車站原是糖業鐵路旗尾線的車站，停駛後修復為熱門景點。旗山以香蕉聞名，逛累了不妨來份香蕉點心或冰品，再繞進巷弄尋找老建築。",
+      "description": "旗山老街指的是日治時期開闢的中山路，當時稱為「本通」。街上保留巴洛克式街屋立面，以及登錄為歷史建築的石拱圈亭仔腳，細看山牆紋飾，仍能想像小鎮昔日的繁榮。\n\n老街旁的旗山車站原是糖業鐵路旗尾線的車站，停駛後修復，如今作為糖鐵故事館。旗山以香蕉聞名，逛累了不妨來份香蕉點心或冰品，再繞進巷弄尋找老建築。",
       "highlights": [
         "巴洛克式街屋立面",
         "石拱圈亭仔腳",
         "修復後的旗山車站"
       ],
-      "access": "可由高鐵左營站搭乘客運至旗山，再步行前往",
+      "access": "高鐵左營站搭高雄客運E01至旗山轉運站，步行約5分鐘",
       "bestSeason": "10月至4月；週末人潮較多",
-      "hours": "依官方公告"
+      "hours": "老街各店營業時間不同；旗山車站（糖鐵故事館）平日10:00–18:00、假日10:00–19:00，週二休館"
     },
     "en": {
       "municipalityName": "Qishan District",
       "tagline": "Baroque façades in Taiwan's banana town",
-      "description": "The old street is Zhongshan Road, laid out in the Japanese era as the town's main avenue. It keeps its Baroque-style shopfronts and a listed row of stone-arched walkways, whose decorated gables recall years of prosperity.\n\nBeside it stands Qishan Station, once a stop on the Qiwei sugar railway line and now a restored landmark. The town is known for bananas, so try a banana snack or ice dessert before exploring the lanes.",
+      "description": "The old street is Zhongshan Road, laid out in the Japanese era as the town's main avenue. It keeps its Baroque-style shopfronts and a listed row of stone-arched walkways, whose decorated gables recall years of prosperity.\n\nBeside it stands Qishan Station, once a stop on the Qiwei sugar railway line now restored as a small sugar-railway museum. The town is known for bananas, so try a banana snack or ice dessert before exploring the lanes.",
       "highlights": [
         "Baroque-style shopfronts",
         "Stone-arched arcades",
         "Restored Qishan Station"
       ],
-      "access": "Take a bus from HSR Zuoying Station to Qishan, then walk",
+      "access": "Kaohsiung Bus E01 from HSR Zuoying Station to Qishan Bus Station, then about 5 minutes on foot",
       "bestSeason": "October to April; weekends are busy",
-      "hours": "Check official notice"
+      "hours": "Shop hours vary; Qishan Station museum: weekdays 10:00–18:00, weekends and holidays 10:00–19:00, closed Tue"
     },
     "ja": {
       "municipalityName": "旗山区",
       "tagline": "バロック風の街並みが残るバナナの町",
-      "description": "日本統治時代に「本通り」として開かれた中山路が、現在の旗山老街です。バロック風の装飾を持つ町家や、歴史建築に登録された石造アーチの歩廊が残り、かつての繁栄を伝えます。\n\nそばに立つ旗山駅は、製糖鉄道旗尾線の駅だった建物で、廃止後に修復され人気の見どころになりました。バナナの産地らしいお菓子や氷を味わいながら、路地歩きも楽しめます。",
+      "description": "日本統治時代に「本通り」として開かれた中山路が、現在の旗山老街です。バロック風の装飾を持つ町家や、歴史建築に登録された石造アーチの歩廊が残り、かつての繁栄を伝えます。\n\nそばに立つ旗山駅は、製糖鉄道旗尾線の駅だった建物で、廃止後に修復され、現在は糖鉄故事館として公開されています。バナナの産地らしいお菓子や氷を味わいながら、路地歩きも楽しめます。",
       "highlights": [
         "バロック風の町家",
         "石造アーチの歩廊",
         "修復された旗山駅"
       ],
-      "access": "高鉄左営駅からバスで旗山へ、下車後徒歩",
+      "access": "高鉄左営駅から高雄客運バスE01で旗山転運站へ、下車後徒歩約5分",
       "bestSeason": "10月〜4月。週末は混雑",
-      "hours": "公式案内をご確認ください"
+      "hours": "営業時間は店により異なる。旗山駅（糖鉄故事館）は平日10:00〜18:00、休日10:00〜19:00、火曜休館"
     }
   },
   {
@@ -392,9 +392,9 @@
         "四座室內表演廳院",
         "戶外劇場與公園草坪"
       ],
-      "access": "高雄捷運橘線衛武營站步行可達",
+      "access": "捷運橘線衛武營站6號出口旁",
       "bestSeason": "全年皆宜，傍晚最舒適",
-      "hours": "依官方公告"
+      "hours": "每日11:00開館，閉館時間依官方公告"
     },
     "en": {
       "municipalityName": "Fengshan District",
@@ -405,9 +405,9 @@
         "Four indoor performance halls",
         "Outdoor theatre and park lawns"
       ],
-      "access": "Walk from Weiwuying Station on the Kaohsiung MRT Orange Line",
+      "access": "Beside Exit 6 of Weiwuying Station on the MRT Orange Line",
       "bestSeason": "Year-round; most pleasant towards evening",
-      "hours": "Check official notice"
+      "hours": "Opens daily at 11:00; check official notice for closing time"
     },
     "ja": {
       "municipalityName": "鳳山区",
@@ -418,9 +418,9 @@
         "4つの屋内ホール",
         "野外劇場と芝生"
       ],
-      "access": "高雄メトロ・オレンジライン衛武営駅から徒歩",
+      "access": "MRTオレンジライン衛武営駅6番出口すぐ",
       "bestSeason": "一年中。夕方が特に快適",
-      "hours": "公式案内をご確認ください"
+      "hours": "毎日11:00開館。閉館時間は公式案内をご確認ください"
     }
   },
   {
@@ -445,9 +445,9 @@
         "刺激與親子設施兼備",
         "鄰近購物與住宿設施"
       ],
-      "access": "可由高鐵左營站轉乘公車前往，班次請查詢官方資訊",
+      "access": "高鐵左營站轉乘義大客運8501，約30分鐘",
       "bestSeason": "10月至4月的平日",
-      "hours": "依官方公告"
+      "hours": "每日09:00–17:30；延長營業與異動依官方公告"
     },
     "en": {
       "municipalityName": "Dashu District",
@@ -458,9 +458,9 @@
         "Thrill rides and family attractions",
         "Shopping and hotels nearby"
       ],
-      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "access": "E-DA Bus 8501 from HSR Zuoying Station, about 30 minutes",
       "bestSeason": "Weekdays from October to April",
-      "hours": "Check official notice"
+      "hours": "Daily 09:00–17:30; check official notice for extended hours and changes"
     },
     "ja": {
       "municipalityName": "大樹区",
@@ -471,9 +471,9 @@
         "絶叫系から家族向けまで",
         "買い物・宿泊施設が隣接"
       ],
-      "access": "高鉄左営駅からバス。時刻は公式案内で確認",
+      "access": "高鉄左営駅から義大客運バス8501で約30分",
       "bestSeason": "10月〜4月の平日",
-      "hours": "公式案内をご確認ください"
+      "hours": "毎日9:00〜17:30。延長営業や変更は公式案内をご確認ください"
     }
   },
   {
@@ -498,9 +498,9 @@
         "熱帶林與石灰岩地形",
         "墾丁大街夜間市集"
       ],
-      "access": "可由高鐵左營站搭墾丁快線前往",
+      "access": "高鐵左營站搭墾丁快線（9189）前往",
       "bestSeason": "4月至6月、9月至11月",
-      "hours": "依官方公告"
+      "hours": "園區內各景點開放時間不同，依官方公告"
     },
     "en": {
       "municipalityName": "Hengchun Township",
@@ -511,9 +511,9 @@
         "Tropical forest and limestone landforms",
         "Kenting Street after dark"
       ],
-      "access": "Take the Kenting Express bus from HSR Zuoying Station",
+      "access": "Take the Kenting Express (9189) from HSR Zuoying Station",
       "bestSeason": "April to June and September to November",
-      "hours": "Check official notice"
+      "hours": "Hours vary by site within the park; check official notice"
     },
     "ja": {
       "municipalityName": "恒春鎮",
@@ -524,9 +524,9 @@
         "熱帯林と石灰岩地形",
         "夜の墾丁大街"
       ],
-      "access": "高鉄左営駅から墾丁快線バス",
+      "access": "高鉄左営駅から墾丁快線バス（9189）",
       "bestSeason": "4月〜6月、9月〜11月",
-      "hours": "公式案内をご確認ください"
+      "hours": "園内の各スポットにより異なる。公式案内をご確認ください"
     }
   },
   {
@@ -545,7 +545,7 @@
     "nameJa": "鵝鑾鼻灯台",
     "zh": {
       "tagline": "守望巴士海峽的南端白塔",
-      "description": "鵝鑾鼻燈塔最初完工於1883年，是清末沿海現代燈塔網的一環。它在1895年遭毀、1898年重建，歷經多次整修，2024年登錄為國定古蹟，是臺灣南端最具代表性的身影。\n\n白色塔身襯著草地與藍天，前方便是巴士海峽。參觀後可在周圍步道看珊瑚礁岩與海岸植物，再前往不遠的臺灣最南點地標，實際感受島嶼盡頭的遼闊。",
+      "description": "鵝鑾鼻燈塔最初完工於1883年，是清末沿海現代燈塔網的一環。它在1895年遭毀、1898年重建，歷經多次整修，2024年指定為國定古蹟，是臺灣南端最具代表性的身影。\n\n白色塔身襯著草地與藍天，前方便是巴士海峽。參觀後可在周圍步道看珊瑚礁岩與海岸植物，再前往不遠的臺灣最南點地標，實際感受島嶼盡頭的遼闊。",
       "highlights": [
         "國定古蹟白色燈塔",
         "巴士海峽海景",
@@ -553,7 +553,7 @@
       ],
       "access": "可由恆春或墾丁搭公車至鵝鑾鼻",
       "bestSeason": "10月至5月；冬季注意強風",
-      "hours": "依官方公告"
+      "hours": "燈塔：4月至10月09:00–18:00，11月至3月09:00–17:00；週一不開放，遇國定假日或連假改為收假次日"
     },
     "en": {
       "municipalityName": "Hengchun Township",
@@ -566,7 +566,7 @@
       ],
       "access": "Take a bus from Hengchun or Kenting to Eluanbi",
       "bestSeason": "October to May; expect strong winds in winter",
-      "hours": "Check official notice"
+      "hours": "Lighthouse: Apr–Oct 09:00–18:00; Nov–Mar 09:00–17:00; closed Mon, or the day after a national holiday or long weekend"
     },
     "ja": {
       "municipalityName": "恒春鎮",
@@ -579,7 +579,7 @@
       ],
       "access": "恒春または墾丁からバスで鵝鑾鼻へ",
       "bestSeason": "10月〜5月。冬は強風に注意",
-      "hours": "公式案内をご確認ください"
+      "hours": "灯台：4〜10月9:00〜18:00、11〜3月9:00〜17:00。月曜休み（祝日・連休の場合は連休明けの翌日）"
     }
   },
   {
@@ -604,9 +604,9 @@
         "臺灣水域生態展示",
         "親子海洋教育"
       ],
-      "access": "可由恆春搭公車前往，或自行開車",
+      "access": "高鐵左營站搭墾丁快線至海生館轉乘站，再轉乘墾丁街車",
       "bestSeason": "全年皆宜，暑假人潮較多",
-      "hours": "依官方公告"
+      "hours": "09:00–17:00，週二休館；寒暑假、春節及部分展館開放情形依官方公告"
     },
     "en": {
       "municipalityName": "Checheng Township",
@@ -617,9 +617,9 @@
         "Exhibits on Taiwan's waters",
         "Family-friendly marine education"
       ],
-      "access": "Take a bus from Hengchun, or drive",
+      "access": "Kenting Express from HSR Zuoying Station to the museum transfer stop, then the Kenting Street Car bus",
       "bestSeason": "Year-round; summer holidays are busy",
-      "hours": "Check official notice"
+      "hours": "09:00–17:00; closed Tue. Check official notice for school holidays, Lunar New Year and gallery closures"
     },
     "ja": {
       "municipalityName": "車城郷",
@@ -630,9 +630,9 @@
         "台湾の水域の生態展示",
         "家族で学べる海洋教育"
       ],
-      "access": "恒春からバス、または車",
+      "access": "高鉄左営駅から墾丁快線で海生館転乗站へ、墾丁街車バスに乗り換え",
       "bestSeason": "一年中。夏休みは混雑",
-      "hours": "公式案内をご確認ください"
+      "hours": "9:00〜17:00、火曜休館。夏休み・冬休み、春節、一部展示館の公開状況は公式案内をご確認ください"
     }
   },
   {
@@ -657,9 +657,9 @@
         "與海龜共游的清澈海域",
         "珊瑚礁岩洞"
       ],
-      "access": "由東港碼頭搭船前往",
+      "access": "東港碼頭搭船約25至30分鐘",
       "bestSeason": "4月至10月，出發前留意海況",
-      "hours": "依官方公告"
+      "hours": "船班與各景點開放時間依官方公告"
     },
     "en": {
       "municipalityName": "Liuqiu Township",
@@ -670,9 +670,9 @@
         "Clear water with sea turtles",
         "Coral limestone caves"
       ],
-      "access": "Take a boat from Donggang harbour",
+      "access": "About 25–30 minutes by boat from Donggang",
       "bestSeason": "April to October; check sea conditions first",
-      "hours": "Check official notice"
+      "hours": "Check official notice for boat times and individual sights"
     },
     "ja": {
       "municipalityName": "琉球郷",
@@ -683,9 +683,9 @@
         "ウミガメが暮らす澄んだ海",
         "サンゴ礁の洞窟"
       ],
-      "access": "東港の港から船で渡る",
+      "access": "東港の港から船で約25〜30分",
       "bestSeason": "4月〜10月。海況を要確認",
-      "hours": "公式案内をご確認ください"
+      "hours": "船の時刻と各スポットは公式案内をご確認ください"
     }
   },
   {
@@ -710,7 +710,7 @@
         "清代城牆遺跡",
         "老街小吃與小鎮散步"
       ],
-      "access": "由高鐵左營站搭客運至恆春轉運站，再步行前往",
+      "access": "高鐵左營站搭墾丁快線（9189）至恆春轉運站，再步行前往",
       "bestSeason": "10月至5月；冬季落山風較強",
       "hours": "依官方公告"
     },
@@ -723,7 +723,7 @@
         "Qing-era wall remains",
         "Snacks and small-town strolls"
       ],
-      "access": "Take a bus from HSR Zuoying Station to Hengchun Bus Station, then walk",
+      "access": "Kenting Express (9189) from HSR Zuoying Station to Hengchun Bus Station, then walk",
       "bestSeason": "October to May; winter winds can be strong",
       "hours": "Check official notice"
     },
@@ -736,7 +736,7 @@
         "清代の城壁跡",
         "老街の軽食と町歩き"
       ],
-      "access": "高鉄左営駅からバスで恒春バスターミナルへ、下車後徒歩",
+      "access": "高鉄左営駅から墾丁快線バス（9189）で恒春転運站へ、下車後徒歩",
       "bestSeason": "10月〜5月。冬は落山風に注意",
       "hours": "公式案内をご確認ください"
     }
@@ -757,41 +757,41 @@
     "nameJa": "四重渓温泉",
     "zh": {
       "tagline": "恆春半島山谷裡的老牌溫泉鄉",
-      "description": "四重溪溫泉位在屏東車城鄉，屬沉積岩溫泉，是恆春半島少見的溫泉鄉。聚落沿著溪谷展開，步調和熱鬧的墾丁海岸截然不同，適合想放慢腳步的旅人。\n\n當地有多家溫泉旅館，可以依喜好選擇泡湯方式。白天遊覽海生館或恆春古城，傍晚再到這裡洗去疲憊，山海行程便有了溫暖的收尾。入浴前記得補充水分，避免久泡。",
+      "description": "四重溪溫泉位在屏東車城鄉，屬鹼性碳酸氫鈉泉，日治時期與北投、陽明山、關子嶺並稱臺灣四大溫泉。聚落沿著溪谷展開，步調和熱鬧的墾丁海岸截然不同，適合想放慢腳步的旅人。\n\n當地有多家溫泉旅館，可以依喜好選擇泡湯方式。白天遊覽海生館或恆春古城，傍晚再到這裡洗去疲憊，山海行程便有了溫暖的收尾。入浴前記得補充水分，避免久泡。",
       "highlights": [
-        "沉積岩溫泉",
+        "鹼性碳酸氫鈉泉",
         "溪谷間的溫泉旅館",
         "可串連海生館與恆春"
       ],
-      "access": "由恆春或車城轉乘公車，或自行開車",
+      "access": "臺鐵枋寮站轉乘公車518，或自行開車經縣道199號；班次依官方公告",
       "bestSeason": "11月至3月",
-      "hours": "依官方公告"
+      "hours": "各溫泉業者營業時間不同，依官方公告"
     },
     "en": {
       "municipalityName": "Checheng Township",
       "tagline": "A long-loved spa village in the hills of Hengchun",
-      "description": "Sichongxi in Checheng is a sedimentary-rock hot spring and a rare spa area on the Hengchun Peninsula. The village follows a stream valley, at a pace quite unlike the busy Kenting coast.\n\nSeveral hot spring inns offer different ways to bathe. Spend the day at the marine museum or Hengchun's old town, then soak away the fatigue here in the evening. Drink water beforehand and avoid staying in too long.",
+      "description": "Sichongxi in Checheng has alkaline sodium bicarbonate springs and was ranked in the Japanese era with Beitou, Yangmingshan and Guanziling as one of Taiwan's four great hot springs. The village follows a stream valley, at a pace quite unlike the busy Kenting coast.\n\nSeveral hot spring inns offer different ways to bathe. Spend the day at the marine museum or Hengchun's old town, then soak away the fatigue here in the evening. Drink water beforehand and avoid staying in too long.",
       "highlights": [
-        "Sedimentary-rock hot spring",
+        "Alkaline sodium bicarbonate springs",
         "Inns along the valley",
         "Easy to pair with Hengchun"
       ],
-      "access": "Take a bus from Hengchun or Checheng, or drive",
+      "access": "Bus 518 from TRA Fangliao Station, or drive via County Road 199; check official schedules",
       "bestSeason": "November to March",
-      "hours": "Check official notice"
+      "hours": "Hours vary by hot spring inn; check official notice"
     },
     "ja": {
       "municipalityName": "車城郷",
       "tagline": "恒春半島の谷あいに湧く老舗温泉郷",
-      "description": "屏東県車城郷にある堆積岩由来の温泉で、恒春半島では貴重な温泉郷です。集落は渓谷に沿って広がり、にぎやかな墾丁の海岸とは対照的なゆったりした時間が流れます。\n\n温泉旅館が数軒あり、好みの入浴スタイルを選べます。昼は海洋生物博物館や恒春古城を巡り、夕方はここで疲れを癒やすのがおすすめです。入浴前は水分を補給し、長湯は控えましょう。",
+      "description": "屏東県車城郷にあるアルカリ性の炭酸水素ナトリウム泉で、日本統治時代には北投、陽明山、関子嶺と並ぶ台湾四大温泉に数えられました。集落は渓谷に沿って広がり、にぎやかな墾丁の海岸とは対照的なゆったりした時間が流れます。\n\n温泉旅館が数軒あり、好みの入浴スタイルを選べます。昼は海洋生物博物館や恒春古城を巡り、夕方はここで疲れを癒やすのがおすすめです。入浴前は水分を補給し、長湯は控えましょう。",
       "highlights": [
-        "堆積岩由来の温泉",
+        "アルカリ性の炭酸水素ナトリウム泉",
         "渓谷沿いの温泉旅館",
         "恒春観光と組み合わせやすい"
       ],
-      "access": "恒春または車城からバス、または車",
+      "access": "台鉄枋寮駅からバス518、または車で県道199号経由。時刻は公式案内を確認",
       "bestSeason": "11月〜3月",
-      "hours": "公式案内をご確認ください"
+      "hours": "営業時間は施設により異なる。公式案内をご確認ください"
     }
   },
   {
@@ -816,7 +816,7 @@
         "環灣自行車道",
         "大鵬灣橋夕照"
       ],
-      "access": "由東港市區轉乘公車或計程車，亦可開車前往",
+      "access": "由東港轉運站搭台灣好行大鵬灣琉球線至大鵬灣遊客中心，亦可開車前往",
       "bestSeason": "10月至4月，傍晚尤佳",
       "hours": "依官方公告"
     },
@@ -829,7 +829,7 @@
         "Bayside cycling route",
         "Sunset by Dapeng Bay Bridge"
       ],
-      "access": "Take a bus or taxi from central Donggang, or drive",
+      "access": "Taiwan Tourist Shuttle Dapeng Bay–Liuqiu Line from Donggang Bus Station to the visitor center, or drive",
       "bestSeason": "October to April, especially towards evening",
       "hours": "Check official notice"
     },
@@ -842,7 +842,7 @@
         "湾沿いの自転車道",
         "大鵬湾大橋の夕景"
       ],
-      "access": "東港市街からバスまたはタクシー、もしくは車",
+      "access": "東港転運站から台湾好行の大鵬湾琉球線で大鵬湾遊客中心へ、または車",
       "bestSeason": "10月〜4月、特に夕方",
       "hours": "公式案内をご確認ください"
     }
@@ -869,9 +869,9 @@
         "崖上俯瞰碧海",
         "傳統潮汐漁法"
       ],
-      "access": "由馬公搭船或飛機至七美，再租車前往",
+      "access": "馬公搭船（部分船班僅旺季行駛）或搭飛機至七美，亦有高雄航班；島上可租機車前往",
       "bestSeason": "4月至9月，配合退潮時段",
-      "hours": "依官方公告"
+      "hours": "全天開放；請先查詢當日退潮時間"
     },
     "en": {
       "municipalityName": "Qimei Township",
@@ -882,9 +882,9 @@
         "Clifftop sea views",
         "Traditional tidal fishing"
       ],
-      "access": "Take a boat or flight from Magong to Qimei, then rent a vehicle",
+      "access": "Boat (some services run only in high season) or flight from Magong to Qimei, or fly from Kaohsiung; rent a scooter on the island",
       "bestSeason": "April to September, around low tide",
-      "hours": "Check official notice"
+      "hours": "Open 24 hours; check the day's low tide first"
     },
     "ja": {
       "municipalityName": "七美郷",
@@ -895,9 +895,9 @@
         "崖上からの海景",
         "潮汐を使う伝統漁法"
       ],
-      "access": "馬公から船または飛行機で七美へ、島内はレンタル車両で移動",
+      "access": "馬公から船（一部は繁忙期のみ）か飛行機で七美へ。高雄からの便もあり。島内はレンタルバイクが便利",
       "bestSeason": "4月〜9月の干潮時",
-      "hours": "公式案内をご確認ください"
+      "hours": "終日開放。当日の干潮時刻を事前にご確認ください"
     }
   },
   {
@@ -922,9 +922,9 @@
         "沈有容石碑的歷史",
         "精緻木雕與石雕"
       ],
-      "access": "位於馬公市區，可由馬公港步行前往",
+      "access": "馬公市正義街，可由馬公港步行前往",
       "bestSeason": "全年皆宜，春秋較舒適",
-      "hours": "依官方公告"
+      "hours": "每日07:00起開放，關閉時間依官方公告"
     },
     "en": {
       "municipalityName": "Magong City",
@@ -935,9 +935,9 @@
         "The Shen Yourong tablet",
         "Fine wood and stone carving"
       ],
-      "access": "In central Magong, within walking distance of the harbour",
+      "access": "Zhengyi Street, Magong; walkable from Magong Harbour",
       "bestSeason": "Year-round; spring and autumn are comfortable",
-      "hours": "Check official notice"
+      "hours": "Opens daily at 07:00; check official notice for closing time"
     },
     "ja": {
       "municipalityName": "馬公市",
@@ -948,9 +948,9 @@
         "沈有容の石碑",
         "精緻な木彫と石彫"
       ],
-      "access": "馬公市街にあり、馬公港から徒歩圏内",
+      "access": "馬公市正義街。馬公港から徒歩",
       "bestSeason": "一年中。春と秋が快適",
-      "hours": "公式案内をご確認ください"
+      "hours": "毎日7:00開門。閉門時間は公式案内をご確認ください"
     }
   },
   {
@@ -969,41 +969,41 @@
     "nameJa": "吉貝嶼",
     "zh": {
       "tagline": "北海金色沙灘與水上活動天堂",
-      "description": "吉貝嶼是澎湖群島北海地區最大的島嶼，行政上屬白沙鄉。島名源自舊稱「嘉貝嶼」，形容島形宛如漂浮海面的螺貝；南端伸入海中的沙尾，是最受歡迎的景觀。\n\n夏季可以踩沙、戲水，也能參加各式水上活動，記得做好防曬並選擇合格業者。離開沙灘後，不妨到村落與海岸看看傳統石滬，認識島民依循潮汐生活的智慧。",
+      "description": "吉貝嶼是澎湖群島北海地區最大的島嶼，行政上屬白沙鄉。島嶼位於白沙島北方約5.5公里，四周有石滬群與珊瑚礁；西南端伸入海中的沙尾，是最受歡迎的景觀。\n\n夏季可以踩沙、戲水，也能參加各式水上活動，記得做好防曬並選擇合格業者。離開沙灘後，不妨到村落與海岸看看傳統石滬，認識島民依循潮汐生活的智慧。",
       "highlights": [
         "吉貝沙尾",
         "夏季水上活動",
         "傳統石滬文化"
       ],
-      "access": "由白沙鄉赤崁碼頭搭船前往",
+      "access": "白沙鄉赤崁碼頭（北海遊客中心）搭船約20分鐘",
       "bestSeason": "4月至9月；冬季東北季風強勁",
-      "hours": "依官方公告"
+      "hours": "船班與水上活動依官方公告"
     },
     "en": {
       "municipalityName": "Baisha Township",
       "tagline": "Golden sand and water sports in the North Sea",
-      "description": "Jibei is the largest island in Penghu's North Sea area and belongs to Baisha Township. Its name comes from an older one likening the island to a shell afloat on the sea. The sand spit reaching out from the south is its favourite sight.\n\nSummer brings beach walks, swimming and water sports; use sun protection and choose licensed operators. Away from the sand, look for the traditional stone weirs that show how islanders lived by the tides.",
+      "description": "Jibei is the largest island in Penghu's North Sea area and belongs to Baisha Township. It lies about 5.5 kilometres north of Baisha Island, ringed by stone weirs and coral reefs. The sand spit reaching out from the south-west is its favourite sight.\n\nSummer brings beach walks, swimming and water sports; use sun protection and choose licensed operators. Away from the sand, look for the traditional stone weirs that show how islanders lived by the tides.",
       "highlights": [
         "Jibei sand spit",
         "Summer water sports",
         "Traditional stone weirs"
       ],
-      "access": "Take a boat from Chikan Pier in Baisha Township",
+      "access": "About 20 minutes by boat from Chikan Pier (North Sea Visitor Center) in Baisha",
       "bestSeason": "April to September; winter monsoon winds are strong",
-      "hours": "Check official notice"
+      "hours": "Check official notice for boats and water sports"
     },
     "ja": {
       "municipalityName": "白沙郷",
       "tagline": "金色の砂浜とマリンスポーツの島",
-      "description": "澎湖の北海エリアで最大の島で、白沙郷に属します。海に浮かぶ貝のような形から付いた旧名「嘉貝嶼」が、島名の由来とされます。南端から海へ延びる砂嘴が一番の見どころです。\n\n夏は砂浜の散歩や海水浴、各種マリンスポーツを楽しめます。日焼け対策をし、正規の業者を選びましょう。海岸に残る伝統的な石滬からは、潮と共に暮らした島の知恵も学べます。",
+      "description": "澎湖の北海エリアで最大の島で、白沙郷に属します。白沙島の北約5.5キロにあり、周囲には石滬群とサンゴ礁が広がります。南西端から海へ延びる砂嘴が一番の見どころです。\n\n夏は砂浜の散歩や海水浴、各種マリンスポーツを楽しめます。日焼け対策をし、正規の業者を選びましょう。海岸に残る伝統的な石滬からは、潮と共に暮らした島の知恵も学べます。",
       "highlights": [
         "吉貝の砂嘴",
         "夏のマリンスポーツ",
         "伝統の石滬文化"
       ],
-      "access": "白沙郷の赤崁埠頭から船",
+      "access": "白沙郷の赤崁埠頭（北海遊客中心）から船で約20分",
       "bestSeason": "4月〜9月。冬は季節風が強い",
-      "hours": "公式案内をご確認ください"
+      "hours": "船の時刻とマリンスポーツは公式案内をご確認ください"
     }
   },
   {
@@ -1022,41 +1022,41 @@
     "nameJa": "漁翁島灯台",
     "zh": {
       "tagline": "西嶼盡頭守望海峽的古老燈塔",
-      "description": "漁翁島燈塔位在西嶼鄉外垵村西南端，古稱西嶼塔燈，是臺灣最古老的燈塔之一。白色塔身立於空曠臺地，四周草坡與海崖相連，景色簡潔而遼闊。\n\n前往途中會經過依山面海的外垵漁村，可以順道停留，看層層房舍與港口漁船。燈塔一帶遮蔭很少、風勢常強，白天記得防曬，靠近崖邊時也要注意安全。",
+      "description": "漁翁島燈塔位在西嶼鄉外垵村西南端，創建於1778年，1875年改建為現今的鑄鐵燈塔，是國定古蹟，也是臺灣最早的燈塔。塔身修復後，已於2026年1月底重新開放。白色塔身立於空曠臺地，四周草坡與海崖相連，景色簡潔而遼闊。\n\n前往途中會經過依山面海的外垵漁村，可以順道停留，看層層房舍與港口漁船。燈塔一帶遮蔭很少、風勢常強，白天記得防曬，靠近崖邊時也要注意安全。",
       "highlights": [
-        "臺灣最古老燈塔之一",
+        "臺灣最早的燈塔",
         "草坡與海崖景觀",
         "鄰近外垵漁村"
       ],
       "access": "由馬公開車或騎機車，經澎湖跨海大橋至西嶼",
       "bestSeason": "4月至9月",
-      "hours": "依官方公告"
+      "hours": "4月至10月09:00–18:00，11月至3月09:00–17:00；週一不開放，遇國定假日或連假改為收假次日"
     },
     "en": {
       "municipalityName": "Xiyu Township",
       "tagline": "An ancient beacon at the end of Xiyu",
-      "description": "Standing at the south-western tip of Wai'an Village and once known as the Xiyu tower light, this is one of Taiwan's oldest lighthouses. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
+      "description": "Standing at the south-western tip of Wai'an Village this national monument was Taiwan's first lighthouse, founded in 1778 and rebuilt in cast iron in 1875. It reopened at the end of January 2026 after repairs. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
       "highlights": [
-        "One of Taiwan's oldest lighthouses",
+        "Taiwan's first lighthouse",
         "Grassland and sea cliffs",
         "Nearby Wai'an fishing village"
       ],
       "access": "Drive or ride a scooter from Magong across the Penghu Great Bridge to Xiyu",
       "bestSeason": "April to September",
-      "hours": "Check official notice"
+      "hours": "Apr–Oct 09:00–18:00; Nov–Mar 09:00–17:00; closed Mon, or the day after a national holiday or long weekend"
     },
     "ja": {
       "municipalityName": "西嶼郷",
       "tagline": "西嶼の果てで海峡を見守る古灯台",
-      "description": "西嶼郷外垵村の南西端に立ち、かつて西嶼塔灯と呼ばれた、台湾で最も古い灯台の一つです。開けた台地に白い塔が立ち、草の斜面と海食崖が続く雄大な景色が広がります。\n\n途中には、斜面に家々が重なる外垵漁村があり、港の漁船と合わせて立ち寄りたい風景です。灯台周辺は日陰が少なく風も強いため、日焼け対策をし、崖の近くでは足元に注意しましょう。",
+      "description": "西嶼郷外垵村の南西端に立ち、1778年に創建され、1875年に現在の鋳鉄製に建て替えられた台湾最初の灯台で、国定古跡です。修復を終え、2026年1月末に公開が再開されました。開けた台地に白い塔が立ち、草の斜面と海食崖が続く雄大な景色が広がります。\n\n途中には、斜面に家々が重なる外垵漁村があり、港の漁船と合わせて立ち寄りたい風景です。灯台周辺は日陰が少なく風も強いため、日焼け対策をし、崖の近くでは足元に注意しましょう。",
       "highlights": [
-        "台湾最古級の灯台",
+        "台湾最初の灯台",
         "草原と海食崖",
         "近くの外垵漁村"
       ],
       "access": "馬公から車またはバイクで澎湖跨海大橋を渡り西嶼へ",
       "bestSeason": "4月〜9月",
-      "hours": "公式案内をご確認ください"
+      "hours": "4〜10月9:00〜18:00、11〜3月9:00〜17:00。月曜休み（祝日・連休の場合は連休明けの翌日）"
     }
   },
   {
@@ -1081,7 +1081,7 @@
         "全國首個重要聚落建築群",
         "寧靜的離島巷弄"
       ],
-      "access": "由馬公搭船至望安，再租機車前往中社村",
+      "access": "馬公南海遊艇碼頭搭船約40分鐘至望安，再租機車前往中社村",
       "bestSeason": "4月至9月，出發前確認船班",
       "hours": "依官方公告"
     },
@@ -1094,7 +1094,7 @@
         "First nationally listed important settlement",
         "Quiet island lanes"
       ],
-      "access": "Take a boat from Magong to Wang'an, then rent a scooter to Zhongshe Village",
+      "access": "About 40 minutes by boat from Magong's South Sea pier to Wang'an, then a rental scooter to Zhongshe Village",
       "bestSeason": "April to September; confirm boat times first",
       "hours": "Check official notice"
     },
@@ -1107,7 +1107,7 @@
         "全国初の重要集落建築群",
         "静かな離島の路地"
       ],
-      "access": "馬公から船で望安へ渡り、レンタルバイクで中社村へ",
+      "access": "馬公の南海遊艇碼頭から船で約40分の望安へ、レンタルバイクで中社村へ",
       "bestSeason": "4月〜9月。船の時刻を要確認",
       "hours": "公式案内をご確認ください"
     }

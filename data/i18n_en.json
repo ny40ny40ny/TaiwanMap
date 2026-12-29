@@ -628,7 +628,7 @@
       "name": "Hsinchu East Gate (Yingxi Gate)",
       "municipalityName": "East District",
       "tagline": "The last gate of the old walled city",
-      "description": "Yingxi Gate is the only surviving gate of Zhuqian, the old walled city, and Hsinchu's best-known landmark. The first walls date from 1723, while the brick and stone fortifications were completed in 1829; the gate is now a national monument.\n\nThe old tower stands in a roundabout ringed by modern streets, a vivid contrast of eras. See the stone base and timber tower by day, return for the evening mood, and use it as a starting point for walking the old town.",
+      "description": "Yingxi Gate is the only surviving gate of Zhuqian, the old walled city, and Hsinchu's best-known landmark. The town was first enclosed with bamboo in 1733, and rebuilding in brick and stone began in 1827; the gate is now a national monument.\n\nThe old tower stands in a roundabout ringed by modern streets, a vivid contrast of eras. See the stone base and timber tower by day, return for the evening mood, and use it as a starting point for walking the old town.",
       "highlights": [
         "Only surviving city gate",
         "National monument",
@@ -664,16 +664,16 @@
       ],
       "access": "Walk from TRA Sanxingqiao Station along Zhonghua Road Section 5 to Lane 320, take a bus from Hsinchu to Dazhuang, or drive",
       "bestSeason": "Bird migration seasons; check tide times first",
-      "hours": "Outdoor wetland; the crab-viewing trail closes around high tide and in strong winds. Check official notice for hours and visitor facilities"
+      "hours": "Outdoor wetland; the crab-viewing trail closes on Mondays and in gusts of force 6 or above, with hours varying by tide. Check the monthly official schedule"
     },
     "hsinchu-neiwan-old-street": {
       "name": "Neiwan Old Street",
       "municipalityName": "Hengshan Township",
       "tagline": "A Hakka mountain street at the end of the branch line",
-      "description": "Neiwan was once a hub for timber and minerals from the Jianshi mountains and bustled in the 1950s. It fell quiet as those industries declined, then drew visitors again through branch-line tourism and the comics of Liu Hsing-chin.\n\nThe old street centres on Zhongzheng Road, where houses of red brick and timber keep a nostalgic air. Start from Neiwan Station, opened in 1951, and visit the old theatre and suspension bridge while sampling Hakka snacks.",
+      "description": "Neiwan was once a hub for timber and minerals from the Jianshi mountains and bustled in the 1950s. It fell quiet as those industries declined, then drew visitors again through branch-line tourism and the comics of Liu Hsing-chin.\n\nThe old street centres on Zhongzheng Road, where houses of red brick and timber keep a nostalgic air. Start from Neiwan Station, opened in 1951, and visit the old theatre while sampling Hakka snacks. The suspension bridge has been closed for safety reasons since July 2025.",
       "highlights": [
         "Neiwan branch line and station",
-        "Neiwan Theatre and suspension bridge",
+        "Neiwan Theatre",
         "Hakka snacks"
       ],
       "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside. Trains may stop after heavy rain or typhoons, so check TRA notices",
@@ -726,13 +726,13 @@
       "name": "Hukou Old Street",
       "municipalityName": "Hukou Township",
       "tagline": "Red-brick arcades of a former railway town",
-      "description": "Hukou Old Street prospered because of its railway stop, and most of its houses date from the 1910s. When the line was moved and the station left, trade faded, which helped the long rows of red-brick buildings survive.\n\nThe L-shaped street turns at Sanyuan Temple and is notable for wide arcades and continuous arches. The Old Hukou Catholic Church, built on the former station site, is now a cultural hall telling the story of the town.",
+      "description": "Hukou Old Street prospered because of its railway stop, and most of its houses date from the 1910s. When the line was moved and the station left, trade faded, which helped the long rows of red-brick buildings survive.\n\nThe street runs about 300 metres, with Sanyuan Temple, a county monument, at one end, and is notable for wide arcades and continuous arches. At the other end, the Old Hukou Catholic Church, built on the former station site, is now a cultural hall telling the story of the town.",
       "highlights": [
         "Continuous red-brick arcades",
         "Sanyuan Temple",
         "Old church on the former station site"
       ],
-      "access": "By bus or taxi from Hukou Station, or by car",
+      "access": "Bus 5612 or 5613 from Hukou Station to the Hujing Village stop, or by car",
       "bestSeason": "All year",
       "hours": "Streets always open; check official notice for shops and halls"
     },
@@ -1026,7 +1026,7 @@
         "Habitat of the Formosan landlocked salmon",
         "Autumn maples in a mountain valley"
       ],
-      "access": "From Yilan via Provincial Highway 7A; buses are infrequent, so check first",
+      "access": "Kuo-Kuang Bus 1764 from Yilan, or drive Provincial Highway 7A; services are few, so check first",
       "bestSeason": "February for cherry blossoms, November–December for maples",
       "hours": "Check official notice"
     },
@@ -1168,7 +1168,7 @@
       ],
       "access": "Taiwan Tourist Shuttle Xitou route from THSR Taichung Station or central Taichung",
       "bestSeason": "Year-round (cool in summer, ginkgo in late autumn)",
-      "hours": "Entry from 07:00; no entry after 17:00 (check official notice)"
+      "hours": "Entry from 07:00; no entry after 17:00. The University Pond bridge was being renewed in autumn 2026; check official notice for its current status"
     },
     "nantou-jiji-station": {
       "name": "Jiji Station",
@@ -1544,9 +1544,9 @@
         "Frequently changing exhibitions",
         "Waterfront walks at dusk"
       ],
-      "access": "Walk from Yanchengpu Station on the Kaohsiung MRT Orange Line",
+      "access": "About 5 minutes on foot from Exit 1 of Yanchengpu Station (MRT Orange Line), or take the light rail to Dayi Pier-2 or Penglai Pier-2 Station",
       "bestSeason": "October to April, when it is cooler",
-      "hours": "Check official notice"
+      "hours": "Mon–Thu 10:00–18:00; Fri–Sun and national holidays 10:00–20:00; closed Lunar New Year's Eve. Check official notice for individual exhibitions"
     },
     "kaohsiung-lotus-pond": {
       "name": "Lotus Pond",
@@ -1560,27 +1560,27 @@
       ],
       "access": "Walk from TRA Zuoying (Jiucheng) Station, or take a bus or taxi from HSR Zuoying Station",
       "bestSeason": "Summer for lotuses; autumn and winter for walking",
-      "hours": "Check official notice"
+      "hours": "Lakeside open 24 hours; check official notice for the pagodas and temples"
     },
     "kaohsiung-fo-guang-shan-buddha-museum": {
       "name": "Fo Guang Shan Buddha Museum",
       "municipalityName": "Dashu District",
       "tagline": "A monumental museum housing a Buddha tooth relic",
-      "description": "Founded by Venerable Master Hsing Yun and completed in 2011, this 50-hectare complex is both temple and museum, enshrining a tooth relic of the Buddha. Pagodas line a broad central avenue that leads to a towering Buddha.\n\nVisitors of any faith can admire the scale of the architecture and learn about Buddhist art and culture in the galleries. The grounds are large and exposed, so allow half a day and bring a hat and water.",
+      "description": "Founded by Venerable Master Hsing Yun and completed in 2011, this complex is both temple and museum, enshrining a tooth relic of the Buddha. Pagodas line a broad central avenue that leads to a towering Buddha.\n\nVisitors of any faith can admire the scale of the architecture and learn about Buddhist art and culture in the galleries. The grounds are large and exposed, so allow half a day and bring a hat and water.",
       "highlights": [
         "Central avenue lined with pagodas",
         "The great seated Buddha",
         "Exhibitions on Buddhist culture"
       ],
-      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "access": "Take the Kaohsiung Bus \"Ha-Fo Express\" from HSR Zuoying Station, about 30 minutes",
       "bestSeason": "November to March, when the sun is gentler",
-      "hours": "Check official notice"
+      "hours": "Mon and Wed–Fri 09:00–18:00; Sat and Sun 09:00–19:00; closed Tue. Check official notice for special openings"
     },
     "kaohsiung-cihou-lighthouse": {
       "name": "Cihou (Kaohsiung) Lighthouse",
       "municipalityName": "Cijin District",
       "tagline": "A white lighthouse watching over Kaohsiung Harbour",
-      "description": "Also called Kaohsiung Lighthouse, this city-listed monument crowns Cihou Hill at the northern end of Cijin. Ships slip in and out of the harbour on one side, while the Taiwan Strait opens out on the other.\n\nCijin was once a sandbar joined to the mainland and became an island only in 1967, when a second harbour entrance was cut. After the lighthouse, head down for the old street, seafood and a breezy beach.",
+      "description": "Also called Kaohsiung Lighthouse, this city-listed monument crowns Cihou Hill at the northern end of Cijin. Ships slip in and out of the harbour on one side, while the Taiwan Strait opens out on the other.\n\nCijin was once a sandbar joined to the mainland and became an island only when a second harbour entrance, begun in 1967, was completed in 1975. After the lighthouse, head down for the old street, seafood and a breezy beach.",
       "highlights": [
         "City-listed historic lighthouse",
         "Panorama of harbour and city",
@@ -1588,13 +1588,13 @@
       ],
       "access": "Take the ferry from Gushan Ferry Pier to Cijin, then walk uphill",
       "bestSeason": "October to April, especially late afternoon",
-      "hours": "Check official notice"
+      "hours": "Daily 10:00–21:00; check official notice for changes"
     },
     "kaohsiung-former-british-consulate": {
       "name": "Former British Consulate at Takow",
       "municipalityName": "Gushan District",
       "tagline": "Red-brick treaty-port history above the harbour",
-      "description": "The site combines a consulate at the foot of the hill, the consul's residence above and the old trail linking them. It recalls Britain's diplomatic presence in Qing-era Takow and is among Taiwan's oldest surviving Western-style architecture.\n\nFor decades the hilltop residence was mistaken for the consulate itself, until research restored the proper names. Climb the old path to brick arcades overlooking the harbour and strait, at their loveliest around sunset.",
+      "description": "The site combines a consulate at the foot of the hill, the consul's residence above and the old trail linking them. Completed in 1879 and made a national monument in 2019, it recalls Britain's diplomatic presence in Qing-era Takow and is among Taiwan's oldest surviving Western-style architecture.\n\nFor decades the hilltop residence was mistaken for the consulate itself, until research restored the proper names. Climb the old path to brick arcades overlooking the harbour and strait, at their loveliest around sunset.",
       "highlights": [
         "Consul's residence with brick arcades",
         "Historic hillside trail",
@@ -1602,7 +1602,7 @@
       ],
       "access": "Walk or take a bus from Hamasen MRT Station",
       "bestSeason": "Late afternoons from October to April",
-      "hours": "Check official notice"
+      "hours": "Weekdays 10:00–19:00; Sat, Sun and national holidays 09:00–19:00 (last entry 18:30); closed Wed unless a national holiday"
     },
     "kaohsiung-formosa-boulevard-station": {
       "name": "Formosa Boulevard Station – Dome of Light",
@@ -1616,21 +1616,21 @@
       ],
       "access": "Formosa Boulevard Station, Kaohsiung MRT Red and Orange Lines",
       "bestSeason": "Year-round, including rainy days",
-      "hours": "Check official notice"
+      "hours": "Daily 05:55–00:25; light shows suspended since 7 January 2026, check official notice for their return"
     },
     "kaohsiung-qishan-old-street": {
       "name": "Qishan Old Street",
       "municipalityName": "Qishan District",
       "tagline": "Baroque façades in Taiwan's banana town",
-      "description": "The old street is Zhongshan Road, laid out in the Japanese era as the town's main avenue. It keeps its Baroque-style shopfronts and a listed row of stone-arched walkways, whose decorated gables recall years of prosperity.\n\nBeside it stands Qishan Station, once a stop on the Qiwei sugar railway line and now a restored landmark. The town is known for bananas, so try a banana snack or ice dessert before exploring the lanes.",
+      "description": "The old street is Zhongshan Road, laid out in the Japanese era as the town's main avenue. It keeps its Baroque-style shopfronts and a listed row of stone-arched walkways, whose decorated gables recall years of prosperity.\n\nBeside it stands Qishan Station, once a stop on the Qiwei sugar railway line now restored as a small sugar-railway museum. The town is known for bananas, so try a banana snack or ice dessert before exploring the lanes.",
       "highlights": [
         "Baroque-style shopfronts",
         "Stone-arched arcades",
         "Restored Qishan Station"
       ],
-      "access": "Take a bus from HSR Zuoying Station to Qishan, then walk",
+      "access": "Kaohsiung Bus E01 from HSR Zuoying Station to Qishan Bus Station, then about 5 minutes on foot",
       "bestSeason": "October to April; weekends are busy",
-      "hours": "Check official notice"
+      "hours": "Shop hours vary; Qishan Station museum: weekdays 10:00–18:00, weekends and holidays 10:00–19:00, closed Tue"
     },
     "kaohsiung-weiwuying": {
       "name": "National Kaohsiung Center for the Arts (Weiwuying)",
@@ -1642,9 +1642,9 @@
         "Four indoor performance halls",
         "Outdoor theatre and park lawns"
       ],
-      "access": "Walk from Weiwuying Station on the Kaohsiung MRT Orange Line",
+      "access": "Beside Exit 6 of Weiwuying Station on the MRT Orange Line",
       "bestSeason": "Year-round; most pleasant towards evening",
-      "hours": "Check official notice"
+      "hours": "Opens daily at 11:00; check official notice for closing time"
     },
     "kaohsiung-eda-theme-park": {
       "name": "E-DA Theme Park",
@@ -1656,9 +1656,9 @@
         "Thrill rides and family attractions",
         "Shopping and hotels nearby"
       ],
-      "access": "Take a bus from HSR Zuoying Station; check official information for times",
+      "access": "E-DA Bus 8501 from HSR Zuoying Station, about 30 minutes",
       "bestSeason": "Weekdays from October to April",
-      "hours": "Check official notice"
+      "hours": "Daily 09:00–17:30; check official notice for extended hours and changes"
     },
     "pingtung-kenting-national-park": {
       "name": "Kenting National Park",
@@ -1670,9 +1670,9 @@
         "Tropical forest and limestone landforms",
         "Kenting Street after dark"
       ],
-      "access": "Take the Kenting Express bus from HSR Zuoying Station",
+      "access": "Take the Kenting Express (9189) from HSR Zuoying Station",
       "bestSeason": "April to June and September to November",
-      "hours": "Check official notice"
+      "hours": "Hours vary by site within the park; check official notice"
     },
     "pingtung-eluanbi-lighthouse": {
       "name": "Eluanbi Lighthouse",
@@ -1686,7 +1686,7 @@
       ],
       "access": "Take a bus from Hengchun or Kenting to Eluanbi",
       "bestSeason": "October to May; expect strong winds in winter",
-      "hours": "Check official notice"
+      "hours": "Lighthouse: Apr–Oct 09:00–18:00; Nov–Mar 09:00–17:00; closed Mon, or the day after a national holiday or long weekend"
     },
     "pingtung-national-museum-marine-biology": {
       "name": "National Museum of Marine Biology and Aquarium",
@@ -1698,9 +1698,9 @@
         "Exhibits on Taiwan's waters",
         "Family-friendly marine education"
       ],
-      "access": "Take a bus from Hengchun, or drive",
+      "access": "Kenting Express from HSR Zuoying Station to the museum transfer stop, then the Kenting Street Car bus",
       "bestSeason": "Year-round; summer holidays are busy",
-      "hours": "Check official notice"
+      "hours": "09:00–17:00; closed Tue. Check official notice for school holidays, Lunar New Year and gallery closures"
     },
     "pingtung-xiaoliuqiu": {
       "name": "Xiaoliuqiu (Liuqiu Island)",
@@ -1712,9 +1712,9 @@
         "Clear water with sea turtles",
         "Coral limestone caves"
       ],
-      "access": "Take a boat from Donggang harbour",
+      "access": "About 25–30 minutes by boat from Donggang",
       "bestSeason": "April to October; check sea conditions first",
-      "hours": "Check official notice"
+      "hours": "Check official notice for boat times and individual sights"
     },
     "pingtung-hengchun-old-town": {
       "name": "Hengchun Old Town",
@@ -1726,7 +1726,7 @@
         "Qing-era wall remains",
         "Snacks and small-town strolls"
       ],
-      "access": "Take a bus from HSR Zuoying Station to Hengchun Bus Station, then walk",
+      "access": "Kenting Express (9189) from HSR Zuoying Station to Hengchun Bus Station, then walk",
       "bestSeason": "October to May; winter winds can be strong",
       "hours": "Check official notice"
     },
@@ -1734,15 +1734,15 @@
       "name": "Sichongxi Hot Springs",
       "municipalityName": "Checheng Township",
       "tagline": "A long-loved spa village in the hills of Hengchun",
-      "description": "Sichongxi in Checheng is a sedimentary-rock hot spring and a rare spa area on the Hengchun Peninsula. The village follows a stream valley, at a pace quite unlike the busy Kenting coast.\n\nSeveral hot spring inns offer different ways to bathe. Spend the day at the marine museum or Hengchun's old town, then soak away the fatigue here in the evening. Drink water beforehand and avoid staying in too long.",
+      "description": "Sichongxi in Checheng has alkaline sodium bicarbonate springs and was ranked in the Japanese era with Beitou, Yangmingshan and Guanziling as one of Taiwan's four great hot springs. The village follows a stream valley, at a pace quite unlike the busy Kenting coast.\n\nSeveral hot spring inns offer different ways to bathe. Spend the day at the marine museum or Hengchun's old town, then soak away the fatigue here in the evening. Drink water beforehand and avoid staying in too long.",
       "highlights": [
-        "Sedimentary-rock hot spring",
+        "Alkaline sodium bicarbonate springs",
         "Inns along the valley",
         "Easy to pair with Hengchun"
       ],
-      "access": "Take a bus from Hengchun or Checheng, or drive",
+      "access": "Bus 518 from TRA Fangliao Station, or drive via County Road 199; check official schedules",
       "bestSeason": "November to March",
-      "hours": "Check official notice"
+      "hours": "Hours vary by hot spring inn; check official notice"
     },
     "pingtung-dapeng-bay": {
       "name": "Dapeng Bay National Scenic Area",
@@ -1754,7 +1754,7 @@
         "Bayside cycling route",
         "Sunset by Dapeng Bay Bridge"
       ],
-      "access": "Take a bus or taxi from central Donggang, or drive",
+      "access": "Taiwan Tourist Shuttle Dapeng Bay–Liuqiu Line from Donggang Bus Station to the visitor center, or drive",
       "bestSeason": "October to April, especially towards evening",
       "hours": "Check official notice"
     },
@@ -1964,9 +1964,9 @@
         "Clifftop sea views",
         "Traditional tidal fishing"
       ],
-      "access": "Take a boat or flight from Magong to Qimei, then rent a vehicle",
+      "access": "Boat (some services run only in high season) or flight from Magong to Qimei, or fly from Kaohsiung; rent a scooter on the island",
       "bestSeason": "April to September, around low tide",
-      "hours": "Check official notice"
+      "hours": "Open 24 hours; check the day's low tide first"
     },
     "penghu-tianhou-temple": {
       "name": "Penghu Tianhou Temple",
@@ -1978,37 +1978,37 @@
         "The Shen Yourong tablet",
         "Fine wood and stone carving"
       ],
-      "access": "In central Magong, within walking distance of the harbour",
+      "access": "Zhengyi Street, Magong; walkable from Magong Harbour",
       "bestSeason": "Year-round; spring and autumn are comfortable",
-      "hours": "Check official notice"
+      "hours": "Opens daily at 07:00; check official notice for closing time"
     },
     "penghu-jibei-island": {
       "name": "Jibei Island",
       "municipalityName": "Baisha Township",
       "tagline": "Golden sand and water sports in the North Sea",
-      "description": "Jibei is the largest island in Penghu's North Sea area and belongs to Baisha Township. Its name comes from an older one likening the island to a shell afloat on the sea. The sand spit reaching out from the south is its favourite sight.\n\nSummer brings beach walks, swimming and water sports; use sun protection and choose licensed operators. Away from the sand, look for the traditional stone weirs that show how islanders lived by the tides.",
+      "description": "Jibei is the largest island in Penghu's North Sea area and belongs to Baisha Township. It lies about 5.5 kilometres north of Baisha Island, ringed by stone weirs and coral reefs. The sand spit reaching out from the south-west is its favourite sight.\n\nSummer brings beach walks, swimming and water sports; use sun protection and choose licensed operators. Away from the sand, look for the traditional stone weirs that show how islanders lived by the tides.",
       "highlights": [
         "Jibei sand spit",
         "Summer water sports",
         "Traditional stone weirs"
       ],
-      "access": "Take a boat from Chikan Pier in Baisha Township",
+      "access": "About 20 minutes by boat from Chikan Pier (North Sea Visitor Center) in Baisha",
       "bestSeason": "April to September; winter monsoon winds are strong",
-      "hours": "Check official notice"
+      "hours": "Check official notice for boats and water sports"
     },
     "penghu-yuwengdao-lighthouse": {
       "name": "Yuwengdao Lighthouse",
       "municipalityName": "Xiyu Township",
       "tagline": "An ancient beacon at the end of Xiyu",
-      "description": "Standing at the south-western tip of Wai'an Village and once known as the Xiyu tower light, this is one of Taiwan's oldest lighthouses. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
+      "description": "Standing at the south-western tip of Wai'an Village this national monument was Taiwan's first lighthouse, founded in 1778 and rebuilt in cast iron in 1875. It reopened at the end of January 2026 after repairs. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
       "highlights": [
-        "One of Taiwan's oldest lighthouses",
+        "Taiwan's first lighthouse",
         "Grassland and sea cliffs",
         "Nearby Wai'an fishing village"
       ],
       "access": "Drive or ride a scooter from Magong across the Penghu Great Bridge to Xiyu",
       "bestSeason": "April to September",
-      "hours": "Check official notice"
+      "hours": "Apr–Oct 09:00–18:00; Nov–Mar 09:00–17:00; closed Mon, or the day after a national holiday or long weekend"
     },
     "penghu-wangan-huazhai": {
       "name": "Wang'an Huazhai Historic Settlement",
@@ -2020,7 +2020,7 @@
         "First nationally listed important settlement",
         "Quiet island lanes"
       ],
-      "access": "Take a boat from Magong to Wang'an, then rent a scooter to Zhongshe Village",
+      "access": "About 40 minutes by boat from Magong's South Sea pier to Wang'an, then a rental scooter to Zhongshe Village",
       "bestSeason": "April to September; confirm boat times first",
       "hours": "Check official notice"
     },

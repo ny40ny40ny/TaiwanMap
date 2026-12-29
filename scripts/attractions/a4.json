@@ -445,7 +445,7 @@
         "櫻花鉤吻鮭棲地",
         "秋季楓紅與高山溪谷"
       ],
-      "access": "由宜蘭經台 7 甲線前往；客運班次少，請先確認",
+      "access": "由宜蘭搭乘國光客運 1764 路，或自駕經台 7 甲線；班次少，請先確認",
       "bestSeason": "2 月賞櫻、11–12 月賞楓",
       "hours": "依官方公告"
     },
@@ -458,7 +458,7 @@
         "Habitat of the Formosan landlocked salmon",
         "Autumn maples in a mountain valley"
       ],
-      "access": "From Yilan via Provincial Highway 7A; buses are infrequent, so check first",
+      "access": "Kuo-Kuang Bus 1764 from Yilan, or drive Provincial Highway 7A; services are few, so check first",
       "bestSeason": "February for cherry blossoms, November–December for maples",
       "hours": "Check official notice"
     },
@@ -471,7 +471,7 @@
         "タイワンマスの生息地",
         "秋の紅葉と高山の渓谷"
       ],
-      "access": "宜蘭から台7甲線経由。バスは本数が少ないため要確認",
+      "access": "宜蘭から国光客運1764番バス、または車で台7甲線経由。便が少ないため事前に要確認",
       "bestSeason": "桜は2月、紅葉は11～12月",
       "hours": "公式案内をご確認ください"
     }
@@ -977,7 +977,7 @@
       ],
       "access": "高鐵臺中站或臺中市區搭乘台灣好行溪頭線",
       "bestSeason": "四季皆宜（夏季避暑、秋末賞銀杏）",
-      "hours": "07:00 起開放入園，17:00 後停止入園（以官方公告為準）"
+      "hours": "07:00 起開放入園，17:00 後停止入園；大學池竹橋 2026 年秋季進行更新，現況依官方公告"
     },
     "en": {
       "municipalityName": "Lugu Township",
@@ -990,7 +990,7 @@
       ],
       "access": "Taiwan Tourist Shuttle Xitou route from THSR Taichung Station or central Taichung",
       "bestSeason": "Year-round (cool in summer, ginkgo in late autumn)",
-      "hours": "Entry from 07:00; no entry after 17:00 (check official notice)"
+      "hours": "Entry from 07:00; no entry after 17:00. The University Pond bridge was being renewed in autumn 2026; check official notice for its current status"
     },
     "ja": {
       "municipalityName": "鹿谷郷",
@@ -1003,7 +1003,7 @@
       ],
       "access": "高鉄台中駅または台中市街から台湾好行バス渓頭線",
       "bestSeason": "通年（夏は避暑、晩秋はイチョウ）",
-      "hours": "入園は7:00から、17:00以降は入園不可（公式案内をご確認ください）"
+      "hours": "入園は7:00から、17:00以降は入園不可。大学池の竹橋は2026年秋に更新工事が行われたため、現況は公式案内をご確認ください"
     }
   },
   {

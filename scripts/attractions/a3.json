@@ -333,7 +333,7 @@
     "nameJa": "竹塹城迎曦門（東門城）",
     "zh": {
       "tagline": "佇立市中心的竹塹城唯一城門",
-      "description": "迎曦門是竹塹城僅存的城門，也是新竹市最具代表性的地標。竹塹建城始於1723年，現存磚石城池則完成於1829年，迎曦門如今已列為國定古蹟。\n\n古老城樓矗立於現代街道環繞的圓環中，新舊對比格外鮮明。白天可細看石砌城座與木構城樓，入夜後則能欣賞另一番城市風情，並串聯周邊舊城散步。",
+      "description": "迎曦門是竹塹城僅存的城門，也是新竹市最具代表性的地標。竹塹於1733年以刺竹圍城，1827年起改建磚石城池，迎曦門如今已列為國定古蹟。\n\n古老城樓矗立於現代街道環繞的圓環中，新舊對比格外鮮明。白天可細看石砌城座與木構城樓，入夜後則能欣賞另一番城市風情，並串聯周邊舊城散步。",
       "highlights": [
         "竹塹城唯一留存城門",
         "國定古蹟",
@@ -346,7 +346,7 @@
     "en": {
       "municipalityName": "East District",
       "tagline": "The last gate of the old walled city",
-      "description": "Yingxi Gate is the only surviving gate of Zhuqian, the old walled city, and Hsinchu's best-known landmark. The first walls date from 1723, while the brick and stone fortifications were completed in 1829; the gate is now a national monument.\n\nThe old tower stands in a roundabout ringed by modern streets, a vivid contrast of eras. See the stone base and timber tower by day, return for the evening mood, and use it as a starting point for walking the old town.",
+      "description": "Yingxi Gate is the only surviving gate of Zhuqian, the old walled city, and Hsinchu's best-known landmark. The town was first enclosed with bamboo in 1733, and rebuilding in brick and stone began in 1827; the gate is now a national monument.\n\nThe old tower stands in a roundabout ringed by modern streets, a vivid contrast of eras. See the stone base and timber tower by day, return for the evening mood, and use it as a starting point for walking the old town.",
       "highlights": [
         "Only surviving city gate",
         "National monument",
@@ -359,7 +359,7 @@
     "ja": {
       "municipalityName": "東区",
       "tagline": "市の中心に立つ、竹塹城ただ一つの城門",
-      "description": "迎曦門は旧城郭都市・竹塹城に唯一残る城門で、新竹市を代表するランドマークです。築城の始まりは1723年、煉瓦と石の城郭は1829年に完成し、門は現在、国定古跡に指定されています。\n\n古い楼閣が現代の道路に囲まれたロータリーに立ち、新旧の対比が印象的です。昼は石積みの基壇と木造の楼閣を眺め、夜は街の雰囲気を楽しみ、旧市街散策の起点にしましょう。",
+      "description": "迎曦門は旧城郭都市・竹塹城に唯一残る城門で、新竹市を代表するランドマークです。1733年に竹で囲ったのが城の始まりで、1827年から煉瓦と石の城郭に改築されました。門は現在、国定古跡に指定されています。\n\n古い楼閣が現代の道路に囲まれたロータリーに立ち、新旧の対比が印象的です。昼は石積みの基壇と木造の楼閣を眺め、夜は街の雰囲気を楽しみ、旧市街散策の起点にしましょう。",
       "highlights": [
         "唯一現存する城門",
         "国定古跡",
@@ -439,10 +439,10 @@
     "nameJa": "内湾老街",
     "zh": {
       "tagline": "搭支線火車走進山城的客家老街",
-      "description": "內灣曾是尖石山區木材與礦產的集散地，1950年代熱鬧非凡。林礦業沒落後小鎮一度沉寂，後來因內灣支線旅遊與漫畫家劉興欽的作品，再度受到旅人喜愛。\n\n老街以中正路為中心，紅磚與木板構築的傳統街屋散發懷舊氣息。可從1951年設站的內灣車站出發，走訪內灣戲院與吊橋，沿途品嚐客家風味小吃。",
+      "description": "內灣曾是尖石山區木材與礦產的集散地，1950年代熱鬧非凡。林礦業沒落後小鎮一度沉寂，後來因內灣支線旅遊與漫畫家劉興欽的作品，再度受到旅人喜愛。\n\n老街以中正路為中心，紅磚與木板構築的傳統街屋散發懷舊氣息。可從1951年設站的內灣車站出發，走訪內灣戲院，沿途品嚐客家風味小吃。內灣吊橋自2025年7月起因安全考量封閉，請勿進入。",
       "highlights": [
         "內灣支線與懷舊車站",
-        "內灣戲院與內灣吊橋",
+        "內灣戲院",
         "客家小吃"
       ],
       "access": "搭乘台鐵內灣線至內灣站，出站即達老街；豪雨、颱風後可能停駛，行前請查詢台鐵公告",
@@ -452,10 +452,10 @@
     "en": {
       "municipalityName": "Hengshan Township",
       "tagline": "A Hakka mountain street at the end of the branch line",
-      "description": "Neiwan was once a hub for timber and minerals from the Jianshi mountains and bustled in the 1950s. It fell quiet as those industries declined, then drew visitors again through branch-line tourism and the comics of Liu Hsing-chin.\n\nThe old street centres on Zhongzheng Road, where houses of red brick and timber keep a nostalgic air. Start from Neiwan Station, opened in 1951, and visit the old theatre and suspension bridge while sampling Hakka snacks.",
+      "description": "Neiwan was once a hub for timber and minerals from the Jianshi mountains and bustled in the 1950s. It fell quiet as those industries declined, then drew visitors again through branch-line tourism and the comics of Liu Hsing-chin.\n\nThe old street centres on Zhongzheng Road, where houses of red brick and timber keep a nostalgic air. Start from Neiwan Station, opened in 1951, and visit the old theatre while sampling Hakka snacks. The suspension bridge has been closed for safety reasons since July 2025.",
       "highlights": [
         "Neiwan branch line and station",
-        "Neiwan Theatre and suspension bridge",
+        "Neiwan Theatre",
         "Hakka snacks"
       ],
       "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside. Trains may stop after heavy rain or typhoons, so check TRA notices",
@@ -465,10 +465,10 @@
     "ja": {
       "municipalityName": "横山郷",
       "tagline": "支線の終点に広がる山あいの客家の町",
-      "description": "内湾は尖石の山々から運ばれる木材や鉱物の集散地として、1950年代に大いににぎわいました。産業の衰退で一度は静まりましたが、支線の旅と漫画家・劉興欽の作品をきっかけに再び人気を集めました。\n\n中正路を中心に、赤煉瓦と木板の伝統的な家々が懐かしい雰囲気を醸します。1951年開業の内湾駅を起点に、内湾戯院や吊り橋を巡り、客家の軽食を味わいましょう。",
+      "description": "内湾は尖石の山々から運ばれる木材や鉱物の集散地として、1950年代に大いににぎわいました。産業の衰退で一度は静まりましたが、支線の旅と漫画家・劉興欽の作品をきっかけに再び人気を集めました。\n\n中正路を中心に、赤煉瓦と木板の伝統的な家々が懐かしい雰囲気を醸します。1951年開業の内湾駅を起点に、内湾戯院を訪ね、客家の軽食を味わいましょう。内湾吊橋は安全上の理由で2025年7月から閉鎖されています。",
       "highlights": [
         "内湾線と懐かしい駅舎",
-        "内湾戯院と吊り橋",
+        "内湾戯院",
         "客家の軽食"
       ],
       "access": "台鉄内湾線の内湾駅を出てすぐ。大雨や台風の後は運休することがあるため、台鉄の案内を要確認",
@@ -651,39 +651,39 @@
     "nameJa": "湖口老街",
     "zh": {
       "tagline": "紅磚拱廊綿延的昔日鐵道街市",
-      "description": "湖口老街因鐵路設站而興起，現有街屋多建於1910年代。後來路線遷移、車站搬離，商業逐漸沒落，反而讓整排紅磚街屋得以留存。\n\n老街以三元宮為轉折，呈現L形格局，寬敞騎樓與連續拱圈是最大特色。街道另一端的老湖口天主堂建於舊車站原址，現作文化館使用，記錄鐵路與小鎮的故事。",
+      "description": "湖口老街因鐵路設站而興起，現有街屋多建於1910年代。後來路線遷移、車站搬離，商業逐漸沒落，反而讓整排紅磚街屋得以留存。\n\n老街長約300公尺，一端是縣定古蹟三元宮，寬敞騎樓與連續拱圈是最大特色。街道另一端的老湖口天主堂建於舊車站原址，現作文化館使用，記錄鐵路與小鎮的故事。",
       "highlights": [
         "連續紅磚拱廊",
         "三元宮",
         "舊車站原址上的老湖口天主堂"
       ],
-      "access": "自湖口車站轉乘公車或計程車，亦可開車前往",
+      "access": "自湖口車站轉乘 5612、5613 路公車至湖鏡村站，或開車前往",
       "bestSeason": "全年皆宜",
       "hours": "街區全天開放；店家與館舍依官方公告"
     },
     "en": {
       "municipalityName": "Hukou Township",
       "tagline": "Red-brick arcades of a former railway town",
-      "description": "Hukou Old Street prospered because of its railway stop, and most of its houses date from the 1910s. When the line was moved and the station left, trade faded, which helped the long rows of red-brick buildings survive.\n\nThe L-shaped street turns at Sanyuan Temple and is notable for wide arcades and continuous arches. The Old Hukou Catholic Church, built on the former station site, is now a cultural hall telling the story of the town.",
+      "description": "Hukou Old Street prospered because of its railway stop, and most of its houses date from the 1910s. When the line was moved and the station left, trade faded, which helped the long rows of red-brick buildings survive.\n\nThe street runs about 300 metres, with Sanyuan Temple, a county monument, at one end, and is notable for wide arcades and continuous arches. At the other end, the Old Hukou Catholic Church, built on the former station site, is now a cultural hall telling the story of the town.",
       "highlights": [
         "Continuous red-brick arcades",
         "Sanyuan Temple",
         "Old church on the former station site"
       ],
-      "access": "By bus or taxi from Hukou Station, or by car",
+      "access": "Bus 5612 or 5613 from Hukou Station to the Hujing Village stop, or by car",
       "bestSeason": "All year",
       "hours": "Streets always open; check official notice for shops and halls"
     },
     "ja": {
       "municipalityName": "湖口郷",
       "tagline": "赤煉瓦のアーチが続く、かつての鉄道の町",
-      "description": "湖口老街は鉄道駅とともに栄え、現存する町家の多くは1910年代に建てられました。路線変更で駅が移ると商業は衰えましたが、そのため赤煉瓦の町並みが残りました。\n\n三元宮で折れるL字形の通りは、広いアーケードと連続するアーチが見どころです。旧駅跡に建つ老湖口天主堂は現在、文化館として鉄道と町の歴史を伝えています。",
+      "description": "湖口老街は鉄道駅とともに栄え、現存する町家の多くは1910年代に建てられました。路線変更で駅が移ると商業は衰えましたが、そのため赤煉瓦の町並みが残りました。\n\n一端に県定古跡の三元宮がある約300メートルの通りは、広いアーケードと連続するアーチが見どころです。旧駅跡に建つ老湖口天主堂は現在、文化館として鉄道と町の歴史を伝えています。",
       "highlights": [
         "連なる赤煉瓦のアーチ",
         "三元宮",
         "旧駅跡に建つ老湖口天主堂"
       ],
-      "access": "湖口駅からバスまたはタクシー、または車",
+      "access": "湖口駅から5612・5613番バスで「湖鏡村」下車、または車",
       "bestSeason": "通年",
       "hours": "街路は終日開放、店舗と館舎は公式案内をご確認ください"
     }
@@ -712,7 +712,7 @@
       ],
       "access": "自台鐵三姓橋站沿中華路五段往 320 巷步行；或自新竹站搭客運至大庄站，亦可開車",
       "bestSeason": "候鳥過境期間；出發前先查潮汐",
-      "hours": "戶外濕地；賞蟹步道於滿潮前後及強風時暫停開放，時段與館舍依官方公告"
+      "hours": "戶外濕地；賞蟹步道週一封閉，其他日子依潮汐調整，陣風達 6 級以上關閉，每月時段依官方公告"
     },
     "en": {
       "municipalityName": "Xiangshan District",
@@ -725,7 +725,7 @@
       ],
       "access": "Walk from TRA Sanxingqiao Station along Zhonghua Road Section 5 to Lane 320, take a bus from Hsinchu to Dazhuang, or drive",
       "bestSeason": "Bird migration seasons; check tide times first",
-      "hours": "Outdoor wetland; the crab-viewing trail closes around high tide and in strong winds. Check official notice for hours and visitor facilities"
+      "hours": "Outdoor wetland; the crab-viewing trail closes on Mondays and in gusts of force 6 or above, with hours varying by tide. Check the monthly official schedule"
     },
     "ja": {
       "municipalityName": "香山区",
@@ -738,7 +738,7 @@
       ],
       "access": "台鉄三姓橋駅から中華路五段を320巷へ徒歩、または新竹駅からバスで大庄下車。車も可",
       "bestSeason": "渡り鳥の季節。事前に潮汐を確認",
-      "hours": "屋外の湿地。カニ観察の遊歩道は満潮前後と強風時に閉鎖。時間と施設は公式案内をご確認ください"
+      "hours": "屋外の湿地。カニ観察の遊歩道は月曜と風力6以上の突風時に閉鎖、時間は潮汐により変動。毎月の公式案内をご確認ください"
     }
   },
   {
