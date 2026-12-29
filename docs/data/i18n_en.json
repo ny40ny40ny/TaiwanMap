@@ -666,6 +666,20 @@
       "bestSeason": "Bird migration seasons; check tide times first",
       "hours": "Outdoor wetland; the crab-viewing trail closes on Mondays and in gusts of force 6 or above, with hours varying by tide. Check the monthly official schedule"
     },
+    "hsinchu-big-city": {
+      "name": "Big City Shopping Mall",
+      "municipalityName": "East District",
+      "tagline": "Where Hsinchu shops, eats and goes to the movies",
+      "description": "Big City is the largest shopping mall in Hsinchu City. It opened in April 2012 in the former Windance mall of 2003, on land that was once a sugar factory. Its ring-shaped main building joins the mall to a Far Eastern SOGO department store around a fountain plaza.\n\nInside are hundreds of brands, a Vieshow cinema and food court on 4F, Eslite and family shops on 5F, and a 7F restaurant street themed on San Francisco's Fisherman's Wharf. In famously windy Hsinchu, it is an easy place to spend a whole day indoors.",
+      "highlights": [
+        "Mall and SOGO department store in one",
+        "San Francisco-themed dining street on 7F",
+        "Vieshow Cinemas and Eslite"
+      ],
+      "access": "Free shuttle from Hsinchu Station, about every 20–30 minutes on weekdays and 10–15 minutes on holidays; 229 Zhongyang Road",
+      "bestSeason": "All year",
+      "hours": "Sun–Thu 11:00–21:30; Fri and days before holidays 11:00–22:00 (some shops differ)"
+    },
     "hsinchu-neiwan-old-street": {
       "name": "Neiwan Old Street",
       "municipalityName": "Hengshan Township",

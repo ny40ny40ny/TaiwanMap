@@ -1,0 +1,55 @@
+[
+ {
+  "id": "hsinchu-big-city",
+  "prefCode": "05",
+  "municipalityName": "東區",
+  "category": "城市地標",
+  "wikiTitle": "Big City遠東巨城購物中心",
+  "wikidata": "Q10846609",
+  "commonsCategory": "Big City Shopping Mall",
+  "commonsQuery": "Big City Hsinchu mall",
+  "lat": 24.8101466,
+  "lon": 120.9753,
+  "name": "Big City 遠東巨城購物中心",
+  "nameEn": "Big City Shopping Mall",
+  "nameJa": "Big City 遠東巨城ショッピングセンター",
+  "zh": {
+   "tagline": "新竹人逛街、吃飯、看電影的首選",
+   "description": "巨城是新竹市最大的購物中心，2012年4月開幕，前身是2003年開業的風城購物中心，更早則是新竹糖廠的廠區。環形主體把購物中心與遠東SOGO百貨連在一起，中間圍出一座噴水池廣場。\n\n館內有數百個品牌、4樓的威秀影城與美食街、5樓的誠品生活和親子樓層，還有以舊金山漁人碼頭為主題的7樓餐廳街。新竹風大，待在室內從早逛到晚也很自在。",
+   "highlights": [
+    "購物中心與SOGO百貨相連",
+    "7樓舊金山大街主題餐廳",
+    "威秀影城與誠品生活"
+   ],
+   "access": "新竹火車站搭免費接駁車，平日約20–30分鐘一班、假日約10–15分鐘一班；地址為中央路229號",
+   "bestSeason": "全年皆宜",
+   "hours": "週日至週四11:00–21:30；週五及例假日前一天11:00–22:00（部分店家不同）"
+  },
+  "en": {
+   "municipalityName": "East District",
+   "tagline": "Where Hsinchu shops, eats and goes to the movies",
+   "description": "Big City is the largest shopping mall in Hsinchu City. It opened in April 2012 in the former Windance mall of 2003, on land that was once a sugar factory. Its ring-shaped main building joins the mall to a Far Eastern SOGO department store around a fountain plaza.\n\nInside are hundreds of brands, a Vieshow cinema and food court on 4F, Eslite and family shops on 5F, and a 7F restaurant street themed on San Francisco's Fisherman's Wharf. In famously windy Hsinchu, it is an easy place to spend a whole day indoors.",
+   "highlights": [
+    "Mall and SOGO department store in one",
+    "San Francisco-themed dining street on 7F",
+    "Vieshow Cinemas and Eslite"
+   ],
+   "access": "Free shuttle from Hsinchu Station, about every 20–30 minutes on weekdays and 10–15 minutes on holidays; 229 Zhongyang Road",
+   "bestSeason": "All year",
+   "hours": "Sun–Thu 11:00–21:30; Fri and days before holidays 11:00–22:00 (some shops differ)"
+  },
+  "ja": {
+   "municipalityName": "東区",
+   "tagline": "買い物も食事も映画も、新竹っ子の定番",
+   "description": "巨城は新竹市最大のショッピングセンターです。2003年開業の風城ショッピングセンターを前身に、2012年4月にオープンしました。敷地はかつて製糖工場でした。環状の建物がモールと遠東SOGO百貨店をつなぎ、中央には噴水広場があります。\n\n館内には数百のブランドが並び、4階に映画館の威秀影城とフードコート、5階に誠品生活と親子向けの店、7階にはサンフランシスコのフィッシャーマンズワーフをテーマにしたレストラン街があります。風の強い新竹でも、屋内で一日ゆっくり過ごせます。",
+   "highlights": [
+    "モールとSOGO百貨店が直結",
+    "7階のサンフランシスコ風レストラン街",
+    "威秀影城と誠品生活"
+   ],
+   "access": "新竹駅から無料シャトルバス（平日は約20〜30分間隔、休日は約10〜15分間隔）。住所は中央路229号",
+   "bestSeason": "通年",
+   "hours": "日〜木 11:00〜21:30、金曜・休日前日 11:00〜22:00（一部店舗は異なる）"
+  }
+ }
+]
