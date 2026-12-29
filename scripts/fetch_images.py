@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BATCH_DIR = Path(os.environ.get("BATCH_DIR", ROOT / "scripts" / "attractions"))
 IMG_DIR = Path(os.environ.get("IMG_DIR", ROOT / "assets" / "images"))
 CREDITS = Path(os.environ.get("CREDITS", ROOT / "data" / "image_credits.json"))
+CACHE = ROOT / "scripts" / "raw_fetch_cache.json"  # file metadata already fetched; safe to delete
 REJECTS = ROOT / "scripts" / "image_rejects.json"
 HEADERS = {"User-Agent": "TaiwanMapBuilder/1.0 (offline dataset builder)"}
 COMMONS = "https://commons.wikimedia.org/w/api.php"
@@ -261,7 +262,7 @@ def article_images(links):
 lead_info = {}
 
 
-def sources(a, lead, cats, arts, limit):
+def sources(a, lead, cats, arts, api_ok):
     """Candidate lists, produced lazily so that later API calls happen only when needed."""
     aid = a["id"]
     if pins.get(aid):
@@ -274,6 +275,8 @@ def sources(a, lead, cats, arts, limit):
     words += [w.replace("臺", "台") for w in words if "臺" in w]
     if arts.get(aid):
         yield ranked([lead_info[t] for t in arts[aid] if t in lead_info], words=words)
+    if not api_ok:
+        return
     for c in names:
         yield ranked(search(f'incategory:"{c}" {c}') or search(f'incategory:"{c}"'), words=words)
     for c in names:
@@ -283,7 +286,7 @@ def sources(a, lead, cats, arts, limit):
     yield ranked(search(f'"{re.split("[・（(與]", a["name"])[0]}"', 20))
 
 
-def fetch_one(a, lead, cats, arts, limit):
+def fetch_one(a, lead, cats, arts, limit, api_ok=True):
     aid = a["id"]
     slots, hashes, used = [], [], set(rejects.get(aid, ()))
     for n in range(limit):
@@ -296,7 +299,7 @@ def fetch_one(a, lead, cats, arts, limit):
             slots.append(p)
     if not slots:
         return limit
-    for cands in sources(a, lead, cats, arts, limit):
+    for cands in sources(a, lead, cats, arts, api_ok):
         for c in cands:
             if not slots:
                 break
@@ -325,7 +328,7 @@ def fetch_one(a, lead, cats, arts, limit):
                 save_credits()
         if not slots:
             break
-    for p in slots:  # leftovers of a rejected picture with no replacement
+    for p in slots if api_ok else ():  # leftovers of a rejected picture with no replacement
         p.unlink(missing_ok=True)
         with lock:
             if credits.pop(p.name, None):
@@ -336,6 +339,30 @@ def fetch_one(a, lead, cats, arts, limit):
 def incomplete(a):
     names = [f"{a['id']}_{n}.jpg" for n in range(TARGET)]
     return any(not (IMG_DIR / n).exists() or n not in credits or credits[n]["title"] in rejects.get(a["id"], ()) for n in names)
+
+
+def learn(titles):
+    """Fetch metadata of the files not known yet, 50 per request, and keep it on disk."""
+    want = sorted(set(titles) - set(lead_info))
+    for i in range(0, len(want), 50):
+        for t in want[i:i + 50]:
+            lead_info.setdefault(t, {"title": t})
+        for p in file_infos(want[i:i + 50]):
+            if p.get("title") and p.get("imageinfo"):
+                p["globalusage"] = [0] * len(p.get("globalusage") or ())
+                lead_info[p["title"]] = p
+        CACHE.write_text(json.dumps(lead_info, ensure_ascii=False), encoding="utf-8")
+        print(f"{time.strftime('%H:%M:%S')} metadata {min(i + 50, len(want))}/{len(want)}", flush=True)
+
+
+def run(todo, lead, cats, arts, limit, api_ok=True):
+    with concurrent.futures.ThreadPoolExecutor(WORKERS) as ex:
+        futs = {ex.submit(fetch_one, a, lead, cats, arts, limit, api_ok): a["id"] for a in todo}
+        for f in concurrent.futures.as_completed(futs):
+            try:
+                print(f"{time.strftime('%H:%M:%S')} [{futs[f]}] {f.result()}/{limit}", flush=True)
+            except Exception as e:
+                print(f"ERROR {futs[f]}: {e!r}", flush=True)
 
 
 def one_pass(ids):
@@ -351,18 +378,12 @@ def one_pass(ids):
     if not todo:
         return len(credits), 0
     lead, cats, links = lead_images(todo)
+    learn(t for v in lead.values() for t in v)
+    run(todo, lead, cats, {}, 1, api_ok=False)
     arts = article_images(links)
-    want = {t for v in [*lead.values(), *arts.values()] for t in v} - set(lead_info)
-    lead_info.update({p["title"]: p for p in file_infos(sorted(want))})
-    print(f"{time.strftime('%H:%M:%S')} {len(lead_info)} candidate files known", flush=True)
-    for limit in (1, TARGET):
-        with concurrent.futures.ThreadPoolExecutor(WORKERS) as ex:
-            futs = {ex.submit(fetch_one, a, lead, cats, arts, limit): a["id"] for a in todo}
-            for f in concurrent.futures.as_completed(futs):
-                try:
-                    print(f"{time.strftime('%H:%M:%S')} [{futs[f]}] {f.result()}/{limit}", flush=True)
-                except Exception as e:
-                    print(f"ERROR {futs[f]}: {e!r}", flush=True)
+    learn(t for v in arts.values() for t in v)
+    run(todo, lead, cats, arts, 1)
+    run(todo, lead, cats, arts, TARGET)
     low = {a["id"]: sum((IMG_DIR / f"{a['id']}_{n}.jpg").exists() for n in range(TARGET)) for a in todo if incomplete(a)}
     print(f"{time.strftime('%H:%M:%S')} pass finished, {len(credits)} pictures; fewer than {TARGET}: {low}", flush=True)
     return len(credits), len(low)
@@ -370,6 +391,7 @@ def one_pass(ids):
 
 def main():
     IMG_DIR.mkdir(parents=True, exist_ok=True)
+    lead_info.update(load_json(CACHE, {}))
     ids = [x for x in sys.argv[1:] if not x.startswith("--")]
     before, idle = -1, 0
     while True:
