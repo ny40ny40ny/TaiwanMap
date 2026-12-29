@@ -21,7 +21,7 @@
         "大溪木藝生態博物館各館舍",
         "老街小吃與在地商店"
       ],
-      "access": "可搭乘台灣好行慈湖線或公車前往大溪，再步行遊覽",
+      "access": "自高鐵桃園站搭乘台灣好行大溪快線（501）前往大溪，再步行遊覽",
       "bestSeason": "全年皆宜，平日人潮較少",
       "hours": "街區全天開放；各店家營業時間不一"
     },
@@ -34,7 +34,7 @@
         "Halls of the Daxi Wood Art Ecomuseum",
         "Local snacks and shops"
       ],
-      "access": "Take the Taiwan Tourist Shuttle Cihu Route or a local bus to Daxi, then explore on foot",
+      "access": "Take the Taiwan Tourist Shuttle Daxi Express (501) from HSR Taoyuan Station to Daxi, then explore on foot",
       "bestSeason": "All year; weekdays are quieter",
       "hours": "Streets always open; shop hours vary"
     },
@@ -47,7 +47,7 @@
         "大渓木芸生態博物館の館舎群",
         "地元の軽食と商店"
       ],
-      "access": "台湾好行バス慈湖線または路線バスで大渓へ、その後徒歩",
+      "access": "高鉄桃園駅から台湾好行バス大渓快線（501）で大渓へ、その後徒歩",
       "bestSeason": "通年。平日は比較的空いています",
       "hours": "街路は終日開放、店舗により異なります"
     }
@@ -76,7 +76,7 @@
       ],
       "access": "位於桃園區虎頭山，可由桃園市區搭公車或開車前往",
       "bestSeason": "全年皆宜",
-      "hours": "依官方公告"
+      "hours": "週二至週日，園區 09:00–18:00、中門內 09:00–17:00，週一休館（以官方公告為準）"
     },
     "en": {
       "municipalityName": "Taoyuan District",
@@ -89,7 +89,7 @@
       ],
       "access": "On Hutou Mountain in Taoyuan District, reached by bus or car from the city centre",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun: grounds 09:00–18:00, inside the middle gate 09:00–17:00; closed Mondays (check official notice)"
     },
     "ja": {
       "municipalityName": "桃園区",
@@ -102,7 +102,7 @@
       ],
       "access": "桃園区の虎頭山に位置し、市街地からバスまたは車",
       "bestSeason": "通年",
-      "hours": "公式案内をご確認ください"
+      "hours": "火～日曜、園内 9:00～18:00、中門の内側 9:00～17:00、月曜休館（公式案内をご確認ください）"
     }
   },
   {
@@ -117,7 +117,7 @@
     "lat": 24.832129,
     "lon": 121.187705,
     "name": "小人國主題樂園",
-    "nameEn": "Window on China Theme Park",
+    "nameEn": "Window on World Theme Park",
     "nameJa": "小人国主題楽園",
     "zh": {
       "tagline": "一天走遍縮小二十五倍的世界名勝",
@@ -127,20 +127,20 @@
         "臺灣與世界名勝一次看",
         "親子遊樂設施"
       ],
-      "access": "位於龍潭區，可開車或轉乘客運前往，班次請查詢官方資訊",
+      "access": "自臺鐵中壢站轉乘 5653 路客運，或開車前往；班次請查詢官方資訊",
       "bestSeason": "春、秋季氣候較舒適",
       "hours": "依官方公告"
     },
     "en": {
       "municipalityName": "Longtan District",
       "tagline": "Walk around world landmarks at 1:25 scale",
-      "description": "This Longtan theme park is known for finely made models at 1:25 scale. Around a hundred or more handcrafted structures recreate landmarks from Taiwan, mainland China, the rest of Asia, Europe and the Americas.\n\nStrolling among them feels like being a giant looking down on the world, so slow down for the roof tiles and tiny figures. Amusement rides round out a half-day or full-day family visit.",
+      "description": "This Longtan theme park is known for finely made models at 1:25 scale. More than 100 handcrafted structures recreate landmarks from Taiwan, mainland China, the rest of Asia, Europe and the Americas.\n\nStrolling among them feels like being a giant looking down on the world, so slow down for the roof tiles and tiny figures. Amusement rides round out a half-day or full-day family visit.",
       "highlights": [
         "Handcrafted 1:25 models",
         "Landmarks of Taiwan and the world",
         "Family rides"
       ],
-      "access": "In Longtan District, by car or connecting bus; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
       "bestSeason": "Spring and autumn for milder weather",
       "hours": "Check official notice"
     },
@@ -153,7 +153,7 @@
         "台湾と世界の名所が一堂に",
         "家族向けの遊具"
       ],
-      "access": "龍潭区に位置し、車またはバス。便は公式情報を確認",
+      "access": "台鉄中壢駅から5653番バス、または車。便は公式情報を確認",
       "bestSeason": "気候の穏やかな春と秋",
       "hours": "公式案内をご確認ください"
     }
@@ -180,7 +180,7 @@
         "橫濱八景島首座海外館",
         "鄰近高鐵桃園站"
       ],
-      "access": "位於高鐵桃園站特定區，自高鐵桃園站步行可達",
+      "access": "自高鐵桃園站步行可達，鄰近華泰名品城",
       "bestSeason": "全年皆宜，雨天亦適合",
       "hours": "依官方公告"
     },
@@ -193,7 +193,7 @@
         "First overseas Hakkeijima branch",
         "Close to HSR Taoyuan Station"
       ],
-      "access": "Within walking distance of HSR Taoyuan Station",
+      "access": "Within walking distance of HSR Taoyuan Station, near Gloria Outlets",
       "bestSeason": "All year, including rainy days",
       "hours": "Check official notice"
     },
@@ -206,7 +206,7 @@
         "八景島初の海外館",
         "高鉄桃園駅の近く"
       ],
-      "access": "高鉄桃園駅から徒歩圏内",
+      "access": "高鉄桃園駅から徒歩圏内、グロリアアウトレットの近く",
       "bestSeason": "通年。雨の日にもおすすめ",
       "hours": "公式案内をご確認ください"
     }
@@ -235,7 +235,7 @@
       ],
       "access": "位於觀音區，自行開車最為方便",
       "bestSeason": "天氣晴朗的春、夏、秋季",
-      "hours": "依官方公告"
+      "hours": "4–10 月 09:00–18:00、11–3 月 09:00–17:00；週一不開放，遇假日順延（以官方公告為準）"
     },
     "en": {
       "municipalityName": "Guanyin District",
@@ -248,7 +248,7 @@
       ],
       "access": "In Guanyin District; easiest by car",
       "bestSeason": "Clear days from spring to autumn",
-      "hours": "Check official notice"
+      "hours": "Apr–Oct 09:00–18:00, Nov–Mar 09:00–17:00; closed Mondays, or the day after when Monday falls on a holiday (check official notice)"
     },
     "ja": {
       "municipalityName": "観音区",
@@ -261,7 +261,7 @@
       ],
       "access": "観音区に位置し、車が便利",
       "bestSeason": "晴天の多い春から秋",
-      "hours": "公式案内をご確認ください"
+      "hours": "4～10月 9:00～18:00、11～3月 9:00～17:00。月曜休館、祝日の場合は連休明けに振替（公式案内をご確認ください）"
     }
   },
   {
@@ -288,7 +288,7 @@
       ],
       "access": "位於新竹市區，自新竹車站步行或搭乘公車可達",
       "bestSeason": "全年皆宜",
-      "hours": "依官方公告"
+      "hours": "全日開放；小吃攤營業時間不一"
     },
     "en": {
       "municipalityName": "North District",
@@ -301,7 +301,7 @@
       ],
       "access": "In central Hsinchu, on foot or by bus from Hsinchu Station",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Open all day; food stall hours vary"
     },
     "ja": {
       "municipalityName": "北区",
@@ -314,7 +314,7 @@
       ],
       "access": "新竹市中心部。新竹駅から徒歩またはバス",
       "bestSeason": "通年",
-      "hours": "公式案内をご確認ください"
+      "hours": "終日開放。屋台の営業時間は店舗により異なります"
     }
   },
   {
@@ -392,9 +392,9 @@
         "舊大門與噴水池",
         "友善動物的棲地式展區"
       ],
-      "access": "位於新竹市東區，自新竹車站步行或搭公車可達",
+      "access": "自新竹車站後站步行約 10 分鐘，可達新竹公園內的 2 號門",
       "bestSeason": "春、秋季較舒適",
-      "hours": "依官方公告"
+      "hours": "週二至週日 09:00–17:00（16:20 停止入園），週一與除夕休園（以官方公告為準）"
     },
     "en": {
       "municipalityName": "East District",
@@ -405,9 +405,9 @@
         "Original gate and fountain",
         "Animal-friendly habitats"
       ],
-      "access": "In Hsinchu's East District, on foot or by bus from Hsinchu Station",
+      "access": "About 10 minutes on foot from the rear exit of Hsinchu Station to Gate 2 in Hsinchu Park",
       "bestSeason": "Spring and autumn",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00 (last entry 16:20); closed Mondays and Lunar New Year's Eve (check official notice)"
     },
     "ja": {
       "municipalityName": "東区",
@@ -418,9 +418,9 @@
         "旧正門と噴水",
         "動物に配慮した展示"
       ],
-      "access": "新竹市東区、新竹駅から徒歩またはバス",
+      "access": "新竹駅の裏口から新竹公園内の2号門まで徒歩約10分",
       "bestSeason": "過ごしやすい春と秋",
-      "hours": "公式案内をご確認ください"
+      "hours": "火～日曜 9:00～17:00（最終入園 16:20）、月曜と旧暦大晦日は休園（公式案内をご確認ください）"
     }
   },
   {
@@ -445,7 +445,7 @@
         "內灣戲院與內灣吊橋",
         "客家小吃"
       ],
-      "access": "搭乘台鐵內灣線至內灣站，出站即達老街",
+      "access": "搭乘台鐵內灣線至內灣站，出站即達老街；豪雨、颱風後可能停駛，行前請查詢台鐵公告",
       "bestSeason": "全年皆宜，平日較不擁擠",
       "hours": "街區全天開放；各店家營業時間不一"
     },
@@ -458,7 +458,7 @@
         "Neiwan Theatre and suspension bridge",
         "Hakka snacks"
       ],
-      "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside",
+      "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside. Trains may stop after heavy rain or typhoons, so check TRA notices",
       "bestSeason": "All year; weekdays are less crowded",
       "hours": "Streets always open; shop hours vary"
     },
@@ -471,7 +471,7 @@
         "内湾戯院と吊り橋",
         "客家の軽食"
       ],
-      "access": "台鉄内湾線の内湾駅を出てすぐ",
+      "access": "台鉄内湾線の内湾駅を出てすぐ。大雨や台風の後は運休することがあるため、台鉄の案内を要確認",
       "bestSeason": "通年。平日は比較的空いています",
       "hours": "街路は終日開放、店舗により異なります"
     }
@@ -498,7 +498,7 @@
         "姜阿新洋樓與慈天宮",
         "東方美人茶、擂茶與柿餅"
       ],
-      "access": "可自竹東搭乘公車或開車前往北埔，班次請查詢官方資訊",
+      "access": "自高鐵新竹站或臺鐵竹北站搭乘台灣好行獅山線（5700）至北埔老街，或開車前往",
       "bestSeason": "秋季可遇柿餅產季",
       "hours": "街區全天開放；古蹟與店家依官方公告"
     },
@@ -511,7 +511,7 @@
         "A-Hsin Chiang mansion and Citian Temple",
         "Oriental Beauty tea, lei cha and dried persimmons"
       ],
-      "access": "By bus from Zhudong or by car; check official information for services",
+      "access": "Take the Taiwan Tourist Shuttle Lion’s Head Mountain Route (5700) from HSR Hsinchu or TRA Zhubei Station to Beipu Old Street, or drive",
       "bestSeason": "Autumn, the dried-persimmon season",
       "hours": "Streets always open; check official notice for monuments and shops"
     },
@@ -524,7 +524,7 @@
         "姜阿新洋楼と慈天宮",
         "東方美人茶、擂茶、干し柿"
       ],
-      "access": "竹東からバス、または車。便は公式情報を確認",
+      "access": "高鉄新竹駅または台鉄竹北駅から台湾好行バス獅山線（5700）で北埔老街へ、または車",
       "bestSeason": "干し柿の季節である秋",
       "hours": "街路は終日開放、史跡と店舗は公式案内をご確認ください"
     }
@@ -553,7 +553,7 @@
       ],
       "access": "自竹東開車約需兩個半小時；產業道路實施上下山時段管制，行前請確認公告",
       "bestSeason": "春、秋季；雨後與颱風後請先確認路況",
-      "hours": "依官方公告"
+      "hours": "2026 年 12 月聯外道路多次坍方，26 日初步搶通後仍有落石風險；部落曾暫停接待，行前務必確認部落與路況公告"
     },
     "en": {
       "municipalityName": "Jianshi Township",
@@ -566,7 +566,7 @@
       ],
       "access": "About 2.5 hours by car from Zhudong; timed traffic control applies on the access road, so check notices first",
       "bestSeason": "Spring and autumn; check roads after rain or typhoons",
-      "hours": "Check official notice"
+      "hours": "The access road was hit by repeated landslides in December 2026. It provisionally reopened on 26 December but rockfall risk remains, and the village had suspended guest services; check village and road notices before travelling"
     },
     "ja": {
       "municipalityName": "尖石郷",
@@ -579,7 +579,7 @@
       ],
       "access": "竹東から車で約2時間半。時間帯による通行規制があるため事前に要確認",
       "bestSeason": "春と秋。雨や台風の後は道路状況を確認",
-      "hours": "公式案内をご確認ください"
+      "hours": "2026年12月に連絡道路で土砂崩れが相次ぎ、26日に仮復旧しましたが落石の危険が残ります。集落は一時受け入れを停止していたため、出発前に集落と道路の案内を必ずご確認ください"
     }
   },
   {
@@ -604,7 +604,7 @@
         "非洲部落野生動物",
         "季節性水樂園"
       ],
-      "access": "位於關西鎮，可開車或搭乘客運前往，班次請查詢官方資訊",
+      "access": "自臺鐵中壢站轉乘 5653 路客運，或開車前往；班次請查詢官方資訊",
       "bestSeason": "春、秋季；夏季適合玩水",
       "hours": "依官方公告"
     },
@@ -617,7 +617,7 @@
         "African wildlife area",
         "Seasonal water park"
       ],
-      "access": "In Guanxi Township, by car or coach; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
       "bestSeason": "Spring and autumn; summer for the water park",
       "hours": "Check official notice"
     },
@@ -630,7 +630,7 @@
         "アフリカの野生動物",
         "季節営業のウォーターパーク"
       ],
-      "access": "関西鎮に位置し、車またはバス。便は公式情報を確認",
+      "access": "台鉄中壢駅から5653番バス、または車。便は公式情報を確認",
       "bestSeason": "春と秋。水遊びは夏",
       "hours": "公式案内をご確認ください"
     }
@@ -710,9 +710,9 @@
         "候鳥與水鳥生態",
         "海岸夕照"
       ],
-      "access": "香山濕地園區位於新竹市香山區海岸，可搭公車或開車前往",
+      "access": "自台鐵三姓橋站沿中華路五段往 320 巷步行；或自新竹站搭客運至大庄站，亦可開車",
       "bestSeason": "候鳥過境期間；出發前先查潮汐",
-      "hours": "戶外濕地；管制區與館舍依官方公告"
+      "hours": "戶外濕地；賞蟹步道於滿潮前後及強風時暫停開放，時段與館舍依官方公告"
     },
     "en": {
       "municipalityName": "Xiangshan District",
@@ -723,9 +723,9 @@
         "Migratory and water birds",
         "Coastal sunsets"
       ],
-      "access": "On the coast of Xiangshan District, by bus or car",
+      "access": "Walk from TRA Sanxingqiao Station along Zhonghua Road Section 5 to Lane 320, take a bus from Hsinchu to Dazhuang, or drive",
       "bestSeason": "Bird migration seasons; check tide times first",
-      "hours": "Outdoor wetland; check official notice for restricted zones and visitor facilities"
+      "hours": "Outdoor wetland; the crab-viewing trail closes around high tide and in strong winds. Check official notice for hours and visitor facilities"
     },
     "ja": {
       "municipalityName": "香山区",
@@ -736,9 +736,9 @@
         "渡り鳥と水鳥",
         "海岸の夕景"
       ],
-      "access": "新竹市香山区の海岸。バスまたは車",
+      "access": "台鉄三姓橋駅から中華路五段を320巷へ徒歩、または新竹駅からバスで大庄下車。車も可",
       "bestSeason": "渡り鳥の季節。事前に潮汐を確認",
-      "hours": "屋外の湿地。規制区域と施設は公式案内をご確認ください"
+      "hours": "屋外の湿地。カニ観察の遊歩道は満潮前後と強風時に閉鎖。時間と施設は公式案内をご確認ください"
     }
   },
   {
@@ -757,7 +757,7 @@
     "nameJa": "勝興駅",
     "zh": {
       "tagline": "舊山線最高點的木造懷舊車站",
-      "description": "勝興車站標高約402公尺，曾是臺鐵縱貫線的最高點，月台旁立有紀念碑。1998年鐵路改線後停止營運，如今成為舊山線最具代表性的景點與縣定古蹟。\n\n木造站房、月台與鐵軌一同保留下來，不遠處還有1905年興建的隧道。漫步站前聚落，或體驗舊山線鐵道自行車，都能感受昔日鐵路翻山越嶺的風情。",
+      "description": "勝興車站標高約402公尺，曾是臺鐵縱貫線的最高點，月台旁立有紀念碑。1998年鐵路改線後停止營運，如今成為舊山線最具代表性的景點與縣定古蹟。\n\n木造站房、月台與鐵軌一同保留下來，不遠處還有舊山線隧道。漫步站前聚落，或體驗舊山線鐵道自行車，都能感受昔日鐵路翻山越嶺的風情。",
       "highlights": [
         "縣定古蹟木造站房",
         "標高402公尺紀念碑",
@@ -770,7 +770,7 @@
     "en": {
       "municipalityName": "Sanyi Township",
       "tagline": "A nostalgic wooden station at the old line's summit",
-      "description": "At about 402 metres, Shengxing was the highest point on the old trunk railway, marked by a monument beside the tracks. It closed when the line was rerouted in 1998 and is now a county monument and the best-known stop on the Old Mountain Line.\n\nThe wooden station, platforms and rails remain, with a tunnel from 1905 nearby. Stroll through the small settlement or try the Old Mountain Line rail bikes to sense how trains once crossed these hills.",
+      "description": "At about 402 metres, Shengxing was the highest point on the old trunk railway, marked by a monument beside the tracks. It closed when the line was rerouted in 1998 and is now a county monument and the best-known stop on the Old Mountain Line.\n\nThe wooden station, platforms and rails remain, with an old railway tunnel nearby. Stroll through the small settlement or try the Old Mountain Line rail bikes to sense how trains once crossed these hills.",
       "highlights": [
         "Wooden station, a county monument",
         "402-metre summit marker",
@@ -783,7 +783,7 @@
     "ja": {
       "municipalityName": "三義郷",
       "tagline": "旧山線の最高地点に残る木造駅舎",
-      "description": "勝興駅は標高約402メートル、かつての縦貫線で最も高い地点にあり、線路脇に記念碑が立っています。1998年の路線変更で営業を終え、現在は県定古跡、旧山線を代表する名所となりました。\n\n木造駅舎、ホーム、線路が残り、近くには1905年建設のトンネルもあります。駅前の集落を歩いたり、旧山線のレールバイクに乗ったりして、山越えの鉄道の面影を味わえます。",
+      "description": "勝興駅は標高約402メートル、かつての縦貫線で最も高い地点にあり、線路脇に記念碑が立っています。1998年の路線変更で営業を終え、現在は県定古跡、旧山線を代表する名所となりました。\n\n木造駅舎、ホーム、線路が残り、近くには旧山線のトンネルもあります。駅前の集落を歩いたり、旧山線のレールバイクに乗ったりして、山越えの鉄道の面影を味わえます。",
       "highlights": [
         "県定古跡の木造駅舎",
         "標高402メートルの記念碑",
@@ -869,7 +869,7 @@
         "乃木崎與洗衫坑",
         "老郵局與永昌宮"
       ],
-      "access": "可由頭份、竹南方向搭乘公車或開車前往，班次請查詢官方資訊",
+      "access": "自臺鐵竹南站搭乘台灣好行南庄線（5805A），或開車前往",
       "bestSeason": "全年皆宜，平日較不擁擠",
       "hours": "街區全天開放；各店家營業時間不一"
     },
@@ -882,7 +882,7 @@
         "Nogizaka steps and washing channel",
         "Old post office and Yongchang Temple"
       ],
-      "access": "By bus or car from the Toufen and Zhunan area; check official information for services",
+      "access": "Take the Taiwan Tourist Shuttle Nanzhuang Route (5805A) from TRA Zhunan Station, or drive",
       "bestSeason": "All year; weekdays are less crowded",
       "hours": "Streets always open; shop hours vary"
     },
@@ -895,7 +895,7 @@
         "乃木崎と洗衫坑",
         "旧郵便局と永昌宮"
       ],
-      "access": "頭份・竹南方面からバスまたは車。便は公式情報を確認",
+      "access": "台鉄竹南駅から台湾好行バス南庄線（5805A）、または車",
       "bestSeason": "通年。平日は比較的空いています",
       "hours": "街路は終日開放、店舗により異なります"
     }
@@ -929,7 +929,7 @@
     "en": {
       "municipalityName": "Tai'an Township",
       "tagline": "A century-old spa valley in Atayal country",
-      "description": "Set in a valley at Jinshui Village, these springs are said to have been first found by local Atayal people. A police sanatorium opened here in 1910 under the name Ueshima; later called Hushan, the springs took their present name in 1978.\n\nHot spring lodgings now line the valley, inviting a slow soak among the mountains. Stay overnight to enjoy the forest and river scenery, and check road conditions before travelling after heavy rain or typhoons.",
+      "description": "Set in a valley at Jinshui Village, these springs are said to have been first found by local Atayal people. A police sanatorium opened here in 1910. The springs were later called Hushan and took their present name in 1978.\n\nHot spring lodgings now line the valley, inviting a slow soak among the mountains. Stay overnight to enjoy the forest and river scenery, and check road conditions before travelling after heavy rain or typhoons.",
       "highlights": [
         "Hot springs ringed by mountains",
         "Atayal culture",
@@ -977,7 +977,7 @@
       ],
       "access": "自台鐵白沙屯站步行可達",
       "bestSeason": "全年皆宜；進香日期每年由廟方公布",
-      "hours": "依官方公告"
+      "hours": "全日開放（以廟方公告為準）"
     },
     "en": {
       "municipalityName": "Tongxiao Township",
@@ -990,7 +990,7 @@
       ],
       "access": "Within walking distance of TRA Baishatun Station",
       "bestSeason": "All year; the temple announces pilgrimage dates annually",
-      "hours": "Check official notice"
+      "hours": "Open at all times (check temple notices)"
     },
     "ja": {
       "municipalityName": "通霄鎮",
@@ -1003,7 +1003,7 @@
       ],
       "access": "台鉄白沙屯駅から徒歩圏内",
       "bestSeason": "通年。巡礼の日程は毎年廟が発表",
-      "hours": "公式案内をご確認ください"
+      "hours": "終日開放（廟の案内をご確認ください）"
     }
   },
   {
@@ -1022,7 +1022,7 @@
     "nameJa": "苗栗客家円楼",
     "zh": {
       "tagline": "高鐵苗栗站旁的圓形客家地標",
-      "description": "苗栗客家圓樓位於高鐵苗栗站特定區，2014年啟用，外觀取材自福建土樓。建築直徑約40公尺，三層樓環繞中央挑高空間，頂部以透光薄膜引入自然光。\n\n館內以客家文化為主題，規劃表演舞台與戲曲、音樂等展示空間。鄰近高鐵站，適合作為認識苗栗的第一站，也能在圓樓外散步，欣賞獨特的環形建築。",
+      "description": "苗栗客家圓樓位於高鐵苗栗站特定區，2014年啟用，外觀取材自福建土樓。建築直徑約40公尺，三層樓環繞中央挑高空間，頂部以透光薄膜引入自然光。\n\n館內平時以客家文化為主題，規劃表演舞台與戲曲、音樂等展示空間。鄰近高鐵站，抵達苗栗後即可順遊。館內自2026年7月起暫停開放，現階段以外觀欣賞為主。",
       "highlights": [
         "仿福建土樓的圓形建築",
         "透光薄膜屋頂",
@@ -1030,12 +1030,12 @@
       ],
       "access": "位於高鐵苗栗站特定區，自高鐵苗栗站步行可達",
       "bestSeason": "全年皆宜",
-      "hours": "依官方公告"
+      "hours": "2026 年 7 月 1 日起因內部整修等因素暫停開放，重新開放日期尚未公布，請依官方公告"
     },
     "en": {
       "municipalityName": "Houlong Township",
       "tagline": "A circular Hakka landmark by the high-speed rail",
-      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nInside, Hakka culture is presented through a performance stage and displays on opera and music. Close to the station, it makes a good first stop in Miaoli, and a walk outside shows off its unusual ring-shaped form.",
+      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
       "highlights": [
         "Round design inspired by Fujian tulou",
         "Translucent membrane roof",
@@ -1043,12 +1043,12 @@
       ],
       "access": "Within walking distance of HSR Miaoli Station",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Closed to the public since 1 July 2026 for interior repairs and other uses; no reopening date announced. Check official notice"
     },
     "ja": {
       "municipalityName": "後龍鎮",
       "tagline": "高鉄苗栗駅そばに立つ円形の客家ランドマーク",
-      "description": "苗栗客家円楼は高鉄苗栗駅の特定区にあり、2014年に開館しました。福建の土楼を手本にした直径約40メートルの建物で、三層の回廊が吹き抜けを囲み、膜屋根から自然光が差し込みます。\n\n館内は客家文化をテーマに、舞台や伝統劇、音楽などの展示空間を設けています。駅に近く、苗栗観光の最初の一歩に最適です。外を歩いて独特の円形建築も眺めてみましょう。",
+      "description": "苗栗客家円楼は高鉄苗栗駅の特定区にあり、2014年に開館しました。福建の土楼を手本にした直径約40メートルの建物で、三層の回廊が吹き抜けを囲み、膜屋根から自然光が差し込みます。\n\n通常、館内は客家文化をテーマに、舞台や伝統劇、音楽などの展示空間を設けています。駅に近い立地ですが、2026年7月から休館中のため、当面は外観の見学が中心です。",
       "highlights": [
         "福建土楼を模した円形建築",
         "光を通す膜屋根",
@@ -1056,7 +1056,7 @@
       ],
       "access": "高鉄苗栗駅から徒歩圏内",
       "bestSeason": "通年",
-      "hours": "公式案内をご確認ください"
+      "hours": "2026年7月1日から内部改修などのため休館中。再開日は未発表のため、公式案内をご確認ください"
     }
   }
 ]

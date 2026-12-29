@@ -137,7 +137,9 @@ def load():
             kana = re.findall(r"[ぁ-ゖァ-ヺ]+", zh)
             if kana:
                 err(aid, f"kana in Chinese text: {kana}")
-            if re.search(r"[\u4e00-\u9fff]", json.dumps(a["en"], ensure_ascii=False) + a["nameEn"]):
+            # access may quote a stop or bus number as printed on the sign, e.g. S15 (小15)
+            english = {k: v for k, v in a["en"].items() if k != "access"}
+            if re.search(r"[\u4e00-\u9fff]", json.dumps(english, ensure_ascii=False) + a["nameEn"]):
                 err(aid, "Chinese characters in English text")
             items.append(a)
     names = {}

@@ -138,29 +138,29 @@
       "name": "Taipei 101",
       "municipalityName": "Xinyi District",
       "tagline": "Taipei's skyline icon, once the tallest building on Earth",
-      "description": "Taipei 101 rises above Xinyi Road in the Xinyi District. It held the title of world's tallest building from 2004 to 2009 and is still the easiest landmark to pick out from almost anywhere in the city.\n\nHigh-speed elevators carry visitors to the observatory on floors 88 to 91 for views across the Taipei Basin, while the podium houses a mall of luxury brands and restaurants. For a photo of the whole tower, head to nearby Xiangshan (Elephant Mountain).",
+      "description": "Taipei 101 rises above Xinyi Road in the Xinyi District. It held the title of world's tallest building from 2004 to 2009 and is still the easiest landmark to pick out from almost anywhere in the city.\n\nHigh-speed elevators carry visitors to the 89th-floor observatory for views across the Taipei Basin. The outdoor deck on the 91st floor is being refitted and is due to reopen in mid-January 2027. The podium houses a mall of luxury brands and restaurants. For a photo of the whole tower, head to nearby Xiangshan (Elephant Mountain).",
       "highlights": [
-        "Observatory on floors 88–91",
+        "89th-floor observatory",
         "High-speed elevators",
         "Full view of the tower from Xiangshan"
       ],
       "access": "Taipei Metro Tamsui–Xinyi Line, Taipei 101/World Trade Center Station, Exit 4",
       "bestSeason": "Year-round; clear days give the best views",
-      "hours": "Check official notice"
+      "hours": "Observatory about 10:00–21:00; check official notice"
     },
     "taipei-national-palace-museum": {
       "name": "National Palace Museum",
       "municipalityName": "Shilin District",
-      "tagline": "Nearly 700,000 works spanning 8,000 years",
+      "tagline": "Nearly 700,000 works, from the Neolithic to modern times",
       "description": "The National Palace Museum is Taiwan's largest museum and opened at its present Shilin site in 1965. Most of its nearly 700,000 objects come from the former Qing imperial collections, ranging from the Neolithic period to modern times.\n\nBronzes, painting and calligraphy, rare books and official-kiln porcelain are the core of the collection. Galleries are arranged by type and period, and works such as paintings rotate regularly, so each visit can be different. A Southern Branch stands in Taibao, Chiayi County.",
       "highlights": [
         "Bronzes with long inscriptions",
         "Masterpieces of painting and calligraphy",
         "Official-kiln porcelain"
       ],
-      "access": "In Shilin District, Taipei; check official notice for transport",
+      "access": "Bus from Shilin Station, Taipei Metro Tamsui–Xinyi Line",
       "bestSeason": "Year-round; a good choice on rainy days",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00; normally closed Mondays, with some exceptions (check official notice)"
     },
     "taipei-chiang-kai-shek-memorial-hall": {
       "name": "Chiang Kai-shek Memorial Hall",
@@ -172,23 +172,23 @@
         "Liberty Square archway",
         "National Theater and National Concert Hall"
       ],
-      "access": "Taipei Metro, Chiang Kai-shek Memorial Hall Station",
+      "access": "Taipei Metro, Chiang Kai-shek Memorial Hall Station, Exit 5",
       "bestSeason": "Year-round",
-      "hours": "Check official notice"
+      "hours": "Main hall 09:00–18:00, grounds 05:00–24:00; hall closed Lunar New Year's Eve and Day, 28 February and maintenance days"
     },
     "taipei-longshan-temple": {
       "name": "Bangka Lungshan Temple",
       "municipalityName": "Wanhua District",
       "tagline": "The spiritual heart of old Bangka for nearly three centuries",
-      "description": "Founded by settlers from Quanzhou and completed in 1740, Lungshan Temple is dedicated to Guanyin. It has been rebuilt after an earthquake and other damage, and is now a national monument.\n\nLook up at the intricate bracketed ceilings, then find the dragon columns with Greco-Roman capitals and the cast-bronze pair, the first of their kind in Taiwan. Worshippers and drifting incense keep this historic site very much alive.",
+      "description": "Founded by settlers from Quanzhou and completed in 1740, Lungshan Temple is dedicated to Guanyin. It has been rebuilt after an earthquake and other damage, and is now a national monument.\n\nLook up at the intricate bracketed ceilings, then find the dragon columns with Greco-Roman capitals and the cast-bronze pair, the only ones of their kind in Taiwan. Worshippers and drifting incense keep this historic site very much alive.",
       "highlights": [
         "Cast-bronze dragon columns",
         "Ornate bracketed ceilings",
         "Sedan-chair-roofed bell and drum towers"
       ],
-      "access": "Near Longshan Temple Station, Taipei Metro",
+      "access": "Short walk from Exit 1, Longshan Temple Station, Taipei Metro Bannan Line",
       "bestSeason": "Year-round; especially atmospheric around the Lantern Festival",
-      "hours": "Check official notice"
+      "hours": "About 06:00–22:00; check official notice"
     },
     "taipei-dihua-street": {
       "name": "Dihua Street",
@@ -200,23 +200,23 @@
         "Dried goods, tea and herbal medicine shops",
         "Lunar New Year market"
       ],
-      "access": "In Dadaocheng, Datong District; check official notice for transport",
+      "access": "Walk from Beimen Station (south end) or Daqiaotou Station (north end), Taipei Metro",
       "bestSeason": "Year-round; liveliest just before Lunar New Year",
-      "hours": "Check official notice"
+      "hours": "Street always open; shop hours vary"
     },
     "taipei-beitou-thermal-valley": {
       "name": "Beitou Thermal Valley",
       "municipalityName": "Beitou District",
       "tagline": "The steaming, jade-green source of Beitou's hot springs",
-      "description": "Thermal Valley is one of the sources of Beitou's hot springs. Steam hangs over its clear, faintly green water all year, a sight celebrated among Taiwan's scenic spots during the Japanese era.\n\nThe water reaches 90°C and is strongly acidic, so stay on the railed path and never touch it or try to cook eggs. Afterwards, visit the nearby Beitou Hot Spring Museum and enjoy a soak at one of the local spa hotels.",
+      "description": "Thermal Valley is one of the sources of Beitou's hot springs. Steam hangs over its clear, faintly green water all year, a sight celebrated among Taiwan's scenic spots during the Japanese era.\n\nThe water can exceed 80°C and is strongly acidic, so stay on the railed path and never touch it or try to cook eggs. Afterwards, enjoy a soak at one of the local spa hotels. The nearby Beitou Hot Spring Museum is closed for restoration and expected to reopen in October 2027.",
       "highlights": [
         "Jade-coloured sulphur spring",
         "Steam drifting over the pool",
         "Lakeside walkway"
       ],
-      "access": "On Zhongshan Road, Beitou District; check official notice for transport",
+      "access": "Within walking distance of Xinbeitou Station, Taipei Metro",
       "bestSeason": "Autumn and winter, paired with a hot spring bath",
-      "hours": "Check official notice"
+      "hours": "09:00–17:00, closed Mondays"
     },
     "taipei-qingtiangang": {
       "name": "Qingtiangang",
@@ -228,7 +228,7 @@
         "Occasional grazing cattle",
         "Views of the Yangmingshan peaks"
       ],
-      "access": "Inside Yangmingshan National Park; check official notice for transport",
+      "access": "Bus S15 (小15) from Jiantan Station, or park shuttle bus 108 from Yangmingshan Bus Terminal",
       "bestSeason": "Spring and autumn, on clear days",
       "hours": "Check official notice"
     },
@@ -244,7 +244,7 @@
       ],
       "access": "Taipei Metro Wenhu Line to Taipei Zoo Station, then the Maokong Gondola",
       "bestSeason": "Year-round; clear evenings are best",
-      "hours": "Check official notice"
+      "hours": "Gondola about 09:00–21:00, to 22:00 on holidays; closed most Mondays for maintenance (check official notice). Teahouse hours vary"
     },
     "taipei-zoo": {
       "name": "Taipei Zoo",
@@ -258,7 +258,7 @@
       ],
       "access": "Taipei Metro Wenhu Line, Taipei Zoo Station",
       "bestSeason": "Spring and autumn, when the weather is milder",
-      "hours": "Check official notice"
+      "hours": "09:00–17:00; check official notice for closing days and night openings"
     },
     "taipei-raohe-night-market": {
       "name": "Raohe Street Night Market",
@@ -270,7 +270,7 @@
         "Songshan Ciyou Temple",
         "Easy single-street layout"
       ],
-      "access": "Songshan Station, Taipei Metro or Taiwan Railway",
+      "access": "Exit 5, Songshan Station (Taipei Metro Songshan–Xindian Line), or TRA Songshan Station",
       "bestSeason": "Year-round, from early evening",
       "hours": "About 17:00–24:00 (varies by stall; check official notice)"
     },
@@ -284,7 +284,7 @@
         "Sweeping glazed-tile roof",
         "Setting on Jiantan Mountain by the Keelung River"
       ],
-      "access": "On Jiantan Mountain, Zhongshan District; check official notice for transport",
+      "access": "Free hotel shuttle from near Exit 1 of Yuanshan Station (Yumen Street); also from Jiantan Station on weekends",
       "bestSeason": "Year-round",
       "hours": "Check official notice"
     },
@@ -292,7 +292,7 @@
       "name": "Daan Forest Park",
       "municipalityName": "Da'an District",
       "tagline": "The green lungs of central Taipei",
-      "description": "Opened in 1994, Daan Forest Park covers about 26 hectares, and its dense trees have earned it the nickname \"the lungs of the city\". Step out of the metro and you leave the traffic for shade almost at once.\n\nA jogging track, pavilions and a music stage make it good for a morning run, a picnic or simply sitting still. The surrounding pavements are planted with different trees, including camphor, paperbark and banyan, so each side has its own character.",
+      "description": "Opened in 1994, Daan Forest Park covers about 26 hectares, and its dense trees have earned it the nickname \"the lungs of the city\". Step out of the metro and you leave the traffic for shade almost at once.\n\nA jogging track, pavilions and a music stage make it good for a morning run, a picnic or simply sitting still. The surrounding streets are lined with different trees, with camphor on Heping East Road and paperbark on Xinsheng South Road, so each side has its own character.",
       "highlights": [
         "Tree-shaded paths",
         "Open-air music stage",
@@ -300,21 +300,21 @@
       ],
       "access": "Taipei Metro Tamsui–Xinyi Line, Daan Park Station",
       "bestSeason": "Spring and autumn",
-      "hours": "Check official notice"
+      "hours": "Open 24 hours; check official notice for individual facilities"
     },
     "taipei-bishanyan": {
       "name": "Bishanyan Kaizhang Shengwang Temple",
       "municipalityName": "Neihu District",
       "tagline": "A hilltop temple with a sweeping night view",
-      "description": "Perched on a peak in Neihu, Bishanyan is one of Taiwan's largest temples to Kaizhang Shengwang, the Tang-dynasty general Chen Yuanguang, revered as the guardian of settlers from Zhangzhou. It is a centre of faith for the local community.\n\nThe terrace looks towards the Tamsui River by day, and over the lights of Taipei 101, the Grand Hotel and Songshan Airport by night. Stone steps lead to the top of Mt. Zhongyong, and the Baishihu Suspension Bridge is nearby.",
+      "description": "Perched on a peak in Neihu, Bishanyan is one of Taiwan's largest temples to Kaizhang Shengwang, the Tang-dynasty general Chen Yuanguang, revered as the guardian of settlers from Zhangzhou. It is a centre of faith for the local community.\n\nThe terrace looks towards the Tamsui River by day, and over the lights of Taipei 101 and the Grand Hotel by night. Stone steps lead to the top of Mt. Zhongyong, and the Baishihu Suspension Bridge is nearby.",
       "highlights": [
         "Night view from the temple terrace",
         "Trail up Mt. Zhongyong",
         "Nearby Baishihu Suspension Bridge"
       ],
-      "access": "On Bishan Road, Neihu District; check official notice for transport",
+      "access": "Bus S2 (小2) from near Neihu Station, Taipei Metro, to the Bishanyan stop",
       "bestSeason": "Clear evenings in autumn and winter",
-      "hours": "Check official notice"
+      "hours": "About 05:00–21:30; check official notice"
     },
     "taipei-music-center": {
       "name": "Taipei Music Center",
@@ -326,9 +326,9 @@
         "Pop music museum",
         "Striking geometric architecture"
       ],
-      "access": "Kunyang Station (Taipei Metro Bannan Line) or Nangang Station",
+      "access": "About 8 min walk from Exit 4, Kunyang Station (Taipei Metro Bannan Line), or 11 min from Nangang Station",
       "bestSeason": "Year-round, depending on the show schedule",
-      "hours": "Check official notice"
+      "hours": "Museum about Tue–Sun 10:00–18:00, closed Mondays; check official notice for exhibitions and shows"
     },
     "new-taipei-jiufen": {
       "name": "Jiufen",
@@ -340,7 +340,7 @@
         "Views of Keelung Mountain and the sea",
         "Teahouses and local snacks"
       ],
-      "access": "Bus from TRA Ruifang Station",
+      "access": "Bus 788 or 1062 from TRA Ruifang Station, about 15 min",
       "bestSeason": "Autumn to spring, at dusk when the lanterns light up",
       "hours": "Streets always open; shop hours vary"
     },
@@ -348,15 +348,15 @@
       "name": "New Taipei City Gold Museum",
       "municipalityName": "Ruifang District",
       "tagline": "Mining memories of Jinguashi",
-      "description": "Jinguashi's gold and copper once made it a major metal mine. After production ended, the old mine buildings were turned into an ecomuseum, opened in 2004, that preserves the character of the mining settlement.\n\nIts buildings are spread over a hillside and cover mining history and metal craft. You can also see the exterior and garden of the Crown Prince Chalet, built in 1922. It pairs well with nearby Jiufen in a single day.",
+      "description": "Jinguashi's gold and copper once made it a major metal mine. After production ended, the old mine buildings were turned into an ecomuseum, opened in 2004, that preserves the character of the mining settlement.\n\nIts buildings are spread over a hillside and cover mining history and metal craft. The Crown Prince Chalet, built in 1922, is closed for restoration that is due to finish at the end of 2029. The museum pairs well with nearby Jiufen in a single day.",
       "highlights": [
         "Mining history and metal craft exhibits",
-        "The 1922 Crown Prince Chalet",
+        "Easy to combine with nearby Jiufen",
         "Hillside mining settlement scenery"
       ],
-      "access": "Bus from TRA Ruifang Station",
+      "access": "Bus 788 from TRA Ruifang Station, or bus 1062 from Zhongxiao Fuxing Station in Taipei, to Jinguashi",
       "bestSeason": "Autumn to spring",
-      "hours": "Check official notice"
+      "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
     "new-taipei-fort-san-domingo": {
       "name": "Fort San Domingo",
@@ -368,9 +368,9 @@
         "Red-brick former British consular residence",
         "Views of the Tamsui River mouth"
       ],
-      "access": "Bus from MRT Tamsui Station",
+      "access": "Bus R26 (紅26) or 836 from MRT Tamsui Station to the Fort San Domingo stop",
       "bestSeason": "Autumn to spring, late afternoon",
-      "hours": "Check official notice"
+      "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
     "new-taipei-yehliu-geopark": {
       "name": "Yehliu Geopark",
@@ -382,9 +382,9 @@
         "Clusters of mushroom and candle rocks",
         "Sea caves and cuesta landforms"
       ],
-      "access": "Kuo-Kuang Bus 1815 from Taipei to Yehliu, then an 8–10 min walk",
+      "access": "Kuo-Kuang Bus 1815 from Taipei, or Keelung Bus 790 from TRA Keelung Station, to Yehliu, then walk",
       "bestSeason": "Spring and autumn, avoiding rough seas",
-      "hours": "Check official notice"
+      "hours": "08:00–17:00, to 18:00 in summer; check official notice"
     },
     "new-taipei-shifen-waterfall": {
       "name": "Shifen Waterfall",
@@ -396,9 +396,9 @@
         "Suspension bridge with Pingxi Line views",
         "Free-entry park with viewing paths"
       ],
-      "access": "Walk from Shifen Station (TRA Pingxi Line) via the visitor center",
+      "access": "Walk from Shifen Station (TRA Pingxi Line); the park is about 15 min beyond the visitor center",
       "bestSeason": "Spring to autumn, fuller after rain",
-      "hours": "About 09:00–17:00, may be extended in summer; check official notice"
+      "hours": "09:00–17:00, to 18:00 May–September; last entry 30 min before closing"
     },
     "new-taipei-wulai-waterfall": {
       "name": "Wulai Waterfall",
@@ -412,7 +412,7 @@
       ],
       "access": "Bus 849 from MRT Xindian Station to Wulai, then walk or take the Wulai log cart",
       "bestSeason": "Cherry blossoms in spring; hot springs in autumn and winter",
-      "hours": "Check official notice"
+      "hours": "Falls viewable at all hours; Wulai log cart 09:00–17:00 (to 18:00 in July–August), no service first Tuesday of the month"
     },
     "new-taipei-yingge-ceramics-museum": {
       "name": "New Taipei City Yingge Ceramics Museum",
@@ -424,7 +424,7 @@
         "Permanent galleries on the pottery industry",
         "Close to Yingge Old Street"
       ],
-      "access": "Within walking distance of TRA Yingge Station",
+      "access": "About 10 min walk from the Wenhua Road exit of Yingge Station (TRA; MRT Sanying Line interchange)",
       "bestSeason": "Year-round",
       "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
@@ -438,7 +438,7 @@
         "Center of Qingshui Zushi worship",
         "Next to Sanxia Old Street"
       ],
-      "access": "Beside Sanxia Old Street; check official notice for buses",
+      "access": "About 15 min walk from Sanxia Station, MRT Sanying Line",
       "bestSeason": "Year-round",
       "hours": "Check official notice"
     },
@@ -446,14 +446,14 @@
       "name": "Houtong Cat Village",
       "municipalityName": "Ruifang District",
       "tagline": "Cats in a former coal village",
-      "description": "Houtong was once a major coal-producing area and grew quiet after mining ended. From late 2009 the hillside hamlet behind the station found a new identity through its cats and became a well-known cat-watching spot.\n\nThe cats keep to the shade in the heat of the day and are easier to spot towards evening. Wander along Chailiao Road at an easy pace, keep your voice down, and do not feed or chase the animals.",
+      "description": "Houtong was once a major coal-producing area and grew quiet after mining ended. Volunteers later began caring for the cats and sharing photos online, and the hillside hamlet behind the station became a well-known cat-watching spot.\n\nVolunteers feed the cats at set times, and mornings are a good time to see them gather. Wander along Chailiao Road at an easy pace, keep your voice down, and do not feed or chase the animals.",
       "highlights": [
         "Everyday cat life in a hillside hamlet",
         "Houtong's coal-mining heritage",
         "Right behind the railway station"
       ],
       "access": "Directly behind TRA Houtong Station",
-      "bestSeason": "Autumn to spring, towards evening",
+      "bestSeason": "Autumn to spring",
       "hours": "Outdoor village always open; shops and exhibits vary"
     },
     "new-taipei-lin-family-garden": {
@@ -466,9 +466,9 @@
         "Yuebo pavilion, rockeries and ponds",
         "National monument"
       ],
-      "access": "About 10 min walk from MRT Fuzhong Station",
+      "access": "About 10 min walk from Exit 1, MRT Fuzhong Station (Bannan Line)",
       "bestSeason": "Year-round; most pleasant in spring and autumn",
-      "hours": "09:00–17:00, closed first Monday of the month; check official notice for restoration areas"
+      "hours": "09:00–17:00, closed first Monday of the month (next day if a holiday); check official notice for restoration areas"
     },
     "new-taipei-fulong-beach": {
       "name": "Fulong Beach",
@@ -494,7 +494,7 @@
         "Buttered crab and bite-sized sausages",
         "Dianji Temple"
       ],
-      "access": "Around Rensan and Aisi Roads, Ren'ai District; check official notice for transport",
+      "access": "About 10 min walk from TRA Keelung Station",
       "bestSeason": "Year-round; liveliest in the evening",
       "hours": "Some stalls open around the clock; hours vary by stall"
     },
@@ -502,27 +502,27 @@
       "name": "Heping Island",
       "municipalityName": "Zhongzheng District",
       "tagline": "An island of strange rocks carved by the sea",
-      "description": "Heping Island lies northeast of Keelung Harbour, only about 75 metres from the main island and linked by bridge. The waves have shaped its shore into mushroom rocks, tofu-like blocks, wave-cut platforms and sea cliffs.\n\nThe Indigenous Basay people once lived here, and the Spanish built a fort on the island in the 17th century. The seaside park is the main place to see the rocks. The shore can be slippery, so follow safety notices when the sea is rough.",
+      "description": "Heping Island lies northeast of Keelung Harbour, separated from the main island by a narrow channel and linked by bridge. The waves have shaped its shore into mushroom rocks, tofu-like blocks, wave-cut platforms and sea cliffs.\n\nThe Indigenous Basay people once lived here, and the Spanish built a fort on the island in the 17th century. The seaside park is the main place to see the rocks. The shore can be slippery, so follow safety notices when the sea is rough.",
       "highlights": [
         "Mushroom and tofu rocks",
         "Wave-cut platforms and sea cliffs",
         "History of the Spanish fort"
       ],
-      "access": "Reached by Heping Bridge; check official notice for transport",
+      "access": "Keelung City Bus 101 or 102 from TRA Keelung Station to the Heping Island Park stop",
       "bestSeason": "Summer, avoiding typhoons and rough seas",
-      "hours": "Check official notice"
+      "hours": "Geopark: May–Oct 08:00–19:00, Nov–Apr 08:00–18:00; ticket sales end 1 hour before closing"
     },
     "keelung-zhengbin-fishing-port": {
       "name": "Zhengbin Fishing Port",
       "municipalityName": "Zhongzheng District",
       "tagline": "Colourful houses reflected in an old harbour",
-      "description": "Formerly called Keelung Fishing Port, Zhengbin was the largest fishing port in northern Taiwan when completed in 1934, and boats still work from here. A row of brightly painted houses on the waterfront has made it one of Keelung's favourite photo spots.\n\nFrom across the water you can frame the boats, reflections and houses together. The raw concrete skeleton of the Agenna Shipyard Relics is close by, as is Heping Island, making for an easy harbour walk.",
+      "description": "Formerly called Keelung Fishing Port, Zhengbin was the largest fishing port in northern Taiwan when completed in 1934, and boats still work from here. A row of brightly painted houses on the waterfront has made it one of Keelung's favourite photo spots.\n\nFrom across the water you can frame the boats, reflections and houses together. The raw concrete skeleton of the Agenna Shipyard Relics is close by and can be viewed from outside the fence only. Heping Island is also near, making for an easy harbour walk.",
       "highlights": [
         "Colourful waterfront houses",
         "Agenna Shipyard Relics",
         "Fishing boats and reflections"
       ],
-      "access": "In Zhongzheng District, south of Heping Island; check official notice for transport",
+      "access": "From Keelung Station, City Bus 101 to the Heping Bridge stop (和平橋頭), or 103/104 to Zhongzheng Rd.–Zhengbin Rd.",
       "bestSeason": "Year-round; colours are brightest on sunny days",
       "hours": "Check official notice"
     },
@@ -536,9 +536,9 @@
         "Observation and command posts",
         "Wide ocean views"
       ],
-      "access": "In the Taibai area of Zhongshan District; check official notice for transport",
+      "access": "Keelung City Bus 301 or 302 from TRA Keelung Station to Taibaizhuang (太白莊), then about 15 min on foot",
       "bestSeason": "Clear evenings in spring and autumn",
-      "hours": "Check official notice"
+      "hours": "Outdoor site open at all hours; check official notice for the visitor centre"
     },
     "taoyuan-daxi-old-street": {
       "name": "Daxi Old Street",
@@ -550,7 +550,7 @@
         "Halls of the Daxi Wood Art Ecomuseum",
         "Local snacks and shops"
       ],
-      "access": "Take the Taiwan Tourist Shuttle Cihu Route or a local bus to Daxi, then explore on foot",
+      "access": "Take the Taiwan Tourist Shuttle Daxi Express (501) from HSR Taoyuan Station to Daxi, then explore on foot",
       "bestSeason": "All year; weekdays are quieter",
       "hours": "Streets always open; shop hours vary"
     },
@@ -566,19 +566,19 @@
       ],
       "access": "On Hutou Mountain in Taoyuan District, reached by bus or car from the city centre",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun: grounds 09:00–18:00, inside the middle gate 09:00–17:00; closed Mondays (check official notice)"
     },
     "taoyuan-window-on-china": {
-      "name": "Window on China Theme Park",
+      "name": "Window on World Theme Park",
       "municipalityName": "Longtan District",
       "tagline": "Walk around world landmarks at 1:25 scale",
-      "description": "This Longtan theme park is known for finely made models at 1:25 scale. Around a hundred or more handcrafted structures recreate landmarks from Taiwan, mainland China, the rest of Asia, Europe and the Americas.\n\nStrolling among them feels like being a giant looking down on the world, so slow down for the roof tiles and tiny figures. Amusement rides round out a half-day or full-day family visit.",
+      "description": "This Longtan theme park is known for finely made models at 1:25 scale. More than 100 handcrafted structures recreate landmarks from Taiwan, mainland China, the rest of Asia, Europe and the Americas.\n\nStrolling among them feels like being a giant looking down on the world, so slow down for the roof tiles and tiny figures. Amusement rides round out a half-day or full-day family visit.",
       "highlights": [
         "Handcrafted 1:25 models",
         "Landmarks of Taiwan and the world",
         "Family rides"
       ],
-      "access": "In Longtan District, by car or connecting bus; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
       "bestSeason": "Spring and autumn for milder weather",
       "hours": "Check official notice"
     },
@@ -592,7 +592,7 @@
         "First overseas Hakkeijima branch",
         "Close to HSR Taoyuan Station"
       ],
-      "access": "Within walking distance of HSR Taoyuan Station",
+      "access": "Within walking distance of HSR Taoyuan Station, near Gloria Outlets",
       "bestSeason": "All year, including rainy days",
       "hours": "Check official notice"
     },
@@ -608,7 +608,7 @@
       ],
       "access": "In Guanyin District; easiest by car",
       "bestSeason": "Clear days from spring to autumn",
-      "hours": "Check official notice"
+      "hours": "Apr–Oct 09:00–18:00, Nov–Mar 09:00–17:00; closed Mondays, or the day after when Monday falls on a holiday (check official notice)"
     },
     "hsinchu-city-god-temple": {
       "name": "Hsinchu City God Temple",
@@ -622,7 +622,7 @@
       ],
       "access": "In central Hsinchu, on foot or by bus from Hsinchu Station",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Open all day; food stall hours vary"
     },
     "hsinchu-east-gate": {
       "name": "Hsinchu East Gate (Yingxi Gate)",
@@ -648,9 +648,9 @@
         "Original gate and fountain",
         "Animal-friendly habitats"
       ],
-      "access": "In Hsinchu's East District, on foot or by bus from Hsinchu Station",
+      "access": "About 10 minutes on foot from the rear exit of Hsinchu Station to Gate 2 in Hsinchu Park",
       "bestSeason": "Spring and autumn",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00 (last entry 16:20); closed Mondays and Lunar New Year's Eve (check official notice)"
     },
     "hsinchu-siangshan-wetland": {
       "name": "Siangshan Wetland",
@@ -662,9 +662,9 @@
         "Migratory and water birds",
         "Coastal sunsets"
       ],
-      "access": "On the coast of Xiangshan District, by bus or car",
+      "access": "Walk from TRA Sanxingqiao Station along Zhonghua Road Section 5 to Lane 320, take a bus from Hsinchu to Dazhuang, or drive",
       "bestSeason": "Bird migration seasons; check tide times first",
-      "hours": "Outdoor wetland; check official notice for restricted zones and visitor facilities"
+      "hours": "Outdoor wetland; the crab-viewing trail closes around high tide and in strong winds. Check official notice for hours and visitor facilities"
     },
     "hsinchu-neiwan-old-street": {
       "name": "Neiwan Old Street",
@@ -676,7 +676,7 @@
         "Neiwan Theatre and suspension bridge",
         "Hakka snacks"
       ],
-      "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside",
+      "access": "Take the TRA Neiwan Line to Neiwan Station; the street is right outside. Trains may stop after heavy rain or typhoons, so check TRA notices",
       "bestSeason": "All year; weekdays are less crowded",
       "hours": "Streets always open; shop hours vary"
     },
@@ -690,7 +690,7 @@
         "A-Hsin Chiang mansion and Citian Temple",
         "Oriental Beauty tea, lei cha and dried persimmons"
       ],
-      "access": "By bus from Zhudong or by car; check official information for services",
+      "access": "Take the Taiwan Tourist Shuttle Lion’s Head Mountain Route (5700) from HSR Hsinchu or TRA Zhubei Station to Beipu Old Street, or drive",
       "bestSeason": "Autumn, the dried-persimmon season",
       "hours": "Streets always open; check official notice for monuments and shops"
     },
@@ -706,7 +706,7 @@
       ],
       "access": "About 2.5 hours by car from Zhudong; timed traffic control applies on the access road, so check notices first",
       "bestSeason": "Spring and autumn; check roads after rain or typhoons",
-      "hours": "Check official notice"
+      "hours": "The access road was hit by repeated landslides in December 2026. It provisionally reopened on 26 December but rockfall risk remains, and the village had suspended guest services; check village and road notices before travelling"
     },
     "hsinchu-leofoo-village": {
       "name": "Leofoo Village Theme Park",
@@ -718,7 +718,7 @@
         "African wildlife area",
         "Seasonal water park"
       ],
-      "access": "In Guanxi Township, by car or coach; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
       "bestSeason": "Spring and autumn; summer for the water park",
       "hours": "Check official notice"
     },
@@ -748,7 +748,7 @@
       ],
       "access": "Bus Green 21, 241 or 621 from TRA Luodong Station",
       "bestSeason": "Year-round",
-      "hours": "09:00–18:00; check official notice for extended hours"
+      "hours": "09:00–18:00, closed Lunar New Year's Eve; check official notice for extended hours"
     },
     "yilan-lanyang-museum": {
       "name": "Lanyang Museum",
@@ -760,15 +760,15 @@
         "Exhibits on mountains, plain and sea",
         "Next to Wushi Harbor"
       ],
-      "access": "Near Wushi Harbor, Toucheng; check official notice for buses",
+      "access": "About 20 min walk from TRA Toucheng Station, or bus 131 or 1766 to the Lanyang Museum stop",
       "bestSeason": "Year-round",
-      "hours": "09:00–17:00, closed Wednesdays"
+      "hours": "09:00–17:00, closed Wednesdays (open if a national holiday)"
     },
     "yilan-guishan-island": {
       "name": "Guishan Island",
       "municipalityName": "Toucheng Township",
       "tagline": "A volcanic turtle in the Pacific",
-      "description": "Guishan is a volcanic island off Toucheng, shaped like a turtle afloat, and an emblem of Yilan. Its residents were moved to the main island around 1977, after which it became a restricted military area.\n\nEcotourism began in 2000, with permits and daily limits for landing. Visitors can go ashore to walk, or take a boat to see the milky-coloured water offshore and perhaps whales and dolphins.",
+      "description": "Guishan is a volcanic island off Toucheng, shaped like a turtle afloat, and an emblem of Yilan. Its residents were moved to the main island in the 1970s, after which it became a restricted military area.\n\nEcotourism began in 2000, with permits and daily limits for landing. Visitors can go ashore to walk, or take a boat to see the milky-coloured water offshore and perhaps whales and dolphins.",
       "highlights": [
         "Turtle-shaped volcanic island",
         "The milky-coloured sea",
@@ -776,19 +776,19 @@
       ],
       "access": "Boat from Wushi Harbor in Toucheng; landing permit required in advance",
       "bestSeason": "Late spring to summer",
-      "hours": "Landing season about March–November, closed to general visitors on Wednesdays; check official notice"
+      "hours": "Landings 1 March–30 November, 09:00–17:00, closed in winter; no general visitors on Wednesdays. Check official notice"
     },
     "yilan-taipingshan": {
       "name": "Taipingshan National Forest Recreation Area",
       "municipalityName": "Datong Township",
       "tagline": "Mist and forest on an old logging mountain",
-      "description": "Once a logging area, Taipingshan became a forest recreation area in 1989. Spread across the mountains of Datong and Nan'ao, it is known for deep forest and seas of cloud.\n\nThe Cuifeng scenic road leads towards Cuifeng Lake. In autumn the Taiwan beeches turn gold, and winter cold snaps sometimes bring rime ice. Mountain weather changes quickly and roads or facilities may be restricted, so check notices before setting out.",
+      "description": "Once one of Taiwan's three great logging areas, alongside Alishan and Baxianshan, Taipingshan is now a forest recreation area. Set in the mountains of Datong Township, it is known for deep forest and seas of cloud.\n\nThe Cuifeng scenic road leads towards Cuifeng Lake. In autumn the Taiwan beeches turn gold, and winter cold snaps sometimes bring rime ice. Mountain weather changes quickly and roads or facilities may be restricted, so check notices before setting out.",
       "highlights": [
         "Forest and seas of cloud",
         "Cuifeng Lake",
         "Golden Taiwan beeches in autumn"
       ],
-      "access": "By car via Taipingshan Road (Yi-Zhuan 1); check official notice for buses and road controls",
+      "access": "Kuo-Kuang Taipingshan bus from Yilan or Luodong bus terminal, or by car via Yi-Zhuan 1; check official notice for services and road controls",
       "bestSeason": "Autumn for golden leaves; winter for rime ice",
       "hours": "Check official notice"
     },
@@ -810,21 +810,21 @@
       "name": "Luodong Night Market",
       "municipalityName": "Luodong Township",
       "tagline": "Yilan's liveliest evening food stop",
-      "description": "Set around Zhongshan Park, Luodong Night Market is among the busiest evening districts in Yilan. Its stalls were reorganized in the 1990s, and today it draws locals and travellers all year round.\n\nTry Yilan flavours such as scallion pancakes, fried pork strips and gaozha, a crisp-coated savoury custard, then browse the surrounding shops. Weekend evenings are crowded, so arrive early.",
+      "description": "Set around Zhongshan Park, Luodong Night Market is among the busiest evening districts in Yilan. Food stalls first gathered to serve crowds leaving the local cinemas, and today the market draws locals and travellers all year round.\n\nTry Yilan flavours such as scallion pancakes, fried pork strips and gaozha, a crisp-coated savoury custard, then browse the surrounding shops. Weekend evenings are crowded, so arrive early.",
       "highlights": [
         "Scallion pancakes, fried pork strips and gaozha",
         "Stalls around Zhongshan Park",
         "A year-round evening district"
       ],
-      "access": "Within walking distance of TRA Luodong Station",
+      "access": "About 10 min walk from the front exit of TRA Luodong Station",
       "bestSeason": "Year-round",
-      "hours": "Evenings; varies by stall"
+      "hours": "About 15:00–24:00, with most stalls open from early evening; varies by stall"
     },
     "miaoli-shengxing-station": {
       "name": "Shengxing Station",
       "municipalityName": "Sanyi Township",
       "tagline": "A nostalgic wooden station at the old line's summit",
-      "description": "At about 402 metres, Shengxing was the highest point on the old trunk railway, marked by a monument beside the tracks. It closed when the line was rerouted in 1998 and is now a county monument and the best-known stop on the Old Mountain Line.\n\nThe wooden station, platforms and rails remain, with a tunnel from 1905 nearby. Stroll through the small settlement or try the Old Mountain Line rail bikes to sense how trains once crossed these hills.",
+      "description": "At about 402 metres, Shengxing was the highest point on the old trunk railway, marked by a monument beside the tracks. It closed when the line was rerouted in 1998 and is now a county monument and the best-known stop on the Old Mountain Line.\n\nThe wooden station, platforms and rails remain, with an old railway tunnel nearby. Stroll through the small settlement or try the Old Mountain Line rail bikes to sense how trains once crossed these hills.",
       "highlights": [
         "Wooden station, a county monument",
         "402-metre summit marker",
@@ -858,7 +858,7 @@
         "Nogizaka steps and washing channel",
         "Old post office and Yongchang Temple"
       ],
-      "access": "By bus or car from the Toufen and Zhunan area; check official information for services",
+      "access": "Take the Taiwan Tourist Shuttle Nanzhuang Route (5805A) from TRA Zhunan Station, or drive",
       "bestSeason": "All year; weekdays are less crowded",
       "hours": "Streets always open; shop hours vary"
     },
@@ -866,7 +866,7 @@
       "name": "Tai'an Hot Springs",
       "municipalityName": "Tai'an Township",
       "tagline": "A century-old spa valley in Atayal country",
-      "description": "Set in a valley at Jinshui Village, these springs are said to have been first found by local Atayal people. A police sanatorium opened here in 1910 under the name Ueshima; later called Hushan, the springs took their present name in 1978.\n\nHot spring lodgings now line the valley, inviting a slow soak among the mountains. Stay overnight to enjoy the forest and river scenery, and check road conditions before travelling after heavy rain or typhoons.",
+      "description": "Set in a valley at Jinshui Village, these springs are said to have been first found by local Atayal people. A police sanatorium opened here in 1910. The springs were later called Hushan and took their present name in 1978.\n\nHot spring lodgings now line the valley, inviting a slow soak among the mountains. Stay overnight to enjoy the forest and river scenery, and check road conditions before travelling after heavy rain or typhoons.",
       "highlights": [
         "Hot springs ringed by mountains",
         "Atayal culture",
@@ -888,13 +888,13 @@
       ],
       "access": "Within walking distance of TRA Baishatun Station",
       "bestSeason": "All year; the temple announces pilgrimage dates annually",
-      "hours": "Check official notice"
+      "hours": "Open at all times (check temple notices)"
     },
     "miaoli-hakka-round-house": {
       "name": "Miaoli Hakka Round House",
       "municipalityName": "Houlong Township",
       "tagline": "A circular Hakka landmark by the high-speed rail",
-      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nInside, Hakka culture is presented through a performance stage and displays on opera and music. Close to the station, it makes a good first stop in Miaoli, and a walk outside shows off its unusual ring-shaped form.",
+      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
       "highlights": [
         "Round design inspired by Fujian tulou",
         "Translucent membrane roof",
@@ -902,7 +902,7 @@
       ],
       "access": "Within walking distance of HSR Miaoli Station",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Closed to the public since 1 July 2026 for interior repairs and other uses; no reopening date announced. Check official notice"
     },
     "taichung-national-museum-of-natural-science": {
       "name": "National Museum of Natural Science",
@@ -930,7 +930,7 @@
       ],
       "access": "Taichung MRT Green Line to City Hall Station, then bus or walk",
       "bestSeason": "Year-round (best from dusk into night)",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun and national holidays 11:30–21:00, closed Mondays (check official notice)"
     },
     "taichung-rainbow-village": {
       "name": "Rainbow Village",
@@ -944,7 +944,7 @@
       ],
       "access": "In Chun'an Village, Nantun District, near Ling Tung University; reachable by city bus",
       "bestSeason": "Year-round (cooler from October to April)",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00, closed Mondays (check official notice)"
     },
     "taichung-gaomei-wetlands": {
       "name": "Gaomei Wetlands",
@@ -956,15 +956,15 @@
         "Bulrush beds and water birds",
         "Boardwalk out over the wetland"
       ],
-      "access": "TRA Qingshui Station, then bus to the Gaomei Wetlands stop",
+      "access": "Bus 178 or 179 from TRA Qingshui Station to the Gaomei Wetlands stop",
       "bestSeason": "September–November (time it for low tide at sunset)",
-      "hours": "Check official notice"
+      "hours": "The boardwalk closes according to tide and weather; check official notice"
     },
     "taichung-miyahara": {
       "name": "Miyahara",
       "municipalityName": "Central District",
       "tagline": "An old eye clinic reborn as a palace of sweets",
-      "description": "Japanese ophthalmologist Miyahara Takekuma built this clinic in 1927, and it was once the largest eye clinic in Taichung. After earthquake and typhoon damage, the confectioner Dawncake restored it, pairing old red brick with a modern structure.\n\nIt now sells ice cream, pineapple cakes and tea snacks beneath soaring wooden shelves that recall a classic library. Grab a scoop and stroll along the Lüchuan canal for a sweet introduction to the old town.",
+      "description": "Japanese ophthalmologist Miyahara Takekuma built this clinic in 1927, and it was once the largest eye clinic in Taichung. After damage in the 1999 earthquake and years of neglect, the confectioner Dawncake restored it, pairing old red brick with a modern structure.\n\nIt now sells ice cream, pineapple cakes and tea snacks beneath soaring wooden shelves that recall a classic library. Grab a scoop and stroll along the Lüchuan canal for a sweet introduction to the old town.",
       "highlights": [
         "Ice cream with generous toppings",
         "Tall library-style wooden shelves",
@@ -972,7 +972,7 @@
       ],
       "access": "Walkable from TRA Taichung Station, beside the Lüchuan canal",
       "bestSeason": "Year-round",
-      "hours": "Check official notice"
+      "hours": "Daily 10:00–21:00 (check official notice)"
     },
     "taichung-dajia-jenn-lann-temple": {
       "name": "Dajia Jenn Lann Temple",
@@ -986,13 +986,13 @@
       ],
       "access": "Walkable from TRA Dajia Station",
       "bestSeason": "Around the third lunar month (pilgrimage dates are set each year by divination)",
-      "hours": "Check official notice"
+      "hours": "Daily 03:30–22:30 (check official notice)"
     },
     "taichung-wufeng-lin-family-mansion": {
       "name": "Wufeng Lin Family Mansion and Garden",
       "municipalityName": "Wufeng District",
       "tagline": "A national monument to a powerful Taiwanese clan",
-      "description": "The Lins of Wufeng were among modern Taiwan's most influential families. Their estate, made up of the Upper House, Lower House and Lai Garden, grew from the Tongzhi era (1862–1874) into a vast group of layered courtyards.\n\nIn the Lower House, Gongbaodi shows the bearing of a military official's residence, while the Grand Flower Hall has an ornate stage. Lai Garden lies within Mingtai High School. The sections are managed separately, so confirm opening and tour details first.",
+      "description": "The Lins of Wufeng were among modern Taiwan's most influential families. Their estate, made up of the Upper House, Lower House and Lai Garden, grew over generations from the Qing era into a vast group of layered courtyards.\n\nIn the Lower House, Gongbaodi shows the bearing of a military official's residence, while the Grand Flower Hall has an ornate stage. Lai Garden lies within Mingtai High School. The sections are managed separately, so confirm opening and tour details first.",
       "highlights": [
         "Gongbaodi, an official's residence",
         "Traditional stage in the Grand Flower Hall",
@@ -1000,7 +1000,7 @@
       ],
       "access": "Take a bus bound for Wufeng from central Taichung",
       "bestSeason": "Year-round (cooler from October to April)",
-      "hours": "Check official notice"
+      "hours": "Gongbaodi area daily 09:00–17:00, possibly with a midday break; check official notice for other areas and changes"
     },
     "taichung-lihpao-land": {
       "name": "Lihpao Resort",
@@ -1020,7 +1020,7 @@
       "name": "Wuling Farm",
       "municipalityName": "Heping District",
       "tagline": "Highland cherry blossoms along Qijiawan Creek",
-      "description": "Set in the Qijiawan valley at about 1,750–2,200 m, Wuling is one of Taiwan's three great highland farms, along with Cingjing and Fushoushan, and a gateway to Shei-Pa National Park.\n\nPink cherry trees line the roads in early spring, and maples colour the valley in autumn. The clear creek is home to the rare Formosan landlocked salmon, introduced at the farm's ecology centre. Traffic controls are common in blossom season, so plan early.",
+      "description": "Set in the Qijiawan valley at about 1,740–2,200 m, Wuling is one of Taiwan's three great highland farms, along with Cingjing and Fushoushan, and a gateway to Shei-Pa National Park.\n\nPink cherry trees line the roads in early spring, and maples colour the valley in autumn. The clear creek is home to the rare Formosan landlocked salmon, introduced at the farm's ecology centre. Traffic controls are common in blossom season, so plan early.",
       "highlights": [
         "Cherry groves in early spring",
         "Habitat of the Formosan landlocked salmon",
@@ -1068,21 +1068,21 @@
         "Understated wood and stone carving",
         "A stroll through old Lukang"
       ],
-      "access": "Bus to Lukang from TRA Changhua Station or THSR Taichung Station",
+      "access": "Taiwan Tourist Shuttle Lukang Route (6936), or a bus to Lukang from TRA Changhua or HSR Taichung Station",
       "bestSeason": "Year-round (especially festive around the Dragon Boat Festival)",
-      "hours": "Check official notice"
+      "hours": "Daily 07:00–20:00 (check official notice)"
     },
     "changhua-tianwei-highway-garden": {
       "name": "Tianwei Highway Garden",
       "municipalityName": "Tianwei Township",
       "tagline": "Cycle between flower fields and garden shops",
-      "description": "Tianwei is one of Taiwan's key flower-growing areas. Since the Highway Garden was set up in 1973, nurseries, garden shops and flower fields have gathered along its roads.\n\nThe best way to explore is to rent a bike and ride country lanes past bonsai, succulents and seasonal blooms, stopping at a garden café. On winter nights, bulbs lit over the chrysanthemum fields to regulate flowering sparkle like a sea of stars, a sight unique to the area.",
+      "description": "Tianwei is one of Taiwan's key flower-growing areas. Planning for the Highway Garden began in 1973 and it formally opened in 1978; since then nurseries, garden shops and flower fields have gathered along its roads.\n\nThe best way to explore is to rent a bike and ride country lanes past bonsai, succulents and seasonal blooms, stopping at a garden café. On winter nights, bulbs lit over the chrysanthemum fields to regulate flowering sparkle like a sea of stars, a sight unique to the area.",
       "highlights": [
         "Cycling lanes through flower fields",
         "Succulent and potted-plant shops",
         "Glowing chrysanthemum fields on winter nights"
       ],
-      "access": "Bus or taxi from TRA Yuanlin or Tianzhong Station",
+      "access": "Yuanlin Bus or taxi from TRA Yuanlin Station",
       "bestSeason": "October–March (good blooms, cooler weather)",
       "hours": "Check official notice"
     },
@@ -1098,13 +1098,13 @@
       ],
       "access": "Easiest by car via Provincial Highway 17 or 61",
       "bestSeason": "September–November (winter monsoon winds are strong)",
-      "hours": "Check official notice"
+      "hours": "Check official notice; Fangyuan Lighthouse reopened in November 2026 after renovation"
     },
     "nantou-sun-moon-lake": {
       "name": "Sun Moon Lake",
       "municipalityName": "Yuchi Township",
       "tagline": "A mountain lake of ever-changing light",
-      "description": "Lying about 736 m above sea level, the lake takes its name from two parts said to resemble the sun and a crescent moon. It is the ancestral home of the Thao people, whose culture is closely tied to these waters and hills.\n\nTake a boat between Shuishe and Ita Thao piers, or cycle the shore to see the colours shift. Early mornings under thin mist are the most peaceful. Be sure to try Yuchi black tea and Thao snacks.",
+      "description": "Lying about 748 m above sea level, the lake takes its name from two parts said to resemble the sun and a crescent moon. It is the ancestral home of the Thao people, whose culture is closely tied to these waters and hills.\n\nTake a boat between Shuishe and Ita Thao piers, or cycle the shore to see the colours shift. Early mornings under thin mist are the most peaceful. Be sure to try Yuchi black tea and Thao snacks.",
       "highlights": [
         "Boat trips across the lake",
         "Lakeside cycling paths",
@@ -1124,9 +1124,9 @@
         "Cherry blossoms by day and night",
         "Ropeway link to Sun Moon Lake"
       ],
-      "access": "By ropeway from Sun Moon Lake, or connect from the Taiwan Tourist Shuttle Sun Moon Lake route",
+      "access": "By ropeway from Sun Moon Lake, or Taiwan Tourist Shuttle Sun Moon Lake Route (6670A) from HSR or TRA Taichung Station",
       "bestSeason": "February–March for cherry blossoms",
-      "hours": "Check official notice"
+      "hours": "Weekdays 09:30–17:00; weekends and national holidays 09:30–17:30 (check official notice)"
     },
     "nantou-cingjing-farm": {
       "name": "Cingjing Farm",
@@ -1138,9 +1138,9 @@
         "Central Mountain Range views",
         "Yunnan–Burmese cuisine"
       ],
-      "access": "Bus from Puli toward Cingjing, or drive Provincial Highway 14A",
+      "access": "Taiwan Tourist Shuttle Cingjing Route from Puli, or drive Provincial Highway 14A",
       "bestSeason": "Year-round (cool summers, spring flowers)",
-      "hours": "Check official notice"
+      "hours": "Daily 08:00–17:00 (check official notice)"
     },
     "nantou-hehuanshan": {
       "name": "Hehuanshan",
@@ -1154,7 +1154,7 @@
       ],
       "access": "By car on Provincial Highway 14A; check road conditions and controls first",
       "bestSeason": "May–June for rhododendrons, December–February for a chance of snow",
-      "hours": "Check official notice"
+      "hours": "Road access depends on weather. Snow-season controls run 1 January–1 March 2027, with night closures and snow chains required when icy; check official notice"
     },
     "nantou-xitou-nature-education-area": {
       "name": "Xitou Nature Education Area",
@@ -1168,7 +1168,7 @@
       ],
       "access": "Taiwan Tourist Shuttle Xitou route from THSR Taichung Station or central Taichung",
       "bestSeason": "Year-round (cool in summer, ginkgo in late autumn)",
-      "hours": "Check official notice"
+      "hours": "Entry from 07:00; no entry after 17:00 (check official notice)"
     },
     "nantou-jiji-station": {
       "name": "Jiji Station",
@@ -1196,13 +1196,13 @@
       ],
       "access": "TRA Jiji Line to Checheng Station",
       "bestSeason": "Year-round (plum and early cherry blossoms in January–February)",
-      "hours": "Check official notice"
+      "hours": "Recreation area 09:00–17:00; the Linban Road shops close on Tuesdays. Check official notice for individual venues"
     },
     "nantou-chung-tai-chan-monastery": {
       "name": "Chung Tai Chan Monastery",
       "municipalityName": "Puli Township",
       "tagline": "A monumental modern monastery above Puli",
-      "description": "Founded by Master Wei Chueh, Chung Tai is one of Taiwan's major Buddhist centres. The main building rises 136 m over 37 storeys, combining traditional Buddhist imagery with modern engineering, and can be seen from far away.\n\nIt won a Taiwan Architecture Award in 2002, and the huge stone statues and lofty halls inspire quiet awe. This is a place of practice, so keep your voice low and dress modestly. Ask ahead about guided tours to learn more.",
+      "description": "Founded by Master Wei Chueh, Chung Tai is one of Taiwan's major Buddhist centres. The main building rises 136 m, combining traditional Buddhist imagery with modern engineering, and can be seen from far away.\n\nIt won a Taiwan Architecture Award in 2002, and the huge stone statues and lofty halls inspire quiet awe. This is a place of practice, so keep your voice low and dress modestly. Ask ahead about guided tours to learn more.",
       "highlights": [
         "The 136 m main building",
         "Monumental stone statues",
@@ -1210,7 +1210,7 @@
       ],
       "access": "Bus or taxi from central Puli",
       "bestSeason": "Year-round",
-      "hours": "Check official notice"
+      "hours": "Daily 08:00–17:00 (check official notice)"
     },
     "nantou-dongpu-hot-spring": {
       "name": "Dongpu Hot Spring",
@@ -1222,7 +1222,7 @@
         "Start of the Batongguan historic trail",
         "Bunun community culture"
       ],
-      "access": "Bus from Shuili to Dongpu, or drive Provincial Highway 21",
+      "access": "Taiwan Tourist Shuttle Dongpu Route (6732, 6734) from Shuili, or drive Provincial Highway 21",
       "bestSeason": "October–March for bathing (avoid typhoons and heavy rain)",
       "hours": "Check official notice"
     },
@@ -1230,113 +1230,113 @@
       "name": "Beigang Chaotian Temple",
       "municipalityName": "Beigang Township",
       "tagline": "A great center of Mazu worship",
-      "description": "Chaotian Temple is Yunlin's best-known Mazu temple, called simply \"Mazu's palace\" by locals. Tradition says the monk Shubi landed at Bengang in 1694 with a statue of the goddess from Meizhou, and residents joined forces to build a temple in 1700.\n\nThe thatched hall gained a tiled roof in 1730, and the temple is now a national monument. Take time over the traditional decoration, then wander the surrounding streets to see how faith and daily life mix in this old river port.",
+      "description": "Chaotian Temple is Yunlin's best-known Mazu temple, called simply \"Mazu's palace\" by locals. Tradition says the monk Shubi landed at Bengang in 1694 with a statue of the goddess from Meizhou, and residents joined forces to build a temple in 1700.\n\nThe temple grew after a rebuilding in 1730 and is now a national monument. Take time over the traditional decoration, then wander the surrounding streets to see how faith and daily life mix in this old river port.",
       "highlights": [
         "National monument architecture",
         "Beigang Mazu worship",
         "Strolling the streets by the temple"
       ],
-      "access": "In Guangmin Village, central Beigang; reach the town by bus or car",
+      "access": "178 Zhongshan Road, Beigang; take a bus to Beigang from HSR Chiayi Station or TRA Douliu Station, then walk",
       "bestSeason": "All year; liveliest around Mazu's birthday in the third lunar month",
-      "hours": "Check official notice"
+      "hours": "05:00–24:00 (subject to temple notices)"
     },
     "yunlin-xiluo-bridge": {
       "name": "Xiluo Bridge",
       "municipalityName": "Xiluo Township",
       "tagline": "A ribbon of steel over the Zhuoshui River",
-      "description": "Xiluo Bridge spans the lower Zhuoshui River, joining Xiluo in Yunlin with Xizhou in Changhua. Its long run of Warren trusses creates a striking, rhythmic view and one of the most recognizable outlines on the central plains.\n\nOn its completion in 1952 it was second in length only to the Golden Gate Bridge and was nicknamed the greatest bridge in the Far East. Today it recalls Taiwan's postwar transport building, and pairs well with a walk through Xiluo town.",
+      "description": "Xiluo Bridge spans the lower Zhuoshui River, joining Xiluo in Yunlin with Xizhou in Changhua. Its long run of Warren trusses creates a striking, rhythmic view and one of the most recognizable outlines on the central plains.\n\nCompleted at the end of 1952 and opened in January 1953, it was nicknamed the greatest bridge in the Far East and recalls Taiwan's postwar transport building. It has been closed for repairs since December 2025; until it reopens you cannot go onto the deck, so plan a walk through Xiluo town instead.",
       "highlights": [
         "Warren steel trusses",
         "Wide Zhuoshui River views",
         "Nearby Xiluo town"
       ],
-      "access": "The southern end is in Xiluo; drive or take a bus to the town center",
+      "access": "The southern end is in Xiluo; drive or take a bus to the town. During the closure, traffic uses Xizhou Bridge on Provincial Highway 1",
       "bestSeason": "Cooler months from autumn to spring; soft light at dawn and dusk",
-      "hours": "Check official notice"
+      "hours": "Closed to all traffic for repairs, scheduled until 4 January 2027; check official notice for reopening"
     },
     "yunlin-janfusun-fancyworld": {
       "name": "Janfusun Fancyworld",
       "municipalityName": "Gukeng Township",
       "tagline": "A day of rides in the Gukeng foothills",
-      "description": "Janfusun Fancyworld lies in Yongguang Village, Gukeng, and covers more than 60 hectares, making it Yunlin's signature theme park. Its attractions spread across the foothills, with enough variety to fill a day for visitors of different ages.\n\nLeisure, amusement, culture and technology are its main themes, and events such as decorated anime car gatherings are often held here. Check ride and event information before setting out, and consider adding Gukeng's coffee and hill scenery to the trip.",
+      "description": "Janfusun Fancyworld lies in Yongguang Village, Gukeng, and is Yunlin's signature theme park. Its attractions spread across the foothills, with enough variety to fill a day for visitors of different ages.\n\nSeparate zones cater to thrill-seekers and to families with small children, while the water attractions open only in certain seasons. Check ride and event information before setting out, and consider adding Gukeng's coffee and hill scenery to the trip.",
       "highlights": [
         "Large amusement rides",
         "Foothill setting",
-        "Decorated anime car events"
+        "Zones for thrill-seekers and children"
       ],
-      "access": "In Yongguang Village, Gukeng; easiest by car, or check official transit details",
+      "access": "Bus or taxi from TRA Douliu Station; from HSR Yunlin Station, transfer via Douliu",
       "bestSeason": "Most comfortable from autumn to spring",
-      "hours": "Check official notice"
+      "hours": "Autumn/winter 2026: weekdays 09:20–17:30, weekends and holidays 09:20–18:00; ride times vary. Check official notice for long holidays and other seasons"
     },
     "yunlin-hand-puppet-museum": {
       "name": "Yunlin Hand Puppet Museum",
       "municipalityName": "Huwei Township",
       "tagline": "A world of puppets in an old government office",
-      "description": "This museum occupies the former Huwei District Office, completed in 1931 in the Imperial Crown style. Later a district office and police station, it is now a listed historic building whose solemn exterior contrasts nicely with the lively puppets inside.\n\nDisplays and performances introduce the charm of Taiwanese glove puppetry through its figures and stages. The museum also serves as a venue for the Yunlin International Puppet Festival, and makes a good starting point for exploring Huwei's older buildings.",
+      "description": "This museum occupies the former Huwei District Office, completed in 1931. The half-timbered building mixes several styles and once housed local administration and policing; it is now a listed historic building whose solemn exterior contrasts nicely with the lively puppets inside.\n\nDisplays and performances introduce the charm of Taiwanese glove puppetry through its figures and stages. The museum also serves as a venue for the Yunlin International Puppet Festival, and makes a good starting point for exploring Huwei's older buildings.",
       "highlights": [
         "Glove puppetry displays",
         "1931 district office building",
         "Puppet festival venue"
       ],
-      "access": "In Gong'an Village, central Huwei; reach the town by bus or car",
+      "access": "498 Linsen Road Sec. 1, Huwei; about 1 minute on foot from the Taisi Bus Huwei Station",
       "bestSeason": "All year; look out for the puppet festival",
-      "hours": "Check official notice"
+      "hours": "Wed–Sun and national holidays 10:00–18:00; closed Mon and Tue. Check official notice for opening days"
     },
     "chiayi-hinoki-village": {
       "name": "Hinoki Village",
       "municipalityName": "East District",
       "tagline": "Wooden houses and memories of forestry",
-      "description": "Hinoki Village preserves 29 historic buildings from the Japanese era. Once housing for the forestry authorities in a quarter known as Hinoki-cho, the 3.4-hectare site links Chiayi with Alishan's timber past through its houses, gardens and lanes.\n\nThe Chiayi Forestry Club, a city monument, deserves a closer look. The restored houses now have a creative and cultural role, inviting visitors to stroll and browse, while nearby Beimen Station continues the story of the Alishan Forest Railway.",
+      "description": "Hinoki Village preserves 30 historic buildings from the Japanese era. Once housing for the forestry authorities in a quarter known as Hinoki-cho, the 3.4-hectare site links Chiayi with Alishan's timber past through its houses, gardens and lanes.\n\nThe Chiayi Forestry Club, a city monument, has been closed for interior renovation since July 2025. The restored houses now have a creative and cultural role, inviting visitors to stroll and browse, while nearby Beimen Station continues the story of the Alishan Forest Railway.",
       "highlights": [
-        "29 historic buildings",
-        "Chiayi Forestry Club",
+        "30 historic buildings",
+        "Wooden residences and gardens",
         "Forest-themed creative shops"
       ],
-      "access": "Around Gonghe Road and Linsen East Road, near Beimen Station on the Alishan Forest Railway",
+      "access": "Around Gonghe Road and Linsen East Road, near Beimen Station on the Alishan Forest Railway; about 20 minutes on foot from TRA Chiayi Station",
       "bestSeason": "All year; autumn and winter are pleasant for walking",
-      "hours": "Check official notice"
+      "hours": "Daily 10:00–18:00; the Forestry Club is closed for interior renovation"
     },
     "chiayi-park": {
       "name": "Chiayi Park and Sun-Shooting Tower",
       "municipalityName": "East District",
       "tagline": "A tower rising from a leafy city park",
-      "description": "On the east side of the city, Chiayi Park connects with a baseball stadium, botanical garden and urban forest park. Its shaded paths make it a favorite place to enjoy greenery and a slower pace without leaving town.\n\nWithin the park stands the 12-story, 62-meter Sun-Shooting Tower, a prominent city landmark. The site once held Chiayi Shrine; its later Martyrs' Shrine burned down in 1994, and the tower was built to combine a new shrine with a landmark.",
+      "description": "On the east side of the city, Chiayi Park connects with a baseball stadium, botanical garden and urban forest park. Its shaded paths make it a favorite place to enjoy greenery and a slower pace without leaving town.\n\nWithin the park stands the 12-story, 62-meter Sun-Shooting Tower, a prominent city landmark. The site once held Chiayi Shrine; its later Martyrs' Shrine burned down in 1994, and the tower, combining a new shrine with a landmark, followed in 1998.",
       "highlights": [
         "62-meter tower",
         "Broad shady parkland",
         "History of Chiayi Shrine"
       ],
-      "access": "At Zhongshan Road and Qiming Road; accessible by city bus",
+      "access": "Off Qiming Road in East District; walk from the \"Chiayi Senior Commercial Vocational High School (Chiayi Park)\" bus stop",
       "bestSeason": "All year; spring and autumn are good for walks",
-      "hours": "Check official notice"
+      "hours": "Tower: Wed–Fri 09:00–17:00; Sat, Sun and national holidays 09:00–21:00; closed Mon and Tue. Check official notice"
     },
     "chiayi-old-prison": {
       "name": "Chiayi Old Prison",
       "municipalityName": "East District",
       "tagline": "Traces of another era behind high walls",
-      "description": "Construction of Chiayi Old Prison began in 1919 and finished in 1920, with operations starting in 1922. It is Taiwan's only fully preserved prison from the Japanese era, and its walls and layout still show how such institutions were run.\n\nDeclared a national monument in 2005, it opened to visitors in 2011 after restoration. Beyond the architecture, it encourages reflection on changing ideas about punishment and human rights. Check visiting and tour arrangements before you go.",
+      "description": "Chiayi Old Prison dates from 1919 and began operating in 1922. It is Taiwan's only fully preserved prison from the Japanese era, and its walls and layout still show how such institutions were run.\n\nDeclared a national monument in 2005, it opened to visitors in 2011 after restoration. Beyond the architecture, it encourages reflection on changing ideas about punishment and human rights. Check visiting and tour arrangements before you go.",
       "highlights": [
         "National monument",
         "Complete Japanese-era prison",
         "History of incarceration"
       ],
-      "access": "In Chiayi's East District, a short ride from the city center",
+      "access": "140 Weixin Road, East District; a short ride from the city center",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00 (last entry 16:40); closed Mon, Lunar New Year, Tomb Sweeping Day, Dragon Boat and Mid-Autumn festivals"
     },
     "chiayi-wenhua-road-night-market": {
       "name": "Wenhua Road Night Market",
       "municipalityName": "East District",
       "tagline": "Chiayi's flavors after dark",
-      "description": "The night market runs south from the Central Plaza area toward Chuiyang Road for about 400 to 500 meters. An ordinary city street by day, it becomes a pedestrian zone at night as lights, aromas and conversation fill the road.\n\nOnce chosen among Taiwan's top ten night markets, it is a good introduction to everyday eating in Chiayi. Arrive hungry, compare the snacks along the way, and enjoy how the city center changes pace after sunset.",
+      "description": "The night market runs south from the Central Fountain for about 400 to 500 meters. An ordinary city street by day, part of it becomes a pedestrian zone at night as lights, aromas and conversation fill the road.\n\nOnce shortlisted among Taiwan's top ten night markets, it is a good introduction to everyday eating in Chiayi. Arrive hungry, compare the snacks along the way, and enjoy how the city center changes pace after sunset.",
       "highlights": [
         "Local Chiayi snacks",
         "Evening pedestrian street",
         "Lively city center"
       ],
-      "access": "On Wenhua Road, between the Central Plaza and Chuiyang Road",
+      "access": "On Wenhua Road in the city center, running south from the Central Fountain",
       "bestSeason": "All year; liveliest after dusk",
-      "hours": "Check official notice"
+      "hours": "Stall hours vary; the Zhongzheng Road–Minzu Road section is pedestrian-only 19:00–23:00 on weekdays and 18:00–23:00 on weekends and holidays"
     },
     "chiayi-alishan-forest": {
       "name": "Alishan National Forest Recreation Area",
@@ -1348,9 +1348,9 @@
         "Walks among giant trees",
         "Alishan Forest Railway"
       ],
-      "access": "Bus or drive up from Chiayi; check official information for railway services",
+      "access": "Bus 7329 from HSR Chiayi Station or a 7322-series bus from TRA Chiayi Station to Alishan Transfer Station; check official notice for forest railway services",
       "bestSeason": "All year; blossoms in spring, frequent seas of cloud in autumn and winter",
-      "hours": "Check official notice"
+      "hours": "Open 24 hours; check official notice for facilities and trains"
     },
     "chiayi-npm-southern-branch": {
       "name": "National Palace Museum Southern Branch",
@@ -1362,9 +1362,9 @@
         "Contemporary museum architecture",
         "Lakeside walks"
       ],
-      "access": "Near Chiayi High Speed Rail Station; continue by bus or taxi",
+      "access": "BRT bus 7212 runs direct from HSR Chiayi Station; a free shuttle also operates (check official notice for times)",
       "bestSeason": "All year; autumn and winter suit outdoor walks",
-      "hours": "Check official notice"
+      "hours": "Tue–Fri 09:00–17:00; Sat, Sun and national holidays 09:00–18:00; closed Mon. Grounds 05:00–24:00"
     },
     "chiayi-fenqihu": {
       "name": "Fenqihu",
@@ -1376,9 +1376,9 @@
         "Railway lunch boxes",
         "Steam locomotive shed"
       ],
-      "access": "By Alishan Forest Railway or bus; check official schedules",
+      "access": "Alishan Forest Railway to Fenqihu Station, or buses from Chiayi that run via Fenqihu (7322A, 7322D, 7329A); check official schedules",
       "bestSeason": "All year; mornings and evenings are cool",
-      "hours": "Check official notice"
+      "hours": "Shop hours vary; check official notice for the engine shed"
     },
     "chiayi-high-heel-church": {
       "name": "High-Heel Wedding Church",
@@ -1390,49 +1390,49 @@
         "Wedding photo setting",
         "Budai seaside park"
       ],
-      "access": "Inside the seaside park in Budai; easiest by car",
+      "access": "From TRA Xinying Station take the Taiwan Tourist Shuttle 61 West Coast Express to the High-Heel Church stop; parking on site",
       "bestSeason": "Comfortable from autumn to spring; use sun protection in summer",
-      "hours": "Check official notice"
+      "hours": "Outdoor grounds open 24 hours; lit up 18:00–21:00. Check official notice during events"
     },
     "chiayi-aogu-wetland": {
       "name": "Aogu Wetland Forest Park",
       "municipalityName": "Dongshi Township",
       "tagline": "Where wetland meets lowland forest",
-      "description": "Aogu Wetland lies on the Dongshi coast, south of the Beigang River mouth, with protective woodland to the north and marshes to the south. Water, trees and farms sit side by side in a layered coastal landscape shaped by changing land use.\n\nThe forest park opened in 2012 and covers about 1,470 hectares, combining wetlands with planted lowland forest. It rewards a slow visit: bring binoculars and sun protection, and keep a respectful distance from wildlife.",
+      "description": "Aogu Wetland lies on the Dongshi coast, south of the Beigang River mouth. Taiwan Sugar once diked and reclaimed this land for farming, but subsidence and standing water turned parts of it back into wetland. Water, trees and farms now sit side by side in a layered coastal landscape.\n\nThe forest park opened in 2012 and covers about 1,470 hectares, combining wetlands with planted lowland forest. Black-faced spoonbills, cormorants and ducks gather in winter: bring binoculars and sun protection, and keep a respectful distance from wildlife.",
       "highlights": [
         "Coastal wetland scenery",
         "Lowland forest",
-        "Nature observation"
+        "Winter birdwatching"
       ],
-      "access": "Around Aogu Village in Dongshi; easiest by car",
-      "bestSeason": "Cooler autumn and winter months suit outdoor observation",
-      "hours": "Check official notice"
+      "access": "Around Aogu Village in Dongshi; easiest by car. By public transport, take a bus from Chiayi and change in Puzi",
+      "bestSeason": "November to March, when migratory birds are most numerous",
+      "hours": "Exhibition hall and Guanhai Tower: Tue–Sun 09:00–16:30; closed Mon and Lunar New Year's Eve"
     },
     "tainan-chihkan-tower": {
       "name": "Chihkan Tower",
       "municipalityName": "West Central District",
       "tagline": "Layers of Tainan history",
-      "description": "Chihkan Tower began as Fort Provintia, built under Dutch rule between 1653 and 1655. The fort had fallen into ruin by the Qing era, and temple buildings later rose on its remains, creating today's distinctive mix of histories.\n\nThe site includes remnants of the fort, the Sea God Temple and Wenchang Pavilion, along with nine tortoise-borne steles moved here in 1960. Look closely at the foundations, halls and stones to read the marks of different periods.",
+      "description": "Chihkan Tower began as Fort Provintia, built under Dutch rule in the early 1650s. The fort had fallen into ruin by the Qing era, and temple buildings later rose on its remains, creating today's distinctive mix of histories.\n\nThe site includes remnants of the fort, the Sea God Temple and Wenchang Pavilion, along with nine tortoise-borne steles moved here in 1960. Look closely at the foundations, halls and stones to read the marks of different periods.",
       "highlights": [
         "Remains of Fort Provintia",
         "Sea God Temple and Wenchang Pavilion",
         "Nine tortoise-borne steles"
       ],
-      "access": "In West Central District; take a bus from Tainan Station",
+      "access": "212 Minzu Road Sec. 2, West Central District; take a bus from Tainan Station to the Chihkan Tower stop",
       "bestSeason": "All year; autumn and winter are cooler",
-      "hours": "Check official notice"
+      "hours": "Daily 08:30–21:30 (tickets until 21:00)"
     },
     "tainan-anping-old-fort": {
       "name": "Anping Old Fort (Fort Zeelandia)",
       "municipalityName": "Anping District",
       "tagline": "Looking back to the Age of Sail",
-      "description": "Anping Old Fort grew from Fort Zeelandia, built by the Dutch East India Company. The main fortress was begun in 1624 and completed in 1634, later serving as a center of power under both the Dutch and the Zheng regime.\n\nWalls and building remains survive alongside a history hall, the Fort Zeelandia Museum and a lookout tower. Start with the ruins, then use the exhibits to picture the original fortress before continuing through Anping's streets.",
+      "description": "Anping Old Fort grew from Fort Zeelandia, built by the Dutch East India Company. The main fortress was begun in 1624 and completed in 1634, later serving as a center of power under both the Dutch and the Zheng regime.\n\nWalls and building remains survive alongside a history hall, the Zeelandia Museum and a lookout tower. Start with the ruins, then use the exhibits to picture the original fortress before continuing through Anping's streets.",
       "highlights": [
         "Fort Zeelandia remains",
         "Lookout tower",
         "Anping history displays"
       ],
-      "access": "In Anping District; accessible by bus from central Tainan",
+      "access": "82 Guosheng Road, Anping District; take a bus from Tainan Station to the Anping Old Fort stop",
       "bestSeason": "All year; autumn and winter are cooler",
       "hours": "Check official notice"
     },
@@ -1446,9 +1446,9 @@
         "Instruments, arms and armor",
         "Tainan Metropolitan Park"
       ],
-      "access": "In Tainan Metropolitan Park, Rende; near Bao'an railway station",
+      "access": "About 15 minutes on foot from TRA Bao'an Station, or take a bus from Bao'an Transfer Station",
       "bestSeason": "All year",
-      "hours": "Check official notice"
+      "hours": "09:30–17:30; closed Wed and Lunar New Year's Eve. Check official notice for other closures"
     },
     "tainan-sicao-green-tunnel": {
       "name": "Sicao Green Tunnel",
@@ -1460,65 +1460,65 @@
         "Ecological raft tours",
         "Sicao Dazhong Temple"
       ],
-      "access": "Beside Sicao Dazhong Temple in Annan; accessible by bus or car",
+      "access": "Beside Sicao Dazhong Temple in Annan; take city bus 10 or Taiwan Tourist Shuttle 98 from Tainan Station",
       "bestSeason": "Comfortable from autumn to spring; check the weather first",
-      "hours": "Check official notice"
+      "hours": "Daily 08:00–16:00; departures as posted on site"
     },
     "tainan-qigu-salt-mountain": {
       "name": "Qigu Salt Mountain",
       "municipalityName": "Qigu District",
       "tagline": "The story of salt beneath a white hill",
-      "description": "Built up from salt left by the former saltworks, the main hill at Qigu is about 20 meters high, roughly the height of seven stories. Its white slopes stand out on the coastal plain and have earned playful comparisons with Mount Fuji.\n\nSalt drying at Qigu ended in 2002, closing a 338-year chapter in Taiwan, and the site turned to tourism. Beyond its unusual scenery, the hill offers a way to understand the industry that shaped life on this southern coast.",
+      "description": "Built up from salt left by the former saltworks, the hill at Qigu is about as tall as a six-story building. Its white slopes stand out on the coastal plain, and visitors can climb it for a view of the surroundings.\n\nSalt drying at Qigu ended in 2002, closing a 338-year chapter in Taiwan, and the site turned to tourism. Beyond its unusual scenery, the hill offers a way to understand the industry that shaped life on this southern coast.",
       "highlights": [
-        "20-meter main salt hill",
+        "Climbable salt hill",
         "Taiwan's salt-making history",
         "Coastal plain scenery"
       ],
-      "access": "In Yancheng Village, Qigu; easiest by car",
+      "access": "Easiest by car; or take bus Blue 20 from Jiali Station. Only some Taiwan Tourist Shuttle 98 services extend here",
       "bestSeason": "Cooler in autumn and winter; bring sun protection on clear days",
-      "hours": "Check official notice"
+      "hours": "Mar–Oct 09:00–18:00; Nov–Feb 08:30–17:30; closed on the last two days of the lunar year and during typhoon closures"
     },
     "tainan-wushantou-reservoir": {
       "name": "Wushantou Reservoir",
       "municipalityName": "Guantian District",
       "tagline": "A coral-shaped lake with a winding shore",
-      "description": "Wushantou Reservoir spans Guantian and Liujia districts. The flooding of the Guantian River valley created an intricate shoreline that resembles spreading coral from above, giving the reservoir its lovely nickname, Coral Lake.\n\nBoth a working water facility and a scenic area, it combines calm water, hills and green spaces. Take a walk through the grounds, enjoy the shoreline, and consider how water links the surrounding land with everyday life.",
+      "description": "Wushantou Reservoir spans Guantian and Liujia districts. The flooding of the Guantian River valley created an intricate shoreline that resembles spreading coral from above, giving the reservoir its lovely nickname, Coral Lake.\n\nBoth a working water facility and a scenic area, it combines calm water, hills and green spaces. At the nearby Hatta Yoichi Memorial Park, restored Japanese-era residences tell the story of the reservoir, completed in 1930, and the Chianan Plain it serves.",
       "highlights": [
         "Coral Lake views",
-        "Waterworks",
+        "Hatta Yoichi Memorial Park",
         "Lakeside green spaces"
       ],
-      "access": "On the border of Guantian and Liujia; easiest by car",
+      "access": "Bus Orange 10 from TRA Longtian Station to the Wushantou Reservoir stop; easiest by car",
       "bestSeason": "Most comfortable from autumn to spring",
-      "hours": "Check official notice"
+      "hours": "Daily 08:00–17:30"
     },
     "tainan-guanziling-hot-spring": {
       "name": "Guanziling Hot Spring",
       "municipalityName": "Baihe District",
       "tagline": "Dark mud springs among the hills",
-      "description": "In the hills of Baihe, Guanziling is known for dark, cloudy mud springs of a kind rarely found in Taiwan. Developed during the Japanese era, it was counted with Beitou, Yangmingshan and Sichongxi among the island's four great hot springs.\n\nPeaks including Zhentou, Kantou and Dadong surround the resort area, adding quiet mountain scenery to the bathing experience. Stay overnight or set aside half a day for a stroll and a relaxing soak suited to your own condition.",
+      "description": "In the hills of Baihe, Guanziling is known for dark, cloudy mud springs of a kind rarely found in Taiwan. Developed during the Japanese era, it was counted with Beitou, Yangmingshan and Sichongxi among the island's four great hot springs.\n\nPeaks including Zhentou and Dadong surround the resort area, adding quiet mountain scenery to the bathing experience. Stay overnight or set aside half a day for a stroll and a relaxing soak suited to your own condition.",
       "highlights": [
         "Rare mud hot springs",
         "One of Taiwan's four great springs",
         "Mountain resort streets"
       ],
-      "access": "In Guanziling, Baihe; reach it by car or bus",
+      "access": "Chiayi Bus 7214 from TRA Chiayi Station, or bus Yellow 12 from Xinying or Baihe; Taiwan Tourist Shuttle 33 runs only on weekends and national holidays",
       "bestSeason": "Autumn and winter are best for bathing",
-      "hours": "Check official notice"
+      "hours": "Hours vary by bathhouse and hotel; check official notice"
     },
     "tainan-nankunshen-temple": {
       "name": "Nankunshen Daitian Temple",
       "municipalityName": "Beimen District",
       "tagline": "The head temple of Taiwan's royal lords",
-      "description": "This temple honors five divine lords, the Wufu Qiansui, named Li, Chi, Wu, Zhu and Fan. Its many branch temples have earned it the title of head temple of Taiwan's Wangye faith, while its imposing halls dominate the Beimen coastal plain.\n\nFine stone carving, painting and cut-and-paste ceramic decoration fill the complex. The building is a national monument and its traditions are recognized as national folk heritage. Look up at the ridges and beams, and observe temple etiquette.",
+      "description": "This temple honors five divine lords, the Wufu Qiansui, named Li, Chi, Wu, Zhu and Fan. Its many branch temples have earned it the title of head temple of Taiwan's Wangye faith, while its imposing halls dominate the Beimen coastal plain.\n\nFine stone carving, painting and cut-and-paste ceramic decoration fill the complex. The building is a national monument and its pilgrimage season is designated national folk heritage. The great outer gateway collapsed in a typhoon in July 2025 and awaits rebuilding; the temple itself remains open.",
       "highlights": [
         "Worship of the five lords",
         "Carving, painting and ceramic decoration",
         "National monument architecture"
       ],
-      "access": "In Beimen District; drive or check bus schedules",
-      "bestSeason": "All year; liveliest during temple festivals",
-      "hours": "Check official notice"
+      "access": "In Beimen District; buses run from Jiali and Xinying. Check official schedules",
+      "bestSeason": "All year; liveliest at the Wangye festival late in the fourth lunar month",
+      "hours": "Daily about 07:30–21:00; check temple notices"
     },
     "tainan-national-museum-taiwan-history": {
       "name": "National Museum of Taiwan History",
@@ -1530,9 +1530,9 @@
         "Stories of diverse communities",
         "Learning for families"
       ],
-      "access": "In Annan District; accessible by bus or car from central Tainan",
+      "access": "Bus 18 from Tainan Station to Heshun Transfer Station, then about 5 minutes on foot",
       "bestSeason": "All year, including rainy days",
-      "hours": "Check official notice"
+      "hours": "Tue–Sun 09:00–17:00 (last entry 16:30); closed Mon, or the next day when Monday is a national holiday; closed Lunar New Year's Eve and Day"
     },
     "kaohsiung-pier-2-art-center": {
       "name": "Pier-2 Art Center",
@@ -1762,29 +1762,29 @@
       "name": "Taroko National Park",
       "municipalityName": "Xiulin Township",
       "tagline": "A marble gorge cut by the Liwu River, reopening in stages after the quake",
-      "description": "Over the ages the Liwu River has carved sheer marble walls into the eastern flank of the Central Mountain Range. The Central Cross-Island Highway follows the gorge, one of Taiwan's defining landscapes.\n\nThe Hualien earthquake of 3 April 2024 badly damaged the park and only some areas are open. The Lushui area partly reopened in February 2026, while the worst-hit sites, such as Shakadang, may not return until after 2031. Always check notices before you go.",
+      "description": "Over the ages the Liwu River has carved sheer marble walls into the eastern flank of the Central Mountain Range. The Central Cross-Island Highway follows the gorge, one of Taiwan's defining landscapes.\n\nThe Hualien earthquake of 3 April 2024 badly damaged the park and only some areas are open. Taroko Terrace and Tianxiang can be visited, and the first part of the Lushui Trail reopened in February 2026. Swallow Grotto, Jiuqudong, Buluowan, the Eternal Spring Shrine and Shakadang remain closed, and the worst-hit sites, such as Shakadang, may not return until after 2031. Always check notices before you go.",
       "highlights": [
         "Marble gorge of the Liwu River",
-        "Lushui area, partly reopened in 2026",
+        "Lushui Trail, partly reopened in 2026",
         "Taroko Visitor Center at the gorge mouth"
       ],
-      "access": "From Hualien City via Highways 9 and 8. Highway 8 is under post-quake repair with timed traffic controls on some sections; check road conditions first",
+      "access": "From Hualien City via Highways 9 and 8. Because of post-quake repairs, traffic toward Tianxiang is let through at set times and the road closes at night; check road conditions first",
       "bestSeason": "Autumn and winter see fewer typhoons; avoid the gorge after heavy rain or earthquakes",
-      "hours": "Partially open; check park headquarters and Highway Bureau notices for trails and road control times"
+      "hours": "Partially open. Highway 8 between Tianxiang and Taroko opens five times a day and closes 18:30–06:30 (December 2026 rules, revised monthly); check park headquarters notices for trails"
     },
     "hualien-qingshui-cliff": {
       "name": "Qingshui Cliff",
       "municipalityName": "Xiulin Township",
       "tagline": "Mountain walls that plunge straight into the Pacific",
-      "description": "Qingshui Cliff rises between Heren and Chongde. Tectonic uplift raised its marble and gneiss, and waves then cut the rock into walls that drop almost vertically to the sea.\n\nOn clear days the water shifts from pale to deep blue below the grey rock. The old Suhua road near Heren was badly damaged in the 2024 earthquake and formally abandoned in January 2026, so view the cliffs from areas open on the Chongde side.",
+      "description": "Qingshui Cliff rises between Heren and Chongde. Tectonic uplift raised its marble and gneiss, and waves then cut the rock into walls that drop almost vertically to the sea.\n\nOn clear days the water shifts from pale to deep blue below the grey rock. The old Suhua road (Highway 9D) between Heren and Daqingshui was badly damaged in the 2024 earthquake and formally abandoned in January 2026, so view the cliffs from areas open on the Chongde side.",
       "highlights": [
         "Near-vertical sea cliffs",
         "Layered blues of the Pacific",
         "Coastal views from the Chongde side"
       ],
-      "access": "Drive north from Hualien City on Highway 9 to Chongde. The old Suhua road at Heren is abandoned; do not enter",
+      "access": "Drive north from Hualien City on Highway 9; the Chongde Trail beside the north portal of Chongde Tunnel leads to viewing platforms. The Huide Trail is closed after the quake and Highway 9D between Heren and Daqingshui is abandoned; do not enter",
       "bestSeason": "Clear days with calm seas; morning light is best",
-      "hours": "Check official notice"
+      "hours": "Partially open; the Chongde Trail is open as far as the second viewing platform. Check official notice"
     },
     "hualien-qixingtan": {
       "name": "Qixingtan Beach",
@@ -1796,15 +1796,15 @@
         "Mountains meeting the sea",
         "Pacific sunrise"
       ],
-      "access": "Just north of downtown Hualien; take a taxi, cycle or drive from Hualien Station",
+      "access": "From Hualien Station, take the Taiwan Tourist Shuttle Taroko line to the Qixingtan stop, or go by taxi or car; the nearest railway station is TRA Beipu",
       "bestSeason": "All year, with sunrise at dawn; stay away from the shore during typhoons and long swells",
-      "hours": "Check official notice"
+      "hours": "Beach: check official notice; visitor center 10:00–17:00"
     },
     "hualien-pine-garden": {
       "name": "Pine Garden",
       "municipalityName": "Hualien City",
       "tagline": "A wartime military building among old pines",
-      "description": "Built in 1942 at the foot of Meilun Hill, Pine Garden housed the military affairs office of the Japanese-era Karenko Prefecture. Its simple two-storey building, lined with arches, stands among tall old pines.\n\nTyphoon damage and a post-quake drop in visitors led it to close in September 2024, but it has since reopened after repairs. Tree shadows, exhibitions and distant sea views make it a quiet stop in the city.",
+      "description": "Built in 1942 at the foot of Meilun Hill, Pine Garden housed the military affairs office of the Japanese-era Karenko Prefecture. Its simple two-storey building, lined with arches, stands among tall old pines.\n\nTyphoon damage and a post-quake drop in visitors led it to close in September 2024, and it reopened in January 2025 after repairs. Tree shadows, exhibitions and distant sea views make it a quiet stop in the city.",
       "highlights": [
         "Historic building from 1942",
         "Grove of old pines",
@@ -1812,7 +1812,7 @@
       ],
       "access": "65 Songyuan Street, Hualien City; take a taxi or drive from Hualien Station",
       "bestSeason": "All year; the pine shadows are loveliest in the afternoon",
-      "hours": "Check official notice"
+      "hours": "09:00–18:00 (last entry 17:30); closed the second Tuesday of each month and Lunar New Year's Eve. Check official notice for summer and other exceptions"
     },
     "hualien-liyu-lake": {
       "name": "Liyu Lake",
@@ -1824,23 +1824,23 @@
         "Reflections of Mt. Liyu",
         "Lakeside walking and cycling"
       ],
-      "access": "Drive from Hualien City on Highway 9C",
+      "access": "Bus 303, 303B or 303C from Hualien Bus Station, beside the railway station, to the Liyu Lake north visitor center stop, or drive on Highway 9C",
       "bestSeason": "Spring and autumn are comfortable; the water is calmest in early morning",
-      "hours": "Check official notice"
+      "hours": "Lake open all day; visitor center 08:30–17:30"
     },
     "hualien-shitiping": {
       "name": "Shitiping",
       "municipalityName": "Fengbin Township",
       "tagline": "A stepped shore sculpted by waves",
-      "description": "North of Gangkou Village in Fengbin, layered rock runs toward the sea like a stone staircase. Volcanic conglomerate and white tuff form wave-cut platforms, channels and countless potholes.\n\nIt feels like an open-air geology classroom, and its tide pools and coral support abundant marine life. Watch for slippery rock and sudden waves as you walk.",
+      "description": "Southeast of Shiti Fishing Harbour in Fengbin, layered rock runs toward the sea like a stone staircase. Volcanic conglomerate and white tuff form wave-cut platforms, channels and countless potholes.\n\nIt feels like an open-air geology classroom, and its tide pools and coral support abundant marine life. Watch for slippery rock and sudden waves as you walk.",
       "highlights": [
         "Stair-like marine erosion",
         "Potholes and tide pools",
         "White tuff coastline"
       ],
-      "access": "Follow Highway 11 to the Shitiping Recreation Area in Fengbin; driving is easiest",
+      "access": "Hualien Bus 1140 or 1145 from Hualien Station to the Shitiping Recreation Area stop, or drive on Highway 11",
       "bestSeason": "Clear spring and autumn days at low tide with calm seas",
-      "hours": "Check official notice"
+      "hours": "Open all day"
     },
     "hualien-liushidan-mountain": {
       "name": "Liushidan Mountain",
@@ -1850,25 +1850,25 @@
       "highlights": [
         "Daylily fields in August and September",
         "Views over the East Rift Valley",
-        "Rolling highland farms"
+        "Rolling hillside farms"
       ],
-      "access": "The nearest TRA stations are around Fuli and Dongzhu; continue uphill by road. Roads are narrow and may be controlled in flower season",
+      "access": "TRA Dongzhu is the nearest station; travellers usually change to a taxi at Fuli or Yuli. Mountain roads are narrow, and controls such as one-way traffic are common in flower season",
       "bestSeason": "Daylily season, August to September",
       "hours": "Check official notice"
     },
     "taitung-sanxiantai": {
       "name": "Sanxiantai",
       "municipalityName": "Chenggong Township",
-      "tagline": "An arched bridge to an islet off the east coast",
-      "description": "Sanxiantai combines a small offshore island with a coral-reef coast, covering about 22 hectares. A wave-like footbridge of many arches links it to the mainland, the signature view of the east coast.\n\nThe Amis call the place Pisirian, meaning a place for herding goats. Coastal plants and sea-carved rock are protected here as a nature reserve, so keep to the path and leave everything in place.",
+      "tagline": "An islet and arched bridge on the east coast; the bridge is closed for repairs",
+      "description": "Sanxiantai combines a coral-reef coast with an offshore island of about 22 hectares. A wave-like footbridge of eight arches reaches toward the islet, the signature view of the east coast.\n\nThe bridge closed for repairs in May 2026 and work is due to finish at the end of 2027, so the islet cannot be reached on foot until then. The mainland side and its pebble shore stay open for sea views and sunrise. The Amis call the place Pisirian, meaning a place for herding goats.",
       "highlights": [
-        "Wave-shaped arched footbridge",
+        "Wave-shaped eight-arch bridge (under repair, view from shore only)",
         "Coral reef and sea-carved rock",
         "Pacific sunrise"
       ],
       "access": "About 3 km northeast of central Chenggong, off Highway 11",
-      "bestSeason": "All year, with sunrise at dawn; stay off the bridge in rough seas",
-      "hours": "Check official notice"
+      "bestSeason": "All year, with sunrise at dawn; keep away from the shore in rough seas",
+      "hours": "Grounds open all day; bridge closed until the end of 2027 (expected). Visitor center 08:30–17:00, closed Lunar New Year's Eve"
     },
     "taitung-mr-brown-avenue": {
       "name": "Mr. Brown Avenue",
@@ -1880,9 +1880,9 @@
         "The famous bishopwood tree",
         "Cycling between paddies"
       ],
-      "access": "Rent a bicycle near TRA Chishang Station; vehicles are restricted on field roads, so follow local signs",
-      "bestSeason": "When the rice is lush green or golden, around the June and November harvests",
-      "hours": "Check official notice"
+      "access": "Rent a bicycle near TRA Chishang Station; only cyclists and pedestrians may enter, and cars and motorcycles are banned",
+      "bestSeason": "When the rice turns golden, around May to June and late October to early November",
+      "hours": "Open all day"
     },
     "taitung-luye-highland": {
       "name": "Luye Highland",
@@ -1894,21 +1894,21 @@
         "Panoramic grass slopes",
         "Nearby tea fields"
       ],
-      "access": "Taxi or drive from TRA Luye Station; check the organiser's notices for festival shuttles and traffic controls",
+      "access": "From TRA Luye Station, take the Taiwan Tourist Shuttle Luye line to the Luye Highland stop, or go by taxi or car; check the organiser's notices for festival shuttles and traffic controls",
       "bestSeason": "Summer for the balloon festival; spring and autumn for walking",
-      "hours": "Check official notice"
+      "hours": "Open all day; visitor center 08:30–17:30"
     },
     "taitung-zhiben-hot-spring": {
       "name": "Zhiben Hot Springs",
       "municipalityName": "Beinan Township",
       "tagline": "A mountain hot-spring village in the Zhiben valley",
-      "description": "Springs emerge along the Zhiben River from the metamorphic slate of the Central Mountain Range. Hotels and bathhouses are scattered along the valley, divided into outer and inner spring areas.\n\nAfter a soak, head deeper into the valley for a shady walk in Zhiben National Forest Recreation Area. Rockfall can follow rain, so check that it is open first.",
+      "description": "Springs line the Zhiben River valley, with clear, odourless, alkaline sodium bicarbonate water. Hotels and bathhouses are scattered along the valley, divided into outer and inner spring areas.\n\nAfter a soak, head deeper into the valley for a shady walk in Zhiben National Forest Recreation Area. Rockfall can follow rain, so check that it is open first.",
       "highlights": [
         "Bathing in a river valley",
         "Outer and inner spring areas",
         "National forest recreation area nearby"
       ],
-      "access": "Bus or taxi from TRA Zhiben Station, about 6 km to the outer spring area",
+      "access": "Bus or taxi from TRA Zhiben Station, about 5–6 km to the outer spring area",
       "bestSeason": "Autumn and winter for bathing",
       "hours": "Varies by hotel; check with each operator"
     },
@@ -1922,15 +1922,15 @@
         "Austronesian and Indigenous cultures",
         "Postmodern architecture"
       ],
-      "access": "Near TRA Kangle Station, or by taxi from Taitung Station",
+      "access": "About 500 m from TRA Kangle Station, or by taxi from Taitung Station",
       "bestSeason": "All year; ideal for rainy days and summer afternoons",
-      "hours": "Tue–Sun 09:00–17:00 (tickets until 16:30); closed Mondays. Check official notice for public holidays and Lunar New Year"
+      "hours": "Tue–Sun 09:00–17:00 (tickets until 16:30); closed Mondays except public holidays, and from two days before Lunar New Year through New Year's Day. Check official notice for other closures"
     },
     "ludao-white-terror-memorial-park": {
       "name": "Green Island White Terror Memorial Park",
       "municipalityName": "Ludao Township",
       "tagline": "Facing the authoritarian era by the sea on Green Island",
-      "description": "Green Island is known for blue water, but political prisoners were held here during the White Terror. The park preserves the New Life Correction Center and Oasis Villa sites under the National Human Rights Museum.\n\nOasis Villa was established in 1972, and its cramped cells and radiating prison wings leave visitors silent. Outside, the human rights monument faces the Pacific as a reminder that freedom was hard won.",
+      "description": "Green Island is known for blue water, but political prisoners were held here during the White Terror. The park preserves the New Life Correction Center and Oasis Villa sites under the National Human Rights Museum.\n\nOasis Villa was established in 1972, and its cramped cells and radiating prison wings leave visitors silent. The park's human rights monument stands by the sea as a reminder that freedom was hard won.",
       "highlights": [
         "Oasis Villa prison",
         "New Life Correction Center site",
@@ -1938,7 +1938,7 @@
       ],
       "access": "Ferry from Fugang Harbour in Taitung to Nanliao Harbour, then scooter or local transport; sailings depend on sea conditions",
       "bestSeason": "Late spring to early autumn; winter monsoon winds make crossings rough",
-      "hours": "Check official notice"
+      "hours": "May–September daily 09:00–17:00; October–April Tue–Sun 09:00–17:00, closed Mondays except public holidays. Closed Lunar New Year's Eve and the first two days of the new year. Oasis Villa stays open during restoration, with a changed entrance"
     },
     "lanyu-orchid-island": {
       "name": "Lanyu (Orchid Island)",
@@ -1950,7 +1950,7 @@
         "Traditional semi-underground houses",
         "Sea-carved rocks around the island"
       ],
-      "access": "Small plane or ferry from Taitung, with summer ferries from Houbihu in Pingtung; services depend heavily on weather",
+      "access": "About 25 minutes by small plane from Taitung, or 2–3 hours by ferry from Fugang Harbour to Kaiyuan Harbour. Ferries from Houbihu in Pingtung stop from about October to March. Services depend heavily on weather",
       "bestSeason": "April to September for calmer seas; flying-fish season runs roughly February to June, so follow village rules",
       "hours": "Island open at all times; follow local rules for villages and shops"
     },
@@ -2036,13 +2036,13 @@
       ],
       "access": "By car, scooter or taxi from Kinmen Airport or Shuitou Pier; southeast of Gugang Lake in Jincheng",
       "bestSeason": "All year; the tunnel is pleasantly cool in summer",
-      "hours": "Check official notice"
+      "hours": "Daily 08:30–17:00; may close on Lunar New Year's Eve and during events such as the tunnel music festival. Check official notice"
     },
     "kinmen-guningtou-battle-museum": {
       "name": "Guningtou Battle Museum",
       "municipalityName": "Jinning Township",
       "tagline": "At the scene of the 1949 beachhead battle",
-      "description": "The Battle of Guningtou in 1949 was a turning point for the Taiwan Strait. Founded in 1984 and reopened in 2001, the museum retells it through artefacts, paintings and film.\n\nA bronze of charging soldiers and two M5A1 tanks stand outside. Nearby, the bullet-scarred Beishan Old Western-style House carries the story from the display case into the village.",
+      "description": "The Battle of Guningtou in 1949 was a turning point for the Taiwan Strait. Founded in 1984 and reopened after renovation in October 2024, the museum retells it through artefacts, oil paintings and immersive film.\n\nA bronze of charging soldiers and two M5A1 tanks stand outside. Nearby, the bullet-scarred Beishan Old Western-style House carries the story from the display case into the village.",
       "highlights": [
         "Artefacts of the battle",
         "M5A1 tanks on display",
@@ -2050,27 +2050,27 @@
       ],
       "access": "By car, scooter or taxi from Kinmen Airport or Shuitou Pier; in the Guningtou area of Jinning",
       "bestSeason": "All year; autumn is comfortable",
-      "hours": "Check official notice"
+      "hours": "Daily 08:30–17:00; check official notice for closures such as Lunar New Year's Eve"
     },
     "kinmen-folk-culture-village": {
       "name": "Kinmen Folk Culture Village (Shanhou)",
       "municipalityName": "Jinsha Township",
       "tagline": "Rows of swallowtail roofs in a Minnan village",
-      "description": "At Shanhou in Jinsha, rows of traditional southern Fujianese houses climb the foot of the hill, their swallowtail ridges lined up one behind another. It was chosen among Taiwan's 100 historic building sights.\n\nStraight lanes reveal brickwork, stone carving and timber details that reflect the pride of families with overseas ties. People still live here, so keep your voice low and respect private spaces.",
+      "description": "At Shanhou in Jinsha, 18 traditional southern Fujianese buildings line the foot of the hill, their swallowtail ridges one behind another. Wang Guozhen and his son Wang Jingxiang, merchants in Japan, paid for them, and they were completed in 1900.\n\nStraight lanes reveal brickwork, stone carving and timber details that reflect the pride of families with overseas ties. People still live here, so keep your voice low and respect private spaces.",
       "highlights": [
         "Rows of traditional Minnan houses",
         "Swallowtail ridges and fine carving",
         "Heritage of overseas Chinese families"
       ],
-      "access": "By car, scooter or taxi from Kinmen Airport or Shuitou Pier; at Shanhou in northeastern Jinsha",
+      "access": "From Shanwai Bus Station, take bus 25 or Taiwan Tourist Shuttle Line C to Shanhou, or go by car, scooter or taxi",
       "bestSeason": "All year; morning light is soft",
-      "hours": "Check official notice"
+      "hours": "Daily 08:30–17:00 (the Tourism Administration lists 08:00 opening); check official notice for changes"
     },
     "kinmen-chen-jinglan-mansion": {
       "name": "Chen Jing-lan Mansion",
       "municipalityName": "Jinhu Township",
       "tagline": "Kinmen's largest mansion built with overseas wealth",
-      "description": "Chen Jing-lan, a Kinmen merchant in the Dutch East Indies, built this house between 1917 and 1921. Its white arcades look toward Liaoluo Bay, and it is the largest Western-style mansion in Kinmen.\n\nThe army used it during the years of military administration. Restored and opened after martial law ended, it was registered as a historic building in 2003. One house sums up a century of change on the island.",
+      "description": "Chen Jing-lan, a Kinmen merchant who traded in Singapore and the Dutch East Indies, built this house between 1917 and 1921. Its white arcades look toward Liaoluo Bay, and it is the largest Western-style mansion in Kinmen.\n\nAfter 1949 it served as army quarters, a hospital, a school and a soldiers' holiday centre. It was registered as a historic building in 2003 and opened to visitors in 2008 after restoration. One house sums up a century of change on the island.",
       "highlights": [
         "White arcaded façade",
         "Story of a returning merchant",
@@ -2078,7 +2078,7 @@
       ],
       "access": "By car, scooter or taxi from Kinmen Airport or Shuitou Pier; in Chenggong Village, Jinhu",
       "bestSeason": "All year; afternoons are good for photos",
-      "hours": "Check official notice"
+      "hours": "Daily 08:30–17:30; check official notice for changes"
     },
     "kinmen-bada-tower": {
       "name": "Bada Tower",
@@ -2104,23 +2104,23 @@
         "Bay view of Turtle Island",
         "Stepped lanes and cafés"
       ],
-      "access": "Fly to Beigan Airport or take a ferry from Nangan, then scooter or taxi",
+      "access": "Fly to Beigan Airport or take a ferry from Nangan, then take the local bus to the Qinbi stop, or go by scooter or taxi",
       "bestSeason": "May to September is more settled; spring fog often disrupts flights",
-      "hours": "The village is an open area; shops and guesthouses set their own hours"
+      "hours": "Village open all day; shops and guesthouses set their own hours"
     },
     "matsu-beihai-tunnel": {
       "name": "Beihai Tunnel (Nangan)",
       "municipalityName": "Nangan Township",
-      "tagline": "Hidden waterways beneath a granite shore",
-      "description": "Beihai Tunnel was dug in the Cold War as an underground dock for small boats, with channels crossing through the granite. Dim light and mirror-like water make the space feel even deeper.\n\nThe walkway opens with the tides, and sculling boats also run inside. In spring and summer you may see the blue tears, a glow made by tiny marine organisms, though nature decides whether they appear.",
+      "tagline": "Hidden waterways beneath a granite shore; walkway closed for repairs",
+      "description": "Beihai Tunnel was dug from 1968 as an underground dock for small boats. Its waterways, about 640 metres in all, cross in a grid through the granite, and dim light and mirror-like water make the space feel even deeper.\n\nThe interior walkway is closed for repairs from 1 October 2026 to 31 March 2027. Normally it opens at low tide, and sculling boat trips also run. In spring and summer you may see the blue tears, a glow made by tiny marine organisms, though nature decides whether they appear.",
       "highlights": [
         "Grid of underground waterways",
         "Sculling boat rides",
         "Blue tears in spring and summer"
       ],
       "access": "Scooter or taxi from Nangan Airport or Fu'ao Harbour; in Ren'ai Village, Nangan",
-      "bestSeason": "April to September offers the best chance of blue tears",
-      "hours": "Walkway hours follow the tides; check the Matsu National Scenic Area notice each day"
+      "bestSeason": "April to September for blue tears, most often April to June",
+      "hours": "Interior walkway closed until 31 March 2027; normally open according to the tides. Ask the Matsu National Scenic Area about boat trips during the works"
     },
     "matsu-dongyong-lighthouse": {
       "name": "Dongyong Lighthouse",
@@ -2134,13 +2134,13 @@
       ],
       "access": "Ferry from Keelung or Nangan to Zhongzhu Harbour, then scooter or taxi; sailings depend on the sea",
       "bestSeason": "May to September, when seas are calmer",
-      "hours": "Check official notice"
+      "hours": "April–October 09:00–18:00; November–March 09:00–17:00. Closed Mondays, adjusted around public holidays; check official notice"
     },
     "matsu-dongju-lighthouse": {
       "name": "Dongju Lighthouse (Dongquan Lighthouse)",
       "municipalityName": "Juguang Township",
       "tagline": "A granite light guarding the Min River mouth",
-      "description": "Also called Dongquan Lighthouse, this granite tower stands on a hill on Dongju Island. It long guided ships to and from Mawei in Fuzhou and is now a national monument.\n\nA long low wall beside the white tower sheltered keepers walking in strong wind. Grassy slopes open to the sea, and the site pairs well with the Dapu Inscription in the island's south for an unhurried day.",
+      "description": "Also called Dongquan Lighthouse, this granite tower was lit in 1872 on high ground at the northeast corner of Dongju Island. It long guided ships to and from Mawei in Fuzhou and is now a national monument.\n\nA low white wall about 30 metres long, between the tower and the office, kept the wind from blowing out the keepers' kerosene lamps. The site reopened in September 2025 after restoration. Grassy slopes open to the sea, and the site pairs well with the Dapu Inscription in the island's south for an unhurried day.",
       "highlights": [
         "Granite national monument",
         "White windbreak wall",
@@ -2148,7 +2148,7 @@
       ],
       "access": "Ferry from Fu'ao Harbour on Nangan to Meng'ao Harbour, then walk or ride; sailings depend on the sea",
       "bestSeason": "May to September, with calmer seas and good walking weather",
-      "hours": "Check official notice"
+      "hours": "April–October 09:00–18:00; November–March 09:00–17:00. Closed Mondays, adjusted around public holidays; check official notice"
     }
   }
 }

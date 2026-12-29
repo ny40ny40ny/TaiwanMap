@@ -21,7 +21,7 @@
         "遠望基隆山與海景",
         "茶館與在地小吃"
       ],
-      "access": "臺鐵瑞芳車站轉乘公車",
+      "access": "臺鐵瑞芳車站轉乘788或1062等公車，約15分鐘",
       "bestSeason": "秋季至春季，傍晚燈籠點亮時",
       "hours": "老街全天開放，店家營業時間各異"
     },
@@ -34,7 +34,7 @@
         "Views of Keelung Mountain and the sea",
         "Teahouses and local snacks"
       ],
-      "access": "Bus from TRA Ruifang Station",
+      "access": "Bus 788 or 1062 from TRA Ruifang Station, about 15 min",
       "bestSeason": "Autumn to spring, at dusk when the lanterns light up",
       "hours": "Streets always open; shop hours vary"
     },
@@ -47,7 +47,7 @@
         "基隆山と海の眺め",
         "茶館と地元の軽食"
       ],
-      "access": "台鉄瑞芳駅からバス",
+      "access": "台鉄瑞芳駅から788番・1062番などのバスで約15分",
       "bestSeason": "秋から春、提灯が灯る夕暮れ時",
       "hours": "街歩きは終日可、営業時間は店舗により異なる"
     }
@@ -68,41 +68,41 @@
     "nameJa": "新北市立黄金博物館",
     "zh": {
       "tagline": "走進金瓜石的礦業記憶",
-      "description": "金瓜石蘊藏金礦與銅礦，曾是重要的金屬礦山。礦場停產後，舊有建築重新規劃為生態博物館，於2004年開館，保存礦業聚落的樣貌。\n\n園區散布在山坡上，展示採礦歷史與金屬工藝，也能看到1922年興建的太子賓館外觀與庭園。很適合與鄰近的九份安排在同一天。",
+      "description": "金瓜石蘊藏金礦與銅礦，曾是重要的金屬礦山。礦場停產後，舊有建築重新規劃為生態博物館，於2004年開館，保存礦業聚落的樣貌。\n\n園區散布在山坡上，展示採礦歷史與金屬工藝。1922年興建的太子賓館正在修復、暫停開放，預計2029年底完工。很適合與鄰近的九份安排在同一天。",
       "highlights": [
         "礦業歷史與金屬工藝展示",
-        "1922年興建的太子賓館",
+        "鄰近九份，可同日順遊",
         "山坡上的礦業聚落景觀"
       ],
-      "access": "臺鐵瑞芳車站轉乘公車",
+      "access": "臺鐵瑞芳車站轉乘788公車，或由臺北忠孝復興站搭1062公車至「金瓜石」站",
       "bestSeason": "秋季至春季",
-      "hours": "依官方公告"
+      "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）"
     },
     "en": {
       "municipalityName": "Ruifang District",
       "tagline": "Mining memories of Jinguashi",
-      "description": "Jinguashi's gold and copper once made it a major metal mine. After production ended, the old mine buildings were turned into an ecomuseum, opened in 2004, that preserves the character of the mining settlement.\n\nIts buildings are spread over a hillside and cover mining history and metal craft. You can also see the exterior and garden of the Crown Prince Chalet, built in 1922. It pairs well with nearby Jiufen in a single day.",
+      "description": "Jinguashi's gold and copper once made it a major metal mine. After production ended, the old mine buildings were turned into an ecomuseum, opened in 2004, that preserves the character of the mining settlement.\n\nIts buildings are spread over a hillside and cover mining history and metal craft. The Crown Prince Chalet, built in 1922, is closed for restoration that is due to finish at the end of 2029. The museum pairs well with nearby Jiufen in a single day.",
       "highlights": [
         "Mining history and metal craft exhibits",
-        "The 1922 Crown Prince Chalet",
+        "Easy to combine with nearby Jiufen",
         "Hillside mining settlement scenery"
       ],
-      "access": "Bus from TRA Ruifang Station",
+      "access": "Bus 788 from TRA Ruifang Station, or bus 1062 from Zhongxiao Fuxing Station in Taipei, to Jinguashi",
       "bestSeason": "Autumn to spring",
-      "hours": "Check official notice"
+      "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
     "ja": {
       "municipalityName": "瑞芳区",
       "tagline": "金瓜石の鉱山の記憶をたどる",
-      "description": "金瓜石は金と銅を産し、かつては主要な金属鉱山でした。閉山後、鉱山の建物を活用したエコミュージアムとして2004年に開館し、鉱山集落の姿を今に伝えています。\n\n施設は山の斜面に点在し、採掘の歴史や金属工芸を紹介します。1922年に建てられた太子賓館の外観と庭園も見られ、近くの九份と合わせて一日で巡るのに向いています。",
+      "description": "金瓜石は金と銅を産し、かつては主要な金属鉱山でした。閉山後、鉱山の建物を活用したエコミュージアムとして2004年に開館し、鉱山集落の姿を今に伝えています。\n\n施設は山の斜面に点在し、採掘の歴史や金属工芸を紹介します。1922年築の太子賓館は修復工事のため公開休止中で、2029年末に完工予定です。近くの九份と合わせて一日で巡るのに向いています。",
       "highlights": [
         "鉱山史と金属工芸の展示",
-        "1922年築の太子賓館",
+        "近くの九份と同じ日に巡れる立地",
         "斜面に広がる鉱山集落の景観"
       ],
-      "access": "台鉄瑞芳駅からバス",
+      "access": "台鉄瑞芳駅から788番、または台北の忠孝復興駅から1062番のバスで「金瓜石」下車",
       "bestSeason": "秋から春",
-      "hours": "公式案内をご確認ください"
+      "hours": "平日9:30～17:00、休日9:30～18:00、毎月第1月曜休館（祝日の場合は翌日）"
     }
   },
   {
@@ -127,9 +127,9 @@
         "紅磚拱廊的前英國領事官邸",
         "淡水河口景觀"
       ],
-      "access": "捷運淡水站轉乘公車",
+      "access": "捷運淡水站轉乘紅26或836公車至「紅毛城」站",
       "bestSeason": "秋季至春季，午後至黃昏",
-      "hours": "依官方公告"
+      "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）"
     },
     "en": {
       "municipalityName": "Tamsui District",
@@ -140,9 +140,9 @@
         "Red-brick former British consular residence",
         "Views of the Tamsui River mouth"
       ],
-      "access": "Bus from MRT Tamsui Station",
+      "access": "Bus R26 (紅26) or 836 from MRT Tamsui Station to the Fort San Domingo stop",
       "bestSeason": "Autumn to spring, late afternoon",
-      "hours": "Check official notice"
+      "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
     "ja": {
       "municipalityName": "淡水区",
@@ -153,9 +153,9 @@
         "赤れんがの旧英国領事官邸",
         "淡水河口の眺望"
       ],
-      "access": "MRT淡水駅からバス",
+      "access": "MRT淡水駅から「紅26」または836番バスで「紅毛城」下車",
       "bestSeason": "秋から春、午後から夕方",
-      "hours": "公式案内をご確認ください"
+      "hours": "平日9:30～17:00、休日9:30～18:00、毎月第1月曜休館（祝日の場合は翌日）"
     }
   },
   {
@@ -180,9 +180,9 @@
         "成群的蕈狀岩與燭臺石",
         "海蝕洞與單面山地形"
       ],
-      "access": "臺北搭國光客運1815至「野柳」站，步行約8–10分鐘",
+      "access": "臺北搭國光客運1815，或臺鐵基隆車站搭基隆客運790，至「野柳」站步行前往",
       "bestSeason": "春季與秋季，避開強風大浪",
-      "hours": "依官方公告"
+      "hours": "08:00–17:00，夏季延長至18:00，依官方公告"
     },
     "en": {
       "municipalityName": "Wanli District",
@@ -193,9 +193,9 @@
         "Clusters of mushroom and candle rocks",
         "Sea caves and cuesta landforms"
       ],
-      "access": "Kuo-Kuang Bus 1815 from Taipei to Yehliu, then an 8–10 min walk",
+      "access": "Kuo-Kuang Bus 1815 from Taipei, or Keelung Bus 790 from TRA Keelung Station, to Yehliu, then walk",
       "bestSeason": "Spring and autumn, avoiding rough seas",
-      "hours": "Check official notice"
+      "hours": "08:00–17:00, to 18:00 in summer; check official notice"
     },
     "ja": {
       "municipalityName": "万里区",
@@ -206,9 +206,9 @@
         "キノコ岩と燭台石の群れ",
         "海食洞とケスタ地形"
       ],
-      "access": "台北から国光客運1815で「野柳」下車、徒歩約8～10分",
+      "access": "台北から国光客運1815番、または基隆駅から基隆客運790番で「野柳」下車、徒歩",
       "bestSeason": "春と秋、強風・高波の日は避ける",
-      "hours": "公式案内をご確認ください"
+      "hours": "8:00～17:00、夏季は18:00まで。公式案内をご確認ください"
     }
   },
   {
@@ -233,9 +233,9 @@
         "可看見平溪線列車的觀瀑吊橋",
         "免費入園的觀景步道"
       ],
-      "access": "臺鐵平溪線十分車站，經十分遊客中心步行前往",
+      "access": "臺鐵平溪線十分車站步行，經十分遊客中心後約15分鐘可達園區",
       "bestSeason": "春季至秋季，雨後水量較豐",
-      "hours": "約09:00–17:00，夏季可能延長，依官方公告"
+      "hours": "09:00–17:00，5–9月延長至18:00；閉園前30分鐘停止入園"
     },
     "en": {
       "municipalityName": "Pingxi District",
@@ -246,9 +246,9 @@
         "Suspension bridge with Pingxi Line views",
         "Free-entry park with viewing paths"
       ],
-      "access": "Walk from Shifen Station (TRA Pingxi Line) via the visitor center",
+      "access": "Walk from Shifen Station (TRA Pingxi Line); the park is about 15 min beyond the visitor center",
       "bestSeason": "Spring to autumn, fuller after rain",
-      "hours": "About 09:00–17:00, may be extended in summer; check official notice"
+      "hours": "09:00–17:00, to 18:00 May–September; last entry 30 min before closing"
     },
     "ja": {
       "municipalityName": "平渓区",
@@ -259,9 +259,9 @@
         "平渓線の列車が見えるつり橋",
         "入園無料の展望遊歩道"
       ],
-      "access": "台鉄平渓線十分駅から十分遊客中心を経て徒歩",
+      "access": "台鉄平渓線十分駅から徒歩。十分遊客中心から園入口まで約15分",
       "bestSeason": "春から秋、雨の後は水量が豊富",
-      "hours": "9:00～17:00頃、夏季は延長の場合あり。公式案内をご確認ください"
+      "hours": "9:00～17:00、5～9月は18:00まで。最終入園は閉園30分前"
     }
   },
   {
@@ -288,7 +288,7 @@
       ],
       "access": "捷運新店站轉乘849公車至烏來，再步行或搭烏來台車",
       "bestSeason": "春季賞櫻，秋冬泡湯",
-      "hours": "依官方公告"
+      "hours": "瀑布全天可賞；烏來台車09:00–17:00（7、8月至18:00），每月第一個星期二保養停駛"
     },
     "en": {
       "municipalityName": "Wulai District",
@@ -301,7 +301,7 @@
       ],
       "access": "Bus 849 from MRT Xindian Station to Wulai, then walk or take the Wulai log cart",
       "bestSeason": "Cherry blossoms in spring; hot springs in autumn and winter",
-      "hours": "Check official notice"
+      "hours": "Falls viewable at all hours; Wulai log cart 09:00–17:00 (to 18:00 in July–August), no service first Tuesday of the month"
     },
     "ja": {
       "municipalityName": "烏来区",
@@ -314,7 +314,7 @@
       ],
       "access": "MRT新店駅から849番バスで烏来へ、徒歩またはトロッコ",
       "bestSeason": "春の桜、秋冬の温泉シーズン",
-      "hours": "公式案内をご確認ください"
+      "hours": "滝の見学は終日可。烏来トロッコは9:00～17:00（7・8月は18:00まで）、毎月第1火曜は点検運休"
     }
   },
   {
@@ -339,7 +339,7 @@
         "陶瓷產業常設展",
         "鄰近鶯歌老街"
       ],
-      "access": "臺鐵鶯歌車站步行可達",
+      "access": "臺鐵或捷運三鶯線鶯歌車站，由文化路出口步行約10分鐘",
       "bestSeason": "全年皆宜",
       "hours": "平日09:30–17:00，假日09:30–18:00；每月第一個星期一休館（遇國定假日順延）"
     },
@@ -352,7 +352,7 @@
         "Permanent galleries on the pottery industry",
         "Close to Yingge Old Street"
       ],
-      "access": "Within walking distance of TRA Yingge Station",
+      "access": "About 10 min walk from the Wenhua Road exit of Yingge Station (TRA; MRT Sanying Line interchange)",
       "bestSeason": "Year-round",
       "hours": "Weekdays 09:30–17:00, weekends and holidays 09:30–18:00; closed first Monday of the month (next day if a holiday)"
     },
@@ -365,7 +365,7 @@
         "陶磁産業の常設展",
         "鶯歌老街に近い立地"
       ],
-      "access": "台鉄鶯歌駅から徒歩圏内",
+      "access": "台鉄・MRT三鶯線の鶯歌駅（文化路出口）から徒歩約10分",
       "bestSeason": "通年",
       "hours": "平日9:30～17:00、休日9:30～18:00、毎月第1月曜休館（祝日の場合は翌日）"
     }
@@ -392,7 +392,7 @@
         "清水祖師信仰中心",
         "緊鄰三峽老街"
       ],
-      "access": "位於三峽老街旁，公車資訊依官方公告",
+      "access": "捷運三鶯線三峽站步行約15分鐘",
       "bestSeason": "全年皆宜",
       "hours": "依官方公告"
     },
@@ -405,7 +405,7 @@
         "Center of Qingshui Zushi worship",
         "Next to Sanxia Old Street"
       ],
-      "access": "Beside Sanxia Old Street; check official notice for buses",
+      "access": "About 15 min walk from Sanxia Station, MRT Sanying Line",
       "bestSeason": "Year-round",
       "hours": "Check official notice"
     },
@@ -418,7 +418,7 @@
         "清水祖師信仰の中心",
         "三峡老街に隣接"
       ],
-      "access": "三峡老街の隣。バスは公式案内をご確認ください",
+      "access": "MRT三鶯線「三峡駅」から徒歩約15分",
       "bestSeason": "通年",
       "hours": "公式案内をご確認ください"
     }
@@ -439,40 +439,40 @@
     "nameJa": "猴硐猫村",
     "zh": {
       "tagline": "與貓相遇的舊煤礦山村",
-      "description": "猴硐曾是臺灣重要的煤礦產地，礦業結束後逐漸寧靜。2009年底起，車站後方的山坡聚落以貓為主題重新受到關注，成為知名的賞貓地點。\n\n白天較熱時，貓咪多躲在陰涼處，傍晚更容易見到成群身影。遊客可沿柴寮路慢慢散步，請保持安靜，也不要隨意餵食或追逐貓咪。",
+      "description": "猴硐曾是臺灣重要的煤礦產地，礦業結束後逐漸寧靜。後來愛貓志工投入照護，並在網路分享照片，車站後方的山坡聚落因此成為知名的賞貓地點。\n\n村裡的貓咪由志工定時餵食，早晨較容易見到成群身影。遊客可沿柴寮路慢慢散步，請保持安靜，也不要隨意餵食或追逐貓咪。",
       "highlights": [
         "山坡聚落的貓咪日常",
         "猴硐煤礦歷史",
         "就在車站後方"
       ],
       "access": "臺鐵猴硐車站後方，步行即達",
-      "bestSeason": "秋季至春季，傍晚",
+      "bestSeason": "秋季至春季",
       "hours": "戶外聚落全天開放，店家與展館時間各異"
     },
     "en": {
       "municipalityName": "Ruifang District",
       "tagline": "Cats in a former coal village",
-      "description": "Houtong was once a major coal-producing area and grew quiet after mining ended. From late 2009 the hillside hamlet behind the station found a new identity through its cats and became a well-known cat-watching spot.\n\nThe cats keep to the shade in the heat of the day and are easier to spot towards evening. Wander along Chailiao Road at an easy pace, keep your voice down, and do not feed or chase the animals.",
+      "description": "Houtong was once a major coal-producing area and grew quiet after mining ended. Volunteers later began caring for the cats and sharing photos online, and the hillside hamlet behind the station became a well-known cat-watching spot.\n\nVolunteers feed the cats at set times, and mornings are a good time to see them gather. Wander along Chailiao Road at an easy pace, keep your voice down, and do not feed or chase the animals.",
       "highlights": [
         "Everyday cat life in a hillside hamlet",
         "Houtong's coal-mining heritage",
         "Right behind the railway station"
       ],
       "access": "Directly behind TRA Houtong Station",
-      "bestSeason": "Autumn to spring, towards evening",
+      "bestSeason": "Autumn to spring",
       "hours": "Outdoor village always open; shops and exhibits vary"
     },
     "ja": {
       "municipalityName": "瑞芳区",
       "tagline": "猫に出会う旧炭鉱の山村",
-      "description": "猴硐はかつて台湾有数の炭鉱の町で、閉山後は静かな山村になりました。2009年末から駅裏の斜面の集落が猫をテーマに注目を集め、有名な猫スポットとなっています。\n\n日中の暑い時間は日陰で休む猫が多く、夕方になると出会いやすくなります。柴寮路をゆっくり歩きながら静かに見守り、むやみに餌を与えたり追いかけたりしないようにしましょう。",
+      "description": "猴硐はかつて台湾有数の炭鉱の町で、閉山後は静かな山村になりました。その後、愛猫家のボランティアが世話を始めて写真をネットで紹介し、駅裏の斜面の集落は有名な猫スポットとなりました。\n\n猫にはボランティアが決まった時間に餌を与えており、朝は集まる姿を見やすい時間帯です。柴寮路をゆっくり歩きながら静かに見守り、むやみに餌を与えたり追いかけたりしないようにしましょう。",
       "highlights": [
         "斜面の集落に暮らす猫たち",
         "猴硐の炭鉱の歴史",
         "駅のすぐ裏という立地"
       ],
       "access": "台鉄猴硐駅のすぐ裏",
-      "bestSeason": "秋から春、夕方",
+      "bestSeason": "秋から春",
       "hours": "集落の散策は自由、店舗・展示施設は異なる"
     }
   },
@@ -498,9 +498,9 @@
         "月波水榭與人造山水",
         "國定古蹟"
       ],
-      "access": "捷運府中站步行約10分鐘",
+      "access": "捷運板南線府中站1號出口步行約10分鐘",
       "bestSeason": "全年皆宜，春秋舒適",
-      "hours": "09:00–17:00，每月第一個星期一休園；修復區域依官方公告"
+      "hours": "09:00–17:00，每月第一個星期一休園（遇國定假日順延）；修復區域依官方公告"
     },
     "en": {
       "municipalityName": "Banqiao District",
@@ -511,9 +511,9 @@
         "Yuebo pavilion, rockeries and ponds",
         "National monument"
       ],
-      "access": "About 10 min walk from MRT Fuzhong Station",
+      "access": "About 10 min walk from Exit 1, MRT Fuzhong Station (Bannan Line)",
       "bestSeason": "Year-round; most pleasant in spring and autumn",
-      "hours": "09:00–17:00, closed first Monday of the month; check official notice for restoration areas"
+      "hours": "09:00–17:00, closed first Monday of the month (next day if a holiday); check official notice for restoration areas"
     },
     "ja": {
       "municipalityName": "板橋区",
@@ -524,9 +524,9 @@
         "月波水榭と築山・池",
         "国定古蹟"
       ],
-      "access": "MRT府中駅から徒歩約10分",
+      "access": "MRT板南線府中駅1番出口から徒歩約10分",
       "bestSeason": "通年、春と秋が快適",
-      "hours": "9:00～17:00、毎月第1月曜休園。修復区域は公式案内をご確認ください"
+      "hours": "9:00～17:00、毎月第1月曜休園（祝日の場合は翌日）。修復区域は公式案内をご確認ください"
     }
   },
   {
@@ -606,7 +606,7 @@
       ],
       "access": "臺鐵羅東車站轉乘綠21、241或621公車至國立傳統藝術中心站",
       "bestSeason": "全年皆宜",
-      "hours": "09:00–18:00，延長時段依官方公告"
+      "hours": "09:00–18:00，除夕休園；延長時段依官方公告"
     },
     "en": {
       "municipalityName": "Wujie Township",
@@ -619,7 +619,7 @@
       ],
       "access": "Bus Green 21, 241 or 621 from TRA Luodong Station",
       "bestSeason": "Year-round",
-      "hours": "09:00–18:00; check official notice for extended hours"
+      "hours": "09:00–18:00, closed Lunar New Year's Eve; check official notice for extended hours"
     },
     "ja": {
       "municipalityName": "五結郷",
@@ -632,7 +632,7 @@
       ],
       "access": "台鉄羅東駅から緑21・241・621番バス",
       "bestSeason": "通年",
-      "hours": "9:00～18:00、延長営業は公式案内をご確認ください"
+      "hours": "9:00～18:00、旧暦大晦日は休園。延長営業は公式案内をご確認ください"
     }
   },
   {
@@ -657,9 +657,9 @@
         "山、平原、海主題展示",
         "鄰近烏石港"
       ],
-      "access": "鄰近頭城烏石港，公車資訊依官方公告",
+      "access": "臺鐵頭城車站步行約20分鐘，或搭131、1766公車至「蘭陽博物館」站",
       "bestSeason": "全年皆宜",
-      "hours": "09:00–17:00，每週三休館"
+      "hours": "09:00–17:00，每週三休館（遇國定假日照常開放）"
     },
     "en": {
       "municipalityName": "Toucheng Township",
@@ -670,9 +670,9 @@
         "Exhibits on mountains, plain and sea",
         "Next to Wushi Harbor"
       ],
-      "access": "Near Wushi Harbor, Toucheng; check official notice for buses",
+      "access": "About 20 min walk from TRA Toucheng Station, or bus 131 or 1766 to the Lanyang Museum stop",
       "bestSeason": "Year-round",
-      "hours": "09:00–17:00, closed Wednesdays"
+      "hours": "09:00–17:00, closed Wednesdays (open if a national holiday)"
     },
     "ja": {
       "municipalityName": "頭城鎮",
@@ -683,9 +683,9 @@
         "山・平野・海をテーマにした展示",
         "烏石港に近い立地"
       ],
-      "access": "頭城の烏石港近く。バスは公式案内をご確認ください",
+      "access": "台鉄頭城駅から徒歩約20分、または131番・1766番バスで「蘭陽博物館」下車",
       "bestSeason": "通年",
-      "hours": "9:00～17:00、水曜休館"
+      "hours": "9:00～17:00、水曜休館（祝日は開館）"
     }
   },
   {
@@ -704,7 +704,7 @@
     "nameJa": "亀山島",
     "zh": {
       "tagline": "浮在太平洋上的火山龜島",
-      "description": "龜山島是頭城外海的火山島，外形宛如浮在海面的烏龜，也是宜蘭的代表地標。島民於1977年前後遷居本島，此後成為軍事管制區。\n\n2000年起開放生態旅遊，登島採申請與人數管制。遊客可登島健行，或搭船欣賞海水呈乳白色的牛奶海，並有機會遇見鯨豚。",
+      "description": "龜山島是頭城外海的火山島，外形宛如浮在海面的烏龜，也是宜蘭的代表地標。島民於1970年代遷居本島，此後成為軍事管制區。\n\n2000年起開放生態旅遊，登島採申請與人數管制。遊客可登島健行，或搭船欣賞海水呈乳白色的牛奶海，並有機會遇見鯨豚。",
       "highlights": [
         "龜形火山島景觀",
         "乳白色的牛奶海",
@@ -712,12 +712,12 @@
       ],
       "access": "頭城烏石港搭船，登島須事先申請",
       "bestSeason": "春末至夏季",
-      "hours": "登島開放期約3–11月，星期三不開放一般遊客；依官方公告"
+      "hours": "每年3月1日至11月30日09:00–17:00開放登島，冬季封島；星期三不開放一般遊客，依官方公告"
     },
     "en": {
       "municipalityName": "Toucheng Township",
       "tagline": "A volcanic turtle in the Pacific",
-      "description": "Guishan is a volcanic island off Toucheng, shaped like a turtle afloat, and an emblem of Yilan. Its residents were moved to the main island around 1977, after which it became a restricted military area.\n\nEcotourism began in 2000, with permits and daily limits for landing. Visitors can go ashore to walk, or take a boat to see the milky-coloured water offshore and perhaps whales and dolphins.",
+      "description": "Guishan is a volcanic island off Toucheng, shaped like a turtle afloat, and an emblem of Yilan. Its residents were moved to the main island in the 1970s, after which it became a restricted military area.\n\nEcotourism began in 2000, with permits and daily limits for landing. Visitors can go ashore to walk, or take a boat to see the milky-coloured water offshore and perhaps whales and dolphins.",
       "highlights": [
         "Turtle-shaped volcanic island",
         "The milky-coloured sea",
@@ -725,12 +725,12 @@
       ],
       "access": "Boat from Wushi Harbor in Toucheng; landing permit required in advance",
       "bestSeason": "Late spring to summer",
-      "hours": "Landing season about March–November, closed to general visitors on Wednesdays; check official notice"
+      "hours": "Landings 1 March–30 November, 09:00–17:00, closed in winter; no general visitors on Wednesdays. Check official notice"
     },
     "ja": {
       "municipalityName": "頭城鎮",
       "tagline": "太平洋に浮かぶ亀の形の火山島",
-      "description": "頭城沖の火山島で、海に浮かぶ亀のような姿から宜蘭の象徴として親しまれています。島民は1977年ごろ台湾本島へ移住し、その後は軍事管制区となりました。\n\n2000年からエコツアーが始まり、上陸には申請と人数制限があります。島を歩くほか、船から乳白色に染まる「牛乳海」を眺め、クジラやイルカに出会えることもあります。",
+      "description": "頭城沖の火山島で、海に浮かぶ亀のような姿から宜蘭の象徴として親しまれています。島民は1970年代に台湾本島へ移住し、その後は軍事管制区となりました。\n\n2000年からエコツアーが始まり、上陸には申請と人数制限があります。島を歩くほか、船から乳白色に染まる「牛乳海」を眺め、クジラやイルカに出会えることもあります。",
       "highlights": [
         "亀の形をした火山島",
         "乳白色の牛乳海",
@@ -738,7 +738,7 @@
       ],
       "access": "頭城の烏石港から船、上陸は事前申請が必要",
       "bestSeason": "晩春から夏",
-      "hours": "上陸は3～11月頃、水曜は一般客不可。公式案内をご確認ください"
+      "hours": "上陸は3月1日～11月30日の9:00～17:00、冬季は閉島。水曜は一般客不可。公式案内をご確認ください"
     }
   },
   {
@@ -757,39 +757,39 @@
     "nameJa": "太平山国家森林遊楽区",
     "zh": {
       "tagline": "雲霧繚繞的高山林場",
-      "description": "太平山昔日是重要林場，1989年轉型為森林遊樂區。園區橫跨大同與南澳山區，森林與雲海交織出獨特的山林景觀。\n\n沿翠峰景觀道路可前往翠峰湖；秋天有台灣山毛櫸轉黃，冬天寒流來襲時偶見霧淞。山區天氣多變，道路與設施可能管制，出發前請先查詢公告。",
+      "description": "太平山昔日與阿里山、八仙山並列臺灣三大林場，如今已轉型為森林遊樂區。園區位於大同鄉山區，森林與雲海交織出獨特的山林景觀。\n\n沿翠峰景觀道路可前往翠峰湖；秋天有台灣山毛櫸轉黃，冬天寒流來襲時偶見霧淞。山區天氣多變，道路與設施可能管制，出發前請先查詢公告。",
       "highlights": [
         "森林與雲海",
         "翠峰湖",
         "秋季台灣山毛櫸黃葉"
       ],
-      "access": "自行開車經宜專1線（太平山公路）；客運與道路管制依官方公告",
+      "access": "宜蘭或羅東轉運站搭國光客運太平山專車，或自行開車經宜專1線；班次與道路管制依官方公告",
       "bestSeason": "秋季賞黃葉，冬季觀霧淞",
       "hours": "依官方公告"
     },
     "en": {
       "municipalityName": "Datong Township",
       "tagline": "Mist and forest on an old logging mountain",
-      "description": "Once a logging area, Taipingshan became a forest recreation area in 1989. Spread across the mountains of Datong and Nan'ao, it is known for deep forest and seas of cloud.\n\nThe Cuifeng scenic road leads towards Cuifeng Lake. In autumn the Taiwan beeches turn gold, and winter cold snaps sometimes bring rime ice. Mountain weather changes quickly and roads or facilities may be restricted, so check notices before setting out.",
+      "description": "Once one of Taiwan's three great logging areas, alongside Alishan and Baxianshan, Taipingshan is now a forest recreation area. Set in the mountains of Datong Township, it is known for deep forest and seas of cloud.\n\nThe Cuifeng scenic road leads towards Cuifeng Lake. In autumn the Taiwan beeches turn gold, and winter cold snaps sometimes bring rime ice. Mountain weather changes quickly and roads or facilities may be restricted, so check notices before setting out.",
       "highlights": [
         "Forest and seas of cloud",
         "Cuifeng Lake",
         "Golden Taiwan beeches in autumn"
       ],
-      "access": "By car via Taipingshan Road (Yi-Zhuan 1); check official notice for buses and road controls",
+      "access": "Kuo-Kuang Taipingshan bus from Yilan or Luodong bus terminal, or by car via Yi-Zhuan 1; check official notice for services and road controls",
       "bestSeason": "Autumn for golden leaves; winter for rime ice",
       "hours": "Check official notice"
     },
     "ja": {
       "municipalityName": "大同郷",
       "tagline": "雲霧に包まれた旧林場",
-      "description": "かつての林場が1989年に森林遊楽区へ生まれ変わりました。大同郷と南澳郷の山地に広がり、深い森と雲海が独特の景観をつくります。\n\n翠峰景観道路は翠峰湖へと続きます。秋には台湾ブナが黄金色に染まり、冬の寒波の日には霧氷が見られることもあります。山の天気は変わりやすく、道路や施設が規制されることもあるため、事前に案内を確認しましょう。",
+      "description": "阿里山、八仙山と並ぶ台湾三大林場の一つが、森林遊楽区へ生まれ変わりました。大同郷の山地に広がり、深い森と雲海が独特の景観をつくります。\n\n翠峰景観道路は翠峰湖へと続きます。秋には台湾ブナが黄金色に染まり、冬の寒波の日には霧氷が見られることもあります。山の天気は変わりやすく、道路や施設が規制されることもあるため、事前に案内を確認しましょう。",
       "highlights": [
         "森と雲海",
         "翠峰湖",
         "秋の台湾ブナの黄葉"
       ],
-      "access": "車で太平山公路（宜専1線）。バスと道路規制は公式案内をご確認ください",
+      "access": "宜蘭・羅東バスターミナルから国光客運の太平山行きバス、または車で宜専1線。運行と道路規制は公式案内をご確認ください",
       "bestSeason": "秋の黄葉、冬の霧氷",
       "hours": "公式案内をご確認ください"
     }
@@ -863,41 +863,41 @@
     "nameJa": "羅東夜市",
     "zh": {
       "tagline": "宜蘭夜晚最熱鬧的美食地",
-      "description": "羅東夜市圍繞中山公園展開，是宜蘭最熱鬧的夜間商圈之一。1990年代經過規劃後，攤位更加整齊，如今全年都吸引在地人與旅客前來。\n\n這裡可以品嘗蔥餅、卜肉、糕渣等宜蘭風味小吃，也能順道逛逛周邊商圈。假日晚間人潮較多，建議提早前往。",
+      "description": "羅東夜市圍繞中山公園展開，是宜蘭最熱鬧的夜間商圈之一。早年戲院散場的人潮帶動小吃攤聚集，逐漸發展成今日規模，全年都吸引在地人與旅客前來。\n\n這裡可以品嘗蔥餅、卜肉、糕渣等宜蘭風味小吃，也能順道逛逛周邊商圈。假日晚間人潮較多，建議提早前往。",
       "highlights": [
         "宜蘭蔥餅、卜肉與糕渣",
         "環繞中山公園的攤位",
         "全年無休的夜間商圈"
       ],
-      "access": "臺鐵羅東車站步行可達",
+      "access": "臺鐵羅東車站前站步行約10分鐘",
       "bestSeason": "全年皆宜",
-      "hours": "晚間營業，各攤時間不同"
+      "hours": "約15:00–24:00，傍晚後攤位較齊；各攤時間不同"
     },
     "en": {
       "municipalityName": "Luodong Township",
       "tagline": "Yilan's liveliest evening food stop",
-      "description": "Set around Zhongshan Park, Luodong Night Market is among the busiest evening districts in Yilan. Its stalls were reorganized in the 1990s, and today it draws locals and travellers all year round.\n\nTry Yilan flavours such as scallion pancakes, fried pork strips and gaozha, a crisp-coated savoury custard, then browse the surrounding shops. Weekend evenings are crowded, so arrive early.",
+      "description": "Set around Zhongshan Park, Luodong Night Market is among the busiest evening districts in Yilan. Food stalls first gathered to serve crowds leaving the local cinemas, and today the market draws locals and travellers all year round.\n\nTry Yilan flavours such as scallion pancakes, fried pork strips and gaozha, a crisp-coated savoury custard, then browse the surrounding shops. Weekend evenings are crowded, so arrive early.",
       "highlights": [
         "Scallion pancakes, fried pork strips and gaozha",
         "Stalls around Zhongshan Park",
         "A year-round evening district"
       ],
-      "access": "Within walking distance of TRA Luodong Station",
+      "access": "About 10 min walk from the front exit of TRA Luodong Station",
       "bestSeason": "Year-round",
-      "hours": "Evenings; varies by stall"
+      "hours": "About 15:00–24:00, with most stalls open from early evening; varies by stall"
     },
     "ja": {
       "municipalityName": "羅東鎮",
       "tagline": "宜蘭の夜を彩るグルメ街",
-      "description": "中山公園を囲むように広がる、宜蘭でも特ににぎやかな夜の商圏です。1990年代の整備で屋台が整えられ、今では一年を通して地元客と旅行者が訪れます。\n\nネギ餅や卜肉（豚肉の天ぷら）、糕渣など宜蘭ならではの味を楽しみ、周辺の商店街も散策できます。週末の夜は混雑するため、早めに訪れるのがおすすめです。",
+      "description": "中山公園を囲むように広がる、宜蘭でも特ににぎやかな夜の商圏です。かつて映画館帰りの客を目当てに屋台が集まったのが始まりで、今では一年を通して地元客と旅行者が訪れます。\n\nネギ餅や卜肉（豚肉の天ぷら）、糕渣など宜蘭ならではの味を楽しみ、周辺の商店街も散策できます。週末の夜は混雑するため、早めに訪れるのがおすすめです。",
       "highlights": [
         "ネギ餅・卜肉・糕渣",
         "中山公園を囲む屋台",
         "年中無休の夜の商圏"
       ],
-      "access": "台鉄羅東駅から徒歩圏内",
+      "access": "台鉄羅東駅の正面出口から徒歩約10分",
       "bestSeason": "通年",
-      "hours": "夜間営業、屋台により異なる"
+      "hours": "15:00～24:00頃、屋台がそろうのは夕方以降。屋台により異なる"
     }
   }
 ]

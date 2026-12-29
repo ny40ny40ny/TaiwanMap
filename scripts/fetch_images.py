@@ -1,6 +1,9 @@
 """Download 4 freely licensed Wikimedia Commons photos per attraction and record their credits.
 
-Usage: python scripts/fetch_images.py [id ...]
+Usage: python scripts/fetch_images.py [--loop] [id ...]
+Covers first: candidates come from a few batched API calls (Wikidata P18, lead image and all images of the zh/en/ja
+Wikipedia articles), one photo is saved for every attraction, and only then photos 2-4, using one Commons search per
+attraction that is still short. --loop repeats until every attraction has 4 photos or three passes add nothing.
 Resumable: a slot is skipped when its jpg and its credit both exist. To replace a bad picture, add its
 Commons title to scripts/image_rejects.json ({"<id>": ["File:..."]}); the next run deletes and refills it.
 A title listed under "pins" ({"pins": {"<id>": ["File:..."]}}) is tried before any other candidate.
@@ -46,7 +49,7 @@ GAP = {"upload.wikimedia.org": 0.12}  # seconds between requests; API hosts use 
 clients = httpx.Client(headers=HEADERS, timeout=30, follow_redirects=True)
 
 
-def get(url, params=None):
+def get(url, form=None):
     """GET, paced per host, with a shared back-off so that one 429 slows every worker."""
     host = httpx.URL(url).host
     for attempt in range(25):
@@ -55,7 +58,7 @@ def get(url, params=None):
             next_call[host] = at + GAP.get(host, 0.7)
         time.sleep(max(0, at - time.time()))
         try:
-            r = clients.get(url, params=params)
+            r = clients.post(url, data=form) if form else clients.get(url)
         except httpx.HTTPError:
             time.sleep(1.5 * (attempt + 1))
             continue
@@ -184,25 +187,29 @@ def load_batches():
 
 def lead_images(items):
     """{id: [File titles]} : Wikidata P18 first, then the zh.wikipedia lead image. Also {id: P373}."""
-    lead, cats = {a["id"]: [] for a in items}, {}
+    lead, cats, links = {a["id"]: [] for a in items}, {}, {"zh": {}, "en": {}, "ja": {}}
     by_q = {}
     for a in items:
         if a.get("wikidata"):
             by_q.setdefault(a["wikidata"], []).append(a["id"])
     qs = list(by_q)
     for i in range(0, len(qs), 50):
-        d = api(WIKIDATA, action="wbgetentities", ids="|".join(qs[i:i + 50]), props="claims")
+        d = api(WIKIDATA, action="wbgetentities", ids="|".join(qs[i:i + 50]), props="claims|sitelinks", sitefilter="enwiki|jawiki")
         for q, e in d.get("entities", {}).items():
             val = lambda p: [c["mainsnak"]["datavalue"]["value"] for c in e.get("claims", {}).get(p, [])
                              if c["mainsnak"].get("datavalue")]
             for aid in by_q.get(q, []):
                 lead[aid] += ["File:" + v for v in val("P18")[:2]]
+                for lang in ("en", "ja"):
+                    if (e.get("sitelinks") or {}).get(lang + "wiki"):
+                        links[lang].setdefault(e["sitelinks"][lang + "wiki"]["title"], []).append(aid)
                 if val("P373"):
                     cats[aid] = val("P373")[0]
     by_t = {}
     for a in items:
         if a.get("wikiTitle"):
             by_t.setdefault(a["wikiTitle"], []).append(a["id"])
+    links["zh"] = by_t
     ts = list(by_t)
     for i in range(0, len(ts), 50):
         q = api(ZHWIKI, action="query", titles="|".join(ts[i:i + 50]), prop="pageimages", piprop="name",
@@ -223,13 +230,38 @@ def lead_images(items):
                 for t in names:
                     for aid in by_t.get(t, []):
                         lead[aid].append("File:" + p["pageimage"].replace("_", " "))
-    return lead, cats
+    return lead, cats, links
+
+
+def article_images(links):
+    """{id: [File titles]} of all JPEGs used in the zh, en and ja articles, 50 articles per request."""
+    out = {}
+    for lang, by_t in links.items():
+        ts = list(by_t)
+        for i in range(0, len(ts), 50):
+            cont = {}
+            while cont is not None:
+                d = api(f"https://{lang}.wikipedia.org/w/api.php", action="query", titles="|".join(ts[i:i + 50]),
+                        prop="images", imlimit=500, redirects=1, **cont)
+                q = d.get("query", {})
+                back = {}
+                for m in q.get("normalized", []) + q.get("redirects", []):
+                    back.setdefault(m["to"], []).append(m["from"])
+                for p in q.get("pages", []):
+                    names = {p["title"], *back.get(p["title"], [])}
+                    names |= {x for n in list(names) for x in back.get(n, [])}
+                    fs = ["File:" + f["title"].split(":", 1)[-1] for f in p.get("images", [])
+                          if re.search(r"\.jpe?g$", f["title"], re.I) and not BAD_TITLE.search(f["title"])]
+                    for aid in {x for n in names for x in by_t.get(n, [])}:
+                        out.setdefault(aid, []).extend(fs)
+                cont = d.get("continue")
+    return {k: list(dict.fromkeys(v))[:40] for k, v in out.items()}
 
 
 lead_info = {}
 
 
-def sources(a, lead, cats):
+def sources(a, lead, cats, arts, limit):
     """Candidate lists, produced lazily so that later API calls happen only when needed."""
     aid = a["id"]
     if pins.get(aid):
@@ -240,25 +272,21 @@ def sources(a, lead, cats):
     names = list(dict.fromkeys(c.replace("_", " ").removeprefix("Category:") for c in (a.get("commonsCategory"), cats.get(aid)) if c))
     words = [w for w in [*names, a.get("wikiTitle"), a["name"], a.get("nameEn")] if w and len(w) > 1]
     words += [w.replace("臺", "台") for w in words if "臺" in w]
+    if arts.get(aid):
+        yield ranked([lead_info[t] for t in arts[aid] if t in lead_info], words=words)
     for c in names:
         yield ranked(search(f'incategory:"{c}" {c}') or search(f'incategory:"{c}"'), words=words)
     for c in names:
         yield ranked(search(f'deepcat:"{c}"'), words=words)
-    if a.get("wikiTitle"):
-        d = api(ZHWIKI, action="query", titles=a["wikiTitle"], generator="images", gimlimit=50, redirects=1, prop="info")
-        t = [p["title"].split(":", 1)[-1] for p in d.get("query", {}).get("pages", [])]
-        t = ["File:" + x for x in t if re.search(r"\.jpe?g$", x, re.I)]
-        if t:
-            yield ranked(file_infos(t))
     if a.get("commonsQuery"):
         yield ranked(search(a["commonsQuery"], 20))
     yield ranked(search(f'"{re.split("[・（(與]", a["name"])[0]}"', 20))
 
 
-def fetch_one(a, lead, cats):
+def fetch_one(a, lead, cats, arts, limit):
     aid = a["id"]
     slots, hashes, used = [], [], set(rejects.get(aid, ()))
-    for n in range(TARGET):
+    for n in range(limit):
         p = IMG_DIR / f"{aid}_{n}.jpg"
         c = credits.get(p.name)
         if p.exists() and c and c["title"] not in used:
@@ -267,8 +295,8 @@ def fetch_one(a, lead, cats):
         else:
             slots.append(p)
     if not slots:
-        return TARGET
-    for cands in sources(a, lead, cats):
+        return limit
+    for cands in sources(a, lead, cats, arts, limit):
         for c in cands:
             if not slots:
                 break
@@ -302,36 +330,56 @@ def fetch_one(a, lead, cats):
         with lock:
             if credits.pop(p.name, None):
                 save_credits()
-    return TARGET - len(slots)
+    return limit - len(slots)
+
+
+def incomplete(a):
+    names = [f"{a['id']}_{n}.jpg" for n in range(TARGET)]
+    return any(not (IMG_DIR / n).exists() or n not in credits or credits[n]["title"] in rejects.get(a["id"], ()) for n in names)
+
+
+def one_pass(ids):
+    """Returns (pictures present afterwards, attractions still short)."""
+    global pins
+    rej = load_json(REJECTS, {})
+    pins = rej.pop("pins", {})
+    rejects.clear()
+    rejects.update({k: {t.replace("_", " ") for t in v} for k, v in rej.items()})
+    items = [a for a in load_batches() if not ids or a["id"] in ids]
+    todo = [a for a in items if incomplete(a)]
+    print(f"{time.strftime('%H:%M:%S')} {len(items)} attractions, {len(todo)} need pictures", flush=True)
+    if not todo:
+        return len(credits), 0
+    lead, cats, links = lead_images(todo)
+    arts = article_images(links)
+    want = {t for v in [*lead.values(), *arts.values()] for t in v} - set(lead_info)
+    lead_info.update({p["title"]: p for p in file_infos(sorted(want))})
+    print(f"{time.strftime('%H:%M:%S')} {len(lead_info)} candidate files known", flush=True)
+    for limit in (1, TARGET):
+        with concurrent.futures.ThreadPoolExecutor(WORKERS) as ex:
+            futs = {ex.submit(fetch_one, a, lead, cats, arts, limit): a["id"] for a in todo}
+            for f in concurrent.futures.as_completed(futs):
+                try:
+                    print(f"{time.strftime('%H:%M:%S')} [{futs[f]}] {f.result()}/{limit}", flush=True)
+                except Exception as e:
+                    print(f"ERROR {futs[f]}: {e!r}", flush=True)
+    low = {a["id"]: sum((IMG_DIR / f"{a['id']}_{n}.jpg").exists() for n in range(TARGET)) for a in todo if incomplete(a)}
+    print(f"{time.strftime('%H:%M:%S')} pass finished, {len(credits)} pictures; fewer than {TARGET}: {low}", flush=True)
+    return len(credits), len(low)
 
 
 def main():
-    t0 = time.time()
     IMG_DIR.mkdir(parents=True, exist_ok=True)
-    items = load_batches()
-    if sys.argv[1:]:
-        items = [a for a in items if a["id"] in sys.argv[1:]]
-    todo = [a for a in items if any(
-        not (IMG_DIR / f"{a['id']}_{n}.jpg").exists() or f"{a['id']}_{n}.jpg" not in credits
-        or credits[f"{a['id']}_{n}.jpg"]["title"] in rejects.get(a["id"], ()) for n in range(TARGET))]
-    print(f"{len(items)} attractions, {len(todo)} need pictures", flush=True)
-    if not todo:
-        return
-    lead, cats = lead_images(todo)
-    lead_info.update({p["title"]: p for p in file_infos(list({t for v in lead.values() for t in v}))})
-    low = {}
-    with concurrent.futures.ThreadPoolExecutor(WORKERS) as ex:
-        futs = {ex.submit(fetch_one, a, lead, cats): a["id"] for a in todo}
-        for f in concurrent.futures.as_completed(futs):
-            try:
-                n = f.result()
-            except Exception as e:
-                print(f"ERROR {futs[f]}: {e!r}", flush=True)
-                n = -1
-            print(f"[{futs[f]}] {n}", flush=True)
-            if n < TARGET:
-                low[futs[f]] = n
-    print(f"done in {time.time() - t0:.0f}s; fewer than {TARGET}: {low}")
+    ids = [x for x in sys.argv[1:] if not x.startswith("--")]
+    before, idle = -1, 0
+    while True:
+        n, low = one_pass(ids)
+        idle = idle + 1 if n == before else 0
+        before = n
+        if "--loop" not in sys.argv or idle >= 3:
+            break
+        time.sleep(30)
+    print("finished", flush=True)
 
 
 if __name__ == "__main__":

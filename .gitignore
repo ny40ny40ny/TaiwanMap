@@ -10,7 +10,7 @@ __pycache__/
 user_data/
 scripts/raw_topo/
 scripts/raw_osm/
-scripts/raw_*/
+scripts/raw_*
 
 # Local secrets & OS clutter
 .env
