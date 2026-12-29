@@ -500,7 +500,7 @@
       ],
       "access": "自高鐵新竹站或臺鐵竹北站搭乘台灣好行獅山線（5700）至北埔老街，或開車前往",
       "bestSeason": "秋季可遇柿餅產季",
-      "hours": "街區全天開放；古蹟與店家依官方公告"
+      "hours": "街區全天開放；天水堂仍有住家，不開放入內，其他古蹟與店家依官方公告"
     },
     "en": {
       "municipalityName": "Beipu Township",
@@ -513,7 +513,7 @@
       ],
       "access": "Take the Taiwan Tourist Shuttle Lion’s Head Mountain Route (5700) from HSR Hsinchu or TRA Zhubei Station to Beipu Old Street, or drive",
       "bestSeason": "Autumn, the dried-persimmon season",
-      "hours": "Streets always open; check official notice for monuments and shops"
+      "hours": "Streets always open; Tianshui Hall is still a private residence and not open inside. Check official notice for other monuments and shops"
     },
     "ja": {
       "municipalityName": "北埔郷",
@@ -526,7 +526,7 @@
       ],
       "access": "高鉄新竹駅または台鉄竹北駅から台湾好行バス獅山線（5700）で北埔老街へ、または車",
       "bestSeason": "干し柿の季節である秋",
-      "hours": "街路は終日開放、史跡と店舗は公式案内をご確認ください"
+      "hours": "街路は終日開放。天水堂は現在も住居のため内部非公開。その他の史跡と店舗は公式案内をご確認ください"
     }
   },
   {
@@ -553,7 +553,7 @@
       ],
       "access": "自竹東開車約需兩個半小時；產業道路實施上下山時段管制，行前請確認公告",
       "bestSeason": "春、秋季；雨後與颱風後請先確認路況",
-      "hours": "2026 年 12 月聯外道路多次坍方，26 日初步搶通後仍有落石風險；部落曾暫停接待，行前務必確認部落與路況公告"
+      "hours": "2026 年 12 月聯外道路 4.8 公里處多次坍方，26 日搶通後部落恢復接待，但仍有落石風險與交通管制；行前請確認部落與路況公告"
     },
     "en": {
       "municipalityName": "Jianshi Township",
@@ -566,7 +566,7 @@
       ],
       "access": "About 2.5 hours by car from Zhudong; timed traffic control applies on the access road, so check notices first",
       "bestSeason": "Spring and autumn; check roads after rain or typhoons",
-      "hours": "The access road was hit by repeated landslides in December 2026. It provisionally reopened on 26 December but rockfall risk remains, and the village had suspended guest services; check village and road notices before travelling"
+      "hours": "The access road was hit by repeated landslides at the 4.8 km mark in December 2026. It was cleared on 26 December and the village resumed receiving guests, but rockfall risk and traffic controls remain; check village and road notices before travelling"
     },
     "ja": {
       "municipalityName": "尖石郷",
@@ -579,7 +579,7 @@
       ],
       "access": "竹東から車で約2時間半。時間帯による通行規制があるため事前に要確認",
       "bestSeason": "春と秋。雨や台風の後は道路状況を確認",
-      "hours": "2026年12月に連絡道路で土砂崩れが相次ぎ、26日に仮復旧しましたが落石の危険が残ります。集落は一時受け入れを停止していたため、出発前に集落と道路の案内を必ずご確認ください"
+      "hours": "2026年12月に連絡道路の4.8km地点で土砂崩れが相次ぎました。26日の仮復旧後に集落は受け入れを再開しましたが、落石の危険と交通規制が残るため、出発前に集落と道路の案内をご確認ください"
     }
   },
   {
@@ -604,7 +604,7 @@
         "非洲部落野生動物",
         "季節性水樂園"
       ],
-      "access": "自臺鐵中壢站轉乘 5653 路客運，或開車前往；班次請查詢官方資訊",
+      "access": "自臺鐵中壢站轉乘 5653 路公車約 50 分鐘；週末及國定假日另有高鐵新竹站發車的觀光 2 號公車",
       "bestSeason": "春、秋季；夏季適合玩水",
       "hours": "依官方公告"
     },
@@ -617,7 +617,7 @@
         "African wildlife area",
         "Seasonal water park"
       ],
-      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station takes about 50 minutes; Tourist Bus 2 runs from HSR Hsinchu Station on weekends and national holidays",
       "bestSeason": "Spring and autumn; summer for the water park",
       "hours": "Check official notice"
     },
@@ -630,7 +630,7 @@
         "アフリカの野生動物",
         "季節営業のウォーターパーク"
       ],
-      "access": "台鉄中壢駅から5653番バス、または車。便は公式情報を確認",
+      "access": "台鉄中壢駅から5653番バスで約50分。土日祝は高鉄新竹駅から観光2号バスも運行",
       "bestSeason": "春と秋。水遊びは夏",
       "hours": "公式案内をご確認ください"
     }
@@ -765,7 +765,7 @@
       ],
       "access": "自三義車站轉乘計程車或開車前往",
       "bestSeason": "全年皆宜；春季可留意油桐花期",
-      "hours": "依官方公告"
+      "hours": "依官方公告；站房整體修復工程籌備中，鐵道自行車建議事先預約"
     },
     "en": {
       "municipalityName": "Sanyi Township",
@@ -778,7 +778,7 @@
       ],
       "access": "By taxi from Sanyi Station, or by car",
       "bestSeason": "All year; look out for tung blossom in spring",
-      "hours": "Check official notice"
+      "hours": "Check official notice; a full restoration of the station is being prepared, and rail bikes are best booked ahead"
     },
     "ja": {
       "municipalityName": "三義郷",
@@ -791,7 +791,7 @@
       ],
       "access": "三義駅からタクシー、または車",
       "bestSeason": "通年。春は油桐の花にも注目",
-      "hours": "公式案内をご確認ください"
+      "hours": "公式案内をご確認ください。駅舎の全体修復工事が準備中です。レールバイクは事前予約がおすすめ"
     }
   },
   {
@@ -1022,11 +1022,11 @@
     "nameJa": "苗栗客家円楼",
     "zh": {
       "tagline": "高鐵苗栗站旁的圓形客家地標",
-      "description": "苗栗客家圓樓位於高鐵苗栗站特定區，2014年啟用，外觀取材自福建土樓。建築直徑約40公尺，三層樓環繞中央挑高空間，頂部以透光薄膜引入自然光。\n\n館內平時以客家文化為主題，規劃表演舞台與戲曲、音樂等展示空間。鄰近高鐵站，抵達苗栗後即可順遊。館內自2026年7月起暫停開放，現階段以外觀欣賞為主。",
+      "description": "苗栗客家圓樓位於高鐵苗栗站特定區，2014年啟用，外觀取材自福建土樓。環形建築為地上三層、地下一層，總樓地板面積約3,476平方公尺。\n\n館內平時以客家文化為主題，規劃表演舞台與戲曲、音樂等展示空間。鄰近高鐵站，抵達苗栗後即可順遊。館內自2026年7月起暫停開放，現階段以外觀欣賞為主。",
       "highlights": [
         "仿福建土樓的圓形建築",
-        "透光薄膜屋頂",
-        "客家戲曲與音樂展示"
+        "鄰近高鐵苗栗站",
+        "客家戲曲與音樂展示（休館中）"
       ],
       "access": "位於高鐵苗栗站特定區，自高鐵苗栗站步行可達",
       "bestSeason": "全年皆宜",
@@ -1035,11 +1035,11 @@
     "en": {
       "municipalityName": "Houlong Township",
       "tagline": "A circular Hakka landmark by the high-speed rail",
-      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
+      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. The ring-shaped building has three storeys above ground and one below, with about 3,476 square metres of floor space.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
       "highlights": [
         "Round design inspired by Fujian tulou",
-        "Translucent membrane roof",
-        "Hakka opera and music displays"
+        "Close to HSR Miaoli Station",
+        "Hakka opera and music displays (currently closed)"
       ],
       "access": "Within walking distance of HSR Miaoli Station",
       "bestSeason": "All year",
@@ -1048,11 +1048,11 @@
     "ja": {
       "municipalityName": "後龍鎮",
       "tagline": "高鉄苗栗駅そばに立つ円形の客家ランドマーク",
-      "description": "苗栗客家円楼は高鉄苗栗駅の特定区にあり、2014年に開館しました。福建の土楼を手本にした直径約40メートルの建物で、三層の回廊が吹き抜けを囲み、膜屋根から自然光が差し込みます。\n\n通常、館内は客家文化をテーマに、舞台や伝統劇、音楽などの展示空間を設けています。駅に近い立地ですが、2026年7月から休館中のため、当面は外観の見学が中心です。",
+      "description": "苗栗客家円楼は高鉄苗栗駅の特定区にあり、2014年に開館しました。福建の土楼を手本にした環状の建物で、地上3階・地下1階、延べ床面積は約3,476平方メートルです。\n\n通常、館内は客家文化をテーマに、舞台や伝統劇、音楽などの展示空間を設けています。駅に近い立地ですが、2026年7月から休館中のため、当面は外観の見学が中心です。",
       "highlights": [
         "福建土楼を模した円形建築",
-        "光を通す膜屋根",
-        "客家の伝統劇と音楽の展示"
+        "高鉄苗栗駅の近く",
+        "客家の伝統劇と音楽の展示（休館中）"
       ],
       "access": "高鉄苗栗駅から徒歩圏内",
       "bestSeason": "通年",

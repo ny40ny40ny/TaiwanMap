@@ -692,7 +692,7 @@
       ],
       "access": "Take the Taiwan Tourist Shuttle Lion’s Head Mountain Route (5700) from HSR Hsinchu or TRA Zhubei Station to Beipu Old Street, or drive",
       "bestSeason": "Autumn, the dried-persimmon season",
-      "hours": "Streets always open; check official notice for monuments and shops"
+      "hours": "Streets always open; Tianshui Hall is still a private residence and not open inside. Check official notice for other monuments and shops"
     },
     "hsinchu-smangus": {
       "name": "Smangus",
@@ -706,7 +706,7 @@
       ],
       "access": "About 2.5 hours by car from Zhudong; timed traffic control applies on the access road, so check notices first",
       "bestSeason": "Spring and autumn; check roads after rain or typhoons",
-      "hours": "The access road was hit by repeated landslides in December 2026. It provisionally reopened on 26 December but rockfall risk remains, and the village had suspended guest services; check village and road notices before travelling"
+      "hours": "The access road was hit by repeated landslides at the 4.8 km mark in December 2026. It was cleared on 26 December and the village resumed receiving guests, but rockfall risk and traffic controls remain; check village and road notices before travelling"
     },
     "hsinchu-leofoo-village": {
       "name": "Leofoo Village Theme Park",
@@ -718,7 +718,7 @@
         "African wildlife area",
         "Seasonal water park"
       ],
-      "access": "Bus 5653 from TRA Zhongli Station, or by car; check official information for services",
+      "access": "Bus 5653 from TRA Zhongli Station takes about 50 minutes; Tourist Bus 2 runs from HSR Hsinchu Station on weekends and national holidays",
       "bestSeason": "Spring and autumn; summer for the water park",
       "hours": "Check official notice"
     },
@@ -832,7 +832,7 @@
       ],
       "access": "By taxi from Sanyi Station, or by car",
       "bestSeason": "All year; look out for tung blossom in spring",
-      "hours": "Check official notice"
+      "hours": "Check official notice; a full restoration of the station is being prepared, and rail bikes are best booked ahead"
     },
     "miaoli-longteng-bridge": {
       "name": "Longteng Bridge Ruins",
@@ -894,11 +894,11 @@
       "name": "Miaoli Hakka Round House",
       "municipalityName": "Houlong Township",
       "tagline": "A circular Hakka landmark by the high-speed rail",
-      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. About 40 metres across, its three storeys circle a tall central space lit through a translucent membrane roof.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
+      "description": "Opened in 2014 in the special district around HSR Miaoli Station, the Hakka Round House is modelled on the earthen tulou of Fujian. The ring-shaped building has three storeys above ground and one below, with about 3,476 square metres of floor space.\n\nWhen open, the interior presents Hakka culture through a performance stage and displays on opera and music. It is close to the station, but the interior has been closed since July 2026, so for now visitors can only admire the ring-shaped building from outside.",
       "highlights": [
         "Round design inspired by Fujian tulou",
-        "Translucent membrane roof",
-        "Hakka opera and music displays"
+        "Close to HSR Miaoli Station",
+        "Hakka opera and music displays (currently closed)"
       ],
       "access": "Within walking distance of HSR Miaoli Station",
       "bestSeason": "All year",
@@ -908,7 +908,7 @@
       "name": "National Museum of Natural Science",
       "municipalityName": "North District",
       "tagline": "Dinosaurs, stars and a rainforest under glass",
-      "description": "Opened in 1986, this was the first science museum built under Taiwan's Twelve Major Construction Projects. Its halls cover life science, human cultures and the global environment, easily filling half a day.\n\nThe botanical garden outside recreates a tropical rainforest in a large greenhouse, and the surrounding lawns are popular with local walkers. The domed Space Theater surrounds you with the night sky, making this a great choice for families.",
+      "description": "Opened in 1986, this leading Taiwanese science museum marked its 40th anniversary in 2026. Its halls cover life science, human cultures and the global environment, easily filling half a day.\n\nThe botanical garden outside recreates a tropical rainforest in a large greenhouse, and the surrounding lawns are popular with local walkers. The domed Space Theater surrounds you with the night sky, making this a great choice for families.",
       "highlights": [
         "Life Science Hall and its prehistoric displays",
         "Dome-screen Space Theater",
@@ -1042,7 +1042,7 @@
       ],
       "access": "Bus or taxi from TRA Changhua Station",
       "bestSeason": "Year-round (best views toward dusk)",
-      "hours": "Check official notice"
+      "hours": "Outdoor area open at all times; check official notice for indoor spaces and facilities"
     },
     "changhua-roundhouse": {
       "name": "Changhua Roundhouse",
@@ -1070,7 +1070,7 @@
       ],
       "access": "Taiwan Tourist Shuttle Lukang Route (6936), or a bus to Lukang from TRA Changhua or HSR Taichung Station",
       "bestSeason": "Year-round (especially festive around the Dragon Boat Festival)",
-      "hours": "Daily 07:00–20:00 (check official notice)"
+      "hours": "Daily 07:00–20:00 (check official notice); restoration is ongoing and may affect some areas"
     },
     "changhua-tianwei-highway-garden": {
       "name": "Tianwei Highway Garden",
@@ -1098,7 +1098,7 @@
       ],
       "access": "Easiest by car via Provincial Highway 17 or 61",
       "bestSeason": "September–November (winter monsoon winds are strong)",
-      "hours": "Check official notice; Fangyuan Lighthouse reopened in November 2026 after renovation"
+      "hours": "Check official notice; Fangyuan Lighthouse reopened in November 2026 after renovation, while the harbour market has been under reconstruction since July 2026"
     },
     "nantou-sun-moon-lake": {
       "name": "Sun Moon Lake",
@@ -1126,7 +1126,7 @@
       ],
       "access": "By ropeway from Sun Moon Lake, or Taiwan Tourist Shuttle Sun Moon Lake Route (6670A) from HSR or TRA Taichung Station",
       "bestSeason": "February–March for cherry blossoms",
-      "hours": "Weekdays 09:30–17:00; weekends and national holidays 09:30–17:30 (check official notice)"
+      "hours": "Weekdays 09:30–17:00; weekends and national holidays 09:30–17:30 (check official notice). The ropeway has separate maintenance days"
     },
     "nantou-cingjing-farm": {
       "name": "Cingjing Farm",
@@ -1342,7 +1342,7 @@
       "name": "Alishan National Forest Recreation Area",
       "municipalityName": "Alishan Township",
       "tagline": "Sunrise, clouds and a forest railway",
-      "description": "This forest recreation area is the heart of the Alishan scenic region, spanning three mountain villages. Its sunrise, sea of clouds, evening glow, giant trees and railway are known as the \"five wonders\" and have become enduring images of Taiwan.\n\nAlishan is not a single peak but a name for a wider mountain area, with nearby Datashan rising above 2,600 meters. Wait for first light, stroll among the trees by day and ride the forest railway; the visit is best when unhurried.",
+      "description": "This forest recreation area is the heart of the Alishan scenic region, at around 2,200 meters above sea level. Its sunrise, sea of clouds, evening glow, forest and railway are known as the \"five wonders\" and have become enduring images of Taiwan.\n\nAlishan is not a single peak but a name for a wider mountain area, with nearby Datashan rising above 2,600 meters. Wait for first light, stroll among the trees by day and ride the forest railway; the visit is best when unhurried.",
       "highlights": [
         "Sunrise and sea of clouds",
         "Walks among giant trees",
@@ -2000,7 +2000,7 @@
       "name": "Yuwengdao Lighthouse",
       "municipalityName": "Xiyu Township",
       "tagline": "An ancient beacon at the end of Xiyu",
-      "description": "Standing at the south-western tip of Wai'an Village this national monument was Taiwan's first lighthouse, founded in 1778 and rebuilt in cast iron in 1875. It reopened at the end of January 2026 after repairs. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
+      "description": "Standing at the south-western tip of Wai'an Village, this national monument was Taiwan's first lighthouse, founded in 1778 and rebuilt in cast iron in 1875. It reopened at the end of January 2026 after repairs. Its white tower rises from an open plateau where grassy slopes meet sea cliffs.\n\nThe road passes Wai'an, a fishing village stacked on a hillside above its harbour and well worth a stop. There is little shade and the wind is often strong, so protect yourself from the sun and take care near the edge.",
       "highlights": [
         "Taiwan's first lighthouse",
         "Grassland and sea cliffs",

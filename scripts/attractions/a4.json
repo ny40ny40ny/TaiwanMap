@@ -15,7 +15,7 @@
     "nameJa": "国立自然科学博物館",
     "zh": {
       "tagline": "從恐龍、星空到熱帶雨林的科學探索基地",
-      "description": "1986 年開館的科博館，是臺灣十二項建設文化建設中最早完成的科學博物館。展廳橫跨生命科學、人類文化與地球環境，適合安排半天以上慢慢逛。\n\n館外的植物園以大型溫室重現熱帶雨林，周邊綠地也是市民散步的好去處；半球形的太空劇場則能帶你抬頭看見整片星空，親子旅行尤其推薦。",
+      "description": "科博館於 1986 年開館，2026 年迎來四十週年，是臺灣代表性的科學博物館。展廳橫跨生命科學、人類文化與地球環境，適合安排半天以上慢慢逛。\n\n館外的植物園以大型溫室重現熱帶雨林，周邊綠地也是市民散步的好去處；半球形的太空劇場則能帶你抬頭看見整片星空，親子旅行尤其推薦。",
       "highlights": [
         "生命科學廳與古生物展示",
         "半球形銀幕的太空劇場",
@@ -28,7 +28,7 @@
     "en": {
       "municipalityName": "North District",
       "tagline": "Dinosaurs, stars and a rainforest under glass",
-      "description": "Opened in 1986, this was the first science museum built under Taiwan's Twelve Major Construction Projects. Its halls cover life science, human cultures and the global environment, easily filling half a day.\n\nThe botanical garden outside recreates a tropical rainforest in a large greenhouse, and the surrounding lawns are popular with local walkers. The domed Space Theater surrounds you with the night sky, making this a great choice for families.",
+      "description": "Opened in 1986, this leading Taiwanese science museum marked its 40th anniversary in 2026. Its halls cover life science, human cultures and the global environment, easily filling half a day.\n\nThe botanical garden outside recreates a tropical rainforest in a large greenhouse, and the surrounding lawns are popular with local walkers. The domed Space Theater surrounds you with the night sky, making this a great choice for families.",
       "highlights": [
         "Life Science Hall and its prehistoric displays",
         "Dome-screen Space Theater",
@@ -41,7 +41,7 @@
     "ja": {
       "municipalityName": "北区",
       "tagline": "恐竜、星空、熱帯雨林に出会う科学の拠点",
-      "description": "1986年に開館した、台湾の十二項目建設で最初に造られた科学博物館です。生命科学、人類文化、地球環境など幅広い展示があり、半日以上かけてじっくり楽しめます。\n\n屋外の植物園では大きな温室が熱帯雨林を再現し、周囲の緑地は市民の散歩コースにもなっています。ドーム型のスペースシアターでは満天の星に包まれ、家族旅行に特におすすめです。",
+      "description": "1986年に開館し、2026年に40周年を迎えた台湾を代表する科学博物館です。生命科学、人類文化、地球環境など幅広い展示があり、半日以上かけてじっくり楽しめます。\n\n屋外の植物園では大きな温室が熱帯雨林を再現し、周囲の緑地は市民の散歩コースにもなっています。ドーム型のスペースシアターでは満天の星に包まれ、家族旅行に特におすすめです。",
       "highlights": [
         "生命科学ホールと古生物の展示",
         "ドームスクリーンのスペースシアター",
@@ -500,7 +500,7 @@
       ],
       "access": "臺鐵彰化站轉乘公車或計程車",
       "bestSeason": "四季皆宜（傍晚視野最佳）",
-      "hours": "依官方公告"
+      "hours": "戶外景區全天開放；室內空間與服務設施依官方公告"
     },
     "en": {
       "municipalityName": "Changhua City",
@@ -513,7 +513,7 @@
       ],
       "access": "Bus or taxi from TRA Changhua Station",
       "bestSeason": "Year-round (best views toward dusk)",
-      "hours": "Check official notice"
+      "hours": "Outdoor area open at all times; check official notice for indoor spaces and facilities"
     },
     "ja": {
       "municipalityName": "彰化市",
@@ -526,7 +526,7 @@
       ],
       "access": "台鉄彰化駅からバスまたはタクシー",
       "bestSeason": "通年（夕方の眺めが特におすすめ）",
-      "hours": "公式案内をご確認ください"
+      "hours": "屋外エリアは終日開放。屋内と各施設は公式案内をご確認ください"
     }
   },
   {
@@ -606,7 +606,7 @@
       ],
       "access": "搭乘台灣好行鹿港祈福線（6936），或自臺鐵彰化站、高鐵臺中站轉乘往鹿港的客運",
       "bestSeason": "四季皆宜（端午前後節慶氣氛濃厚）",
-      "hours": "每日 07:00–20:00（以官方公告為準）"
+      "hours": "每日 07:00–20:00（以官方公告為準）；寺內修復計畫進行中，部分區域可能受影響"
     },
     "en": {
       "municipalityName": "Lukang Township",
@@ -619,7 +619,7 @@
       ],
       "access": "Taiwan Tourist Shuttle Lukang Route (6936), or a bus to Lukang from TRA Changhua or HSR Taichung Station",
       "bestSeason": "Year-round (especially festive around the Dragon Boat Festival)",
-      "hours": "Daily 07:00–20:00 (check official notice)"
+      "hours": "Daily 07:00–20:00 (check official notice); restoration is ongoing and may affect some areas"
     },
     "ja": {
       "municipalityName": "鹿港鎮",
@@ -632,7 +632,7 @@
       ],
       "access": "台湾好行バス鹿港祈福線（6936）、または台鉄彰化駅・高鉄台中駅から鹿港行きバス",
       "bestSeason": "通年（端午節の頃は特ににぎやか）",
-      "hours": "毎日 7:00～20:00（公式案内をご確認ください）"
+      "hours": "毎日 7:00～20:00（公式案内をご確認ください）。修復事業が続いており、一部に影響が出る場合があります"
     }
   },
   {
@@ -712,7 +712,7 @@
       ],
       "access": "自駕經台 17 線或台 61 線較方便",
       "bestSeason": "9–11 月（冬季東北季風強勁）",
-      "hours": "依官方公告；芳苑燈塔整修後已於 2026 年 11 月重新開放"
+      "hours": "依官方公告；芳苑燈塔已於 2026 年 11 月整修後重新開放，漁港附屬市場自 2026 年 7 月起重建中"
     },
     "en": {
       "municipalityName": "Fangyuan Township",
@@ -725,7 +725,7 @@
       ],
       "access": "Easiest by car via Provincial Highway 17 or 61",
       "bestSeason": "September–November (winter monsoon winds are strong)",
-      "hours": "Check official notice; Fangyuan Lighthouse reopened in November 2026 after renovation"
+      "hours": "Check official notice; Fangyuan Lighthouse reopened in November 2026 after renovation, while the harbour market has been under reconstruction since July 2026"
     },
     "ja": {
       "municipalityName": "芳苑郷",
@@ -738,7 +738,7 @@
       ],
       "access": "台17線または台61線経由の車が便利",
       "bestSeason": "9～11月（冬は季節風が強い）",
-      "hours": "公式案内をご確認ください。芳苑灯台は改修を終え2026年11月に再公開"
+      "hours": "公式案内をご確認ください。芳苑灯台は改修を終え2026年11月に再公開、漁港の付属市場は2026年7月から建て替え中"
     }
   },
   {
@@ -818,7 +818,7 @@
       ],
       "access": "由日月潭搭纜車，或自高鐵、臺鐵臺中站搭乘台灣好行日月潭線（6670A）至九族文化村",
       "bestSeason": "2–3 月櫻花季",
-      "hours": "平日 09:30–17:00，週末及國定假日 09:30–17:30（以官方公告為準）"
+      "hours": "平日 09:30–17:00，週末及國定假日 09:30–17:30（以官方公告為準）；纜車另有保養停駛日"
     },
     "en": {
       "municipalityName": "Yuchi Township",
@@ -831,7 +831,7 @@
       ],
       "access": "By ropeway from Sun Moon Lake, or Taiwan Tourist Shuttle Sun Moon Lake Route (6670A) from HSR or TRA Taichung Station",
       "bestSeason": "February–March for cherry blossoms",
-      "hours": "Weekdays 09:30–17:00; weekends and national holidays 09:30–17:30 (check official notice)"
+      "hours": "Weekdays 09:30–17:00; weekends and national holidays 09:30–17:30 (check official notice). The ropeway has separate maintenance days"
     },
     "ja": {
       "municipalityName": "魚池郷",
@@ -844,7 +844,7 @@
       ],
       "access": "日月潭からロープウェイ、または高鉄・台鉄台中駅から台湾好行バス日月潭線（6670A）で九族文化村下車",
       "bestSeason": "桜の咲く2～3月",
-      "hours": "平日 9:30～17:00、土日祝 9:30～17:30（公式案内をご確認ください）"
+      "hours": "平日 9:30～17:00、土日祝 9:30～17:30（公式案内をご確認ください）。ロープウェイは点検運休日あり"
     }
   },
   {
